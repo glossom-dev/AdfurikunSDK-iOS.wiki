@@ -1,0 +1,111 @@
+
+# 1. CocoaPodsをインストール
+
+＜公式ガイド＞  
+http://guides.cocoapods.org/using/getting-started.html
+
+1. CocoaPodsをインストール
+
+    ```
+    $ sudo gem install cocoapods
+    ```
+
+2. リポジトリ情報のセットアップ
+
+    ```
+    $ pod setup
+    ```
+
+
+# 2. アドフリくんSDKを導入する
+
+＜公式ガイド＞  
+http://guides.cocoapods.org/using/using-cocoapods.html
+
+1. Podfileの作成
+    - .xcodeprojのプロジェクトファイルのディレクトリにcdで移動後、下記を実行します。
+      ```
+      $ pod init
+      ```
+
+2. Podfile に追記
+    - 1.で生成されたPodfileに以下の記述を追加します。
+      ```
+      pod 'AdfurikunSDK-iOS'
+      ```
+　　　　
+アドフリくんがサポートする全AdnetworkのSDKとAdapterが設置されます。
+
+もし、アプリケーションで使うAdnetworkのみ設置するようにするためにはAdnetworkを特定してください。
+
+|<利用するADNW>|説明 / アドネットワーク番号|
+|:---|:---|
+|All|全てのadnwを利用|
+|Core|Adfurikunだけを利用|
+|AppLovin|6000|
+|UnityAds|6001|
+|AdColony|6002|
+|Maio|6004|
+|Tapjoy|6005|
+|Vungle|6006|
+|NendAd|6009|
+|AfiO|6010|
+|FAN|6016|
+|Pangle|6017|
+|AdMob|6019|
+|MoPub|6020|
+
+例：
+ApplovinとNendを利用する場合
+
+```
+pod 'AdfurikunSDK-iOS/AppLovin'
+pod 'AdfurikunSDK-iOS/NendAd'
+```
+
+Fiveを使う場合
+現アドフリくんでサポートするAdnetworkの中で、FiveはCocoaPodsを対応してないため、CocoaPodsを使う方式ではFive広告が使えなくなります。
+ですので、Fiveを使う場合には、[手動で導入する手順](adnetwork/integration.md)を参考してFiveのみ手動インストールをしてください。
+
+
+3. ライブラリをインストール
+
+    - ライブラリの新規追加の場合
+      ```
+      $ pod install
+      ```
+    - 更新、削除の場合。Podfileを編集した場合は、以下のコマンドを実行します。
+      ```
+      $ pod update
+      ```
+
+4. .xcworkspaceを開いてアプリを開発する
+
+    - 自動生成されたファイル **プロジェクト名.xcworkspace**を開き、アプリの開発を行います。
+    - AdMobを導入した場合は、Info.plistにアプリID設定が必要になります。設定をしない場合はアプリ起動直後にクラッシュが発生します。[参考](https://developers.google.com/admob/ios/quick-start?hl=ja#update_your_infoplist)
+
+key | AdMobの管理画面で作成したアプリID
+:--- | :---
+`GADApplicationIdentifier ` | アプリID
+
+# 3. ビルド
+任意の`swift`（または`Objective-C`）ファイルに以下の`import`文を記述し、一旦ビルド (`Clean Build Folder`)します。  
+エラーが発生せずにビルドが成功すれば、正常に SDK が追加できています。広告SDKの実装に進んで下さい。
+
+<details open>
+<summary><u><b>Swift</b></u></summary>
+
+```swift
+import ADFMovieReward
+```
+
+</details>
+
+<details>
+<summary><u><b>Objective-C</b></u></summary>
+
+```objc
+#import <ADFMovieReward/ADFmyMovieReward.h>
+```
+
+</details>
