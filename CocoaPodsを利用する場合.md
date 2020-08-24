@@ -65,7 +65,7 @@ pod 'AdfurikunSDK-iOS/NendAd'
 
 Fiveを使う場合
 現アドフリくんでサポートするAdnetworkの中で、FiveはCocoaPodsを対応してないため、CocoaPodsを使う方式ではFive広告が使えなくなります。
-ですので、Fiveを使う場合には、[手動で導入する手順](adnetwork/integration.md)を参考してFiveのみ手動インストールをしてください。
+ですので、Fiveを使う場合には、[[手動で追加する場合]]を参考してFiveのみ手動インストールをしてください。
 
 
 3. ライブラリをインストール
