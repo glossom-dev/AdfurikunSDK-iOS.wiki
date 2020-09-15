@@ -92,3 +92,19 @@
 
 広告をClickした時にアプリ内で遷移するか、外部ブラウザで遷移するかを設定します。
 アドネットワークが8000番代の広告に適応されます。
+
+---
+
+# ADFEventSender
+
+```objc
++ (void)sendApplicationLog:(NSString *)log;
++ (void)sendApplicationLog:(NSString *)log appId:(NSString * _Nullable)appId;
+```
+パラメータ | 説明
+:--- | :---
+`log ` | イベント内容
+`appId ` | イベントを送信する広告枠ID
+
+アプリケーションの情報、アクションなどをアドフリくんのイベントとして送信することができます。
+
