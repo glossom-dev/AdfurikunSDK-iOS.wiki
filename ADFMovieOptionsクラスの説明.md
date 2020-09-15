@@ -4,9 +4,8 @@
 + (void)setLogLevel: (ADFLogLevel)level;
 ```
 
-パラメータ | 説明
+ADFLogLevel | ログレベル
 :--- | :---
-`ADFLogLevel ` | ログレベル
 `ADFLogLevelVerbose` | 全ログを出力
 `ADFLogLevelNone` | ログ出力しない
 
@@ -27,9 +26,8 @@
 + (void)setUserGender:(ADFMovieOptions_Gender)gender;
 + (ADFMovieOptions_Gender)getUserGender;
 ```
-パラメータ | 説明
+gender | 性別
 :--- | :---
-`gender ` | 性別
 `ADFMovieOptions_Gender_Other` | その他
 `ADFMovieOptions_Gender_Male` | 男性
 `ADFMovieOptions_Gender_Female` | 女性
@@ -42,9 +40,8 @@
 + (void)setSoundState:(ADFMovieOptions_Sound)sound;
 + (ADFMovieOptions_Sound)getSoundState;
 ```
-パラメータ | 説明
+sound | 音設定
 :--- | :---
-`sound ` | 音設定
 `ADFMovieOptions_Sound_Default` | デフォルト
 `ADFMovieOptions_Sound_On` | 音有り
 `ADFMovieOptions_Sound_Off` | 音無し
@@ -58,9 +55,8 @@
 + (BOOL)getTestMode;
 ```
 
-パラメータ | 説明
+testMode | テストモード設定
 :--- | :---
-`testMode ` | テストモード設定
 `YES` | テストモード
 `NO` | 本番モード
 
@@ -86,12 +82,22 @@
 + (BOOL)getTransitInApp;
 ```
 
-パラメータ | 説明
-:--- | :---
 `transitInApp ` | アプリ内で遷移するか
+:--- | :---
+`YES` | アプリ内で遷移
+`NO` | 外部ブラウザに遷移
 
 広告をClickした時にアプリ内で遷移するか、外部ブラウザで遷移するかを設定します。
 アドネットワークが8000番代の広告に適応されます。
+
+---
+
+```objc
++ (void)enableStartupCache;
++ (BOOL)isEnableStartupCache;
+```
+
+アプリケーション起動時に、以前読み込みをしたアドフリくん広告データをCacheとして使います。Cacheの有効期限は1時間です。サーバとの通信を省く事ことで広告表示を早める効果があります。
 
 ---
 
@@ -107,4 +113,3 @@
 `appId ` | イベントを送信する広告枠ID
 
 アプリケーションの情報、アクションなどをアドフリくんのイベントとして送信することができます。
-
