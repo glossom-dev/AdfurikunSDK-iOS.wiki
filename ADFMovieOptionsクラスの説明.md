@@ -98,3 +98,18 @@ testMode | テストモード設定
 ```
 
 アプリケーション起動時に、以前読み込みをしたアドフリくん広告データをCacheとして使います。Cacheの有効期限は1時間です。サーバとの通信を省く事ことで広告表示を早める効果があります。
+
+---
+
+# ADFEventSender
+
+```objc
++ (void)sendApplicationLog:(NSString *)log;
++ (void)sendApplicationLog:(NSString *)log appId:(NSString * _Nullable)appId;
+```
+パラメータ | 説明
+:--- | :---
+`log ` | イベント内容
+`appId ` | イベントを送信する広告枠ID
+
+アプリケーションの情報、アクションなどをアドフリくんのイベントとして送信することができます。
