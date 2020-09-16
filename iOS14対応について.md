@@ -7,7 +7,7 @@
 | AdColony | 4.3.1 | ○ | ○ | [Link](https://github.com/AdColony/AdColony-iOS-SDK/blob/master/AdNetworks.csv) | 
 | AdCorsa | 2.2.0 | ○ | ☓ |  | 
 | AfiO | 6.0.4 | ☓ | ☓ |  | 
-| AppLovin | 6.13.4 | ○ | ○ | [Link](https://dash.applovin.com/o/account#skadnetwork_info) | 
+| AppLovin | 6.13.5 | ○ | ○ | [Link](https://dash.applovin.com/o/account#skadnetwork_info) | 
 | Five | 20200909 | ○ | ○ | [Link](https://s3-ap-northeast-1.amazonaws.com/fivecdm-public/release-sdk/ios/skadnetwork/ad_network_ids.txt) | 
 | Maio | 1.5.5 | ○ | ☓ | | 
 | Nend | 6.0.3 | ☓ | ☓ | | 
