@@ -375,4 +375,34 @@
 <key>SKAdNetworkIdentifier</key>
 <string>cstr6suwn9.skadnetwork</string>
 </dict>
+<!--  Tapjoy  -->
+<dict>
+<key>SKAdNetworkIdentifier</key>
+<string>ECPZ2SRF59.skadnetwork</string>
+</dict>
+<dict>
+<key>SKAdNetworkIdentifier</key>
+<string>7UG5ZH24HU.skadnetwork</string>
+</dict>
+<dict>
+<key>SKAdNetworkIdentifier</key>
+<string>9T245VHMPL.skadnetwork</string>
+</dict>
+<dict>
+<key>SKAdNetworkIdentifier</key>
+<string>prcb7njmu6.skadnetwork</string>
+</dict>
+<dict>
+<key>SKAdNetworkIdentifier</key>
+<string>5lm9lj6jb7.skadnetwork</string>
+</dict>
+<dict>
+<key>SKAdNetworkIdentifier</key>
+<string>578prtvx9j.skadnetwork</string>
+</dict>
+<!--  Nend  -->
+<dict>
+<key>SKAdNetworkIdentifier</key>
+<string>eh6m2bh4zr.skadnetwork</string>
+</dict>
 </array>
