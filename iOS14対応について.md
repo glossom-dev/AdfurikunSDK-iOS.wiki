@@ -54,7 +54,7 @@ SKAdNetworkを対応するアドネットワークSDKを導入する際にはア
 
 SKAdNetworkを追加する方法については[Apple Document](https://developer.apple.com/documentation/storekit/skadnetwork/configuring_the_participating_apps)を参考してください。
 
-## Default Browserを変更した端末での遷移について
+##  <a id="default_browser"></a> Default Browserを変更した端末での遷移について
 
 iOS14からDefault BrowserをSafari以外に設定した場合、一部の広告でクリックした時の遷移がうまくできないケースがあります。
 その対応のため、Info.plistで次のような設定を行ってください。
