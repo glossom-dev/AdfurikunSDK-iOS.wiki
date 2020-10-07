@@ -29,7 +29,7 @@
 
 修正したPodspecファイルをXcode Project Folderにコピーしておきます。
 
-その後、Podfileの中身を修正することで、修正したPodspecファイルをベースで各SDKをインストールすっることが出来ます。
+その後、Podfileの中身を修正することで、修正したPodspecファイルをベースで各SDKをインストールすることが出来ます。
 
 ```
   pod 'AdfurikunSDK-iOS', :podspec => './AdfurikunSDK-iOS.podspec'　★ Pathは環境に合わせる
