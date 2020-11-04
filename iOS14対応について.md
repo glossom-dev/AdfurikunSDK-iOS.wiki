@@ -17,7 +17,6 @@
 | Vungle | 6.7.1 | ○ | ☓ | | 
 | AdMob | 7.64.0 | ○ | ○ | [Link](https://developers.google.com/admob/ios/ios14?hl=ja#skadnetwork) | 
 | Facebook Audience Network | 5.9.0 | ○ | ☓ | | 
-| MoPub | 5.13.1 | ○ | ○ |  |
 
 ## SKAdNetwork情報追加
 

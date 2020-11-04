@@ -52,7 +52,6 @@ http://guides.cocoapods.org/using/using-cocoapods.html
 |FAN|6016|
 |Pangle|6017|
 |AdMob|6019|
-|MoPub|6020|
 
 例：
 ApplovinとNendを利用する場合
