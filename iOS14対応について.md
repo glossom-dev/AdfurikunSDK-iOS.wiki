@@ -1,22 +1,22 @@
 ## iOS14対応について
 
-アドフリくんSDK 3.6.0でサポートするアドネットワークのiOS14対応状況です。
+アドフリくんSDK 3.7.0でサポートするアドネットワークのiOS14対応状況です。
 
 | SDK | Version | iOS14でIDFA取得可能 | SKAdNetwork対応 | SKAdNetwork ID List |
 | :--: | :--: | :--: | :--: | :--: |
-| AdColony | 4.3.1 | ○ | ○ | [Link](https://github.com/AdColony/AdColony-iOS-SDK/blob/master/AdNetworks.csv) | 
-| AdCorsa | 2.2.0 | ○ | ☓ |  | 
-| AfiO | 6.0.4 | ☓ | ☓ |  | 
-| AppLovin | 6.13.5 | ○ | ○ | [Link](https://dash.applovin.com/o/account#skadnetwork_info) | 
-| Five | 20200909 | ○ | ○ | [Link](https://s3-ap-northeast-1.amazonaws.com/fivecdm-public/release-sdk/ios/skadnetwork/ad_network_ids.txt) | 
+| AdColony | 4.3.1以上 | ○ | ○ | [Link](https://github.com/AdColony/AdColony-iOS-SDK/blob/master/AdNetworks.csv) | 
+| AdCorsa | 2.2.1 | ○ | ☓ |  | 
+| AfiO | 6.1.0以上 | ○ | ○ |  | 
+| AppLovin | 6.13.5以上 | ○ | ○ | [Link](https://dash.applovin.com/o/account#skadnetwork_info) | 
+| Five | 20200909以上 | ○ | ○ | [Link](https://s3-ap-northeast-1.amazonaws.com/fivecdm-public/release-sdk/ios/skadnetwork/ad_network_ids.txt) | 
 | Maio | 1.5.5 | ○ | ☓ | | 
-| Nend | 7.0.0 | ○ | ○ | [Link](https://github.com/fan-ADN/nendSDK-iOS/wiki/iOS14以降の対応について) | 
-| Pangle | 3.2.5.2 | ○ | ○ | [Link](https://ad.oceanengine.com/union/media/union/download/detail?id=2&osType=ios) | 
-| Tapjoy | 12.7.0 | ○ | ○ | [Link](https://dev.tapjoy.com/ja/sdk-integration/ios/getting-started-guide-publishers-ios/) | 
-| UnityAds | 3.4.8 | ○ | ○ | [Link](https://unityads.unity3d.com/help/ios/skadnetwork-ids) | 
-| Vungle | 6.7.1 | ○ | ☓ | | 
+| Nend | 7.0.0以上 | ○ | ○ | [Link](https://github.com/fan-ADN/nendSDK-iOS/wiki/iOS14以降の対応について) | 
+| Pangle | 3.2.5.2以上 | ○ | ○ | [Link](https://ad.oceanengine.com/union/media/union/download/detail?id=2&osType=ios) | 
+| Tapjoy | 12.7.0以上 | ○ | ○ | [Link](https://dev.tapjoy.com/ja/sdk-integration/ios/getting-started-guide-publishers-ios/) | 
+| UnityAds | 3.4.8以上 | ○ | ○ | [Link](https://unityads.unity3d.com/help/ios/skadnetwork-ids) | 
+| Vungle | 6.8.1 | ○ | ○ | | 
 | AdMob | 7.64.0 | ○ | ○ | [Link](https://developers.google.com/admob/ios/ios14?hl=ja#skadnetwork) | 
-| Facebook Audience Network | 5.9.0 | ○ | ☓ | | 
+| Facebook Audience Network | 6.0.0以上 | ○ | ○ | | 
 
 ## SKAdNetwork情報追加
 
