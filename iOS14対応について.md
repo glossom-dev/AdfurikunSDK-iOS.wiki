@@ -6,7 +6,7 @@
 | :--: | :--: | :--: | :--: | :--: |
 | AdColony | 4.3.1以上 | ○ | ○ | [Link](https://github.com/AdColony/AdColony-iOS-SDK/blob/master/AdNetworks.csv) | 
 | AdCorsa | 2.2.1 | ○ | ☓ |  | 
-| AfiO | 6.1.0以上 | ○ | ○ |  | 
+| AfiO | 6.1.0以上 | ○ | ○ | [Link](https://github.com/amoad/amoad-ios-sdk/wiki/SDK-導入ガイド) | 
 | AppLovin | 6.13.5以上 | ○ | ○ | [Link](https://dash.applovin.com/o/account#skadnetwork_info) | 
 | Five | 20200909以上 | ○ | ○ | [Link](https://s3-ap-northeast-1.amazonaws.com/fivecdm-public/release-sdk/ios/skadnetwork/ad_network_ids.txt) | 
 | Maio | 1.5.5 | ○ | ☓ | | 
@@ -14,9 +14,9 @@
 | Pangle | 3.2.5.2以上 | ○ | ○ | [Link](https://ad.oceanengine.com/union/media/union/download/detail?id=2&osType=ios) | 
 | Tapjoy | 12.7.0以上 | ○ | ○ | [Link](https://dev.tapjoy.com/ja/sdk-integration/ios/getting-started-guide-publishers-ios/) | 
 | UnityAds | 3.4.8以上 | ○ | ○ | [Link](https://unityads.unity3d.com/help/ios/skadnetwork-ids) | 
-| Vungle | 6.8.1 | ○ | ○ | | 
+| Vungle | 6.8.1 | ○ | ○ |[Link](https://vungle.com/skadnetworkids.xml) | 
 | AdMob | 7.64.0 | ○ | ○ | [Link](https://developers.google.com/admob/ios/ios14?hl=ja#skadnetwork) | 
-| Facebook Audience Network | 6.0.0以上 | ○ | ○ | | 
+| Facebook Audience Network | 6.0.0以上 | ○ | ○ | [Link](https://developers.facebook.com/docs/audience-network/guides/SKAdNetwork)| 
 
 ## SKAdNetwork情報追加
 
