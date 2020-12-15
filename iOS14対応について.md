@@ -49,7 +49,7 @@ SKAdNetworkを対応するアドネットワークSDKを導入する際にはア
 	</array>
 ```
 
-アドフリくんSDKがサポートするアドネットワークのSKAdNetwork ID Listは[Link](./images/skadnetwork_id_list.txt)からもD/Lができますので、コピーアンドペーストをして追加もできます。
+アドフリくんSDKがサポートするアドネットワークのSKAdNetwork ID Listは上記のテーブルにあるファイルからD/Lができます。導入しているアドネットワークのものを使って設定してください。複数のアドネットワークで同じIDを使う場合もありますので適切な対応を行ってください。また、SKAdNetwork IDは小文字にする必要があります。
 
 SKAdNetworkを追加する方法については[Apple Document](https://developer.apple.com/documentation/storekit/skadnetwork/configuring_the_participating_apps)を参考してください。
 
