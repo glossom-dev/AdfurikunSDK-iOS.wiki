@@ -1,22 +1,22 @@
 ## iOS14対応について
 
-アドフリくんSDK 3.6.0でサポートするアドネットワークのiOS14対応状況です。
+アドフリくんSDK 3.7.0でサポートするアドネットワークのiOS14対応状況です。
 
-| SDK | Version | iOS14でIDFA取得可能 | SKAdNetwork対応 | SKAdNetwork ID List |
-| :--: | :--: | :--: | :--: | :--: |
-| AdColony | 4.3.1 | ○ | ○ | [Link](https://github.com/AdColony/AdColony-iOS-SDK/blob/master/AdNetworks.csv) | 
-| AdCorsa | 2.2.0 | ○ | ☓ |  | 
-| AfiO | 6.0.4 | ☓ | ☓ |  | 
-| AppLovin | 6.13.5 | ○ | ○ | [Link](https://dash.applovin.com/o/account#skadnetwork_info) | 
-| Five | 20200909 | ○ | ○ | [Link](https://s3-ap-northeast-1.amazonaws.com/fivecdm-public/release-sdk/ios/skadnetwork/ad_network_ids.txt) | 
-| Maio | 1.5.5 | ○ | ☓ | | 
-| Nend | 7.0.0 | ○ | ○ | [Link](https://github.com/fan-ADN/nendSDK-iOS/wiki/iOS14以降の対応について) | 
-| Pangle | 3.2.5.2 | ○ | ○ | [Link](https://ad.oceanengine.com/union/media/union/download/detail?id=2&osType=ios) | 
-| Tapjoy | 12.7.0 | ○ | ○ | [Link](https://dev.tapjoy.com/ja/sdk-integration/ios/getting-started-guide-publishers-ios/) | 
-| UnityAds | 3.4.8 | ○ | ○ | [Link](https://unityads.unity3d.com/help/ios/skadnetwork-ids) | 
-| Vungle | 6.7.1 | ○ | ☓ | | 
-| AdMob | 7.64.0 | ○ | ○ | [Link](https://developers.google.com/admob/ios/ios14?hl=ja#skadnetwork) | 
-| Facebook Audience Network | 5.9.0 | ○ | ☓ | | 
+| SDK | Version | iOS14でIDFA取得可能 | SKAdNetwork対応 | SKAdNetwork ID List | 参考 |
+| :--: | :--: | :--: | :--: | :--: | :--: |
+| AdColony | 4.4.1 | ○ | ○ | [ファイル](./skadnetwork/skadnetwork_id_adcolony.xml) ※ 2020/12/15更新 | [Link](https://github.com/AdColony/AdColony-iOS-SDK/blob/master/AdNetworks.csv) | 
+| AdCorsa | 2.2.1 | ○ | ☓ |  | | 
+| AfiO | 6.1.0 | ○ | ○ | [ファイル](./skadnetwork/skadnetwork_id_afio.xml) ※ 2020/12/15更新 | [Link](https://github.com/amoad/amoad-ios-sdk/wiki/SDK-導入ガイド)| 
+| AppLovin | 6.14.8 | ○ | ○ | [ファイル](./skadnetwork/skadnetwork_id_applovin.xml) ※ 2020/12/15更新| [Link](https://dash.applovin.com/o/account#skadnetwork_info) | 
+| Five | 20201014 | ○ | ○ |[ファイル](./skadnetwork/skadnetwork_id_five.xml) ※ 2020/12/15更新 | [Link](https://s3-ap-northeast-1.amazonaws.com/fivecdm-public/release-sdk/ios/skadnetwork/ad_network_ids.txt) | 
+| Maio | 1.5.5 | ○ | ☓ | | | 
+| Nend | 7.0.2 | ○ | ○ | [ファイル](./skadnetwork/skadnetwork_id_nend.xml) ※ 2020/12/15更新 | [Link](https://github.com/fan-ADN/nendSDK-iOS/wiki/iOS14以降の対応について) | 
+| Pangle | 3.3.0.5 | ○ | ○ | [ファイル](./skadnetwork/skadnetwork_id_pangle.xml) ※ 2020/12/15更新 | [Link](https://www.pangleglobal.com/union/media/union/download/detail?id=2&osType=ios&platform=ios) | 
+| Tapjoy | 12.7.1 | ○ | ○ | [ファイル](./skadnetwork/skadnetwork_id_tapjoy.xml) ※ 2020/12/15更新 | [Link](https://dev.tapjoy.com/jp/support/iOS-14) ※ ログインアカウント必要| 
+| UnityAds | 3.5.1 | ○ | ○ |[ファイル](./skadnetwork/skadnetwork_id_unityads.xml) ※ 2020/12/15更新 | [Link](https://unityads.unity3d.com/help/ios/skadnetwork-ids) | 
+| Vungle | 6.8.1 | ○ | ○ |[ファイル](./skadnetwork/skadnetwork_id_vungle.xml) ※ 2020/12/15更新 | [Link](https://support.vungle.com/hc/en-us/articles/360002925791#reference-sample-app-and-source-code-0-3)| 
+| AdMob | 7.68.0 | ○ | ○ | [ファイル](./skadnetwork/skadnetwork_id_admob.xml) ※ 2020/12/15更新 | [Link](https://developers.google.com/admob/ios/ios14?hl=ja#skadnetwork) | 
+| Facebook Audience Network | 6.2.0 | ○ | ○ | [ファイル](./skadnetwork/skadnetwork_id_fan.xml) ※ 2020/12/15更新| [Link](https://developers.facebook.com/docs/audience-network/guides/SKAdNetwork)| 
 
 ## SKAdNetwork情報追加
 
