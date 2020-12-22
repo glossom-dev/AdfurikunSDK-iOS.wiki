@@ -1,7 +1,7 @@
 <!--  AdMob  -->
 <array>
-<dict>
-<key>SKAdNetworkIdentifier</key>
-<string>cstr6suwn9.skadnetwork</string>
-</dict>
+    <dict>
+        <key>SKAdNetworkIdentifier</key>
+        <string>cstr6suwn9.skadnetwork</string>
+    </dict>
 </array>
