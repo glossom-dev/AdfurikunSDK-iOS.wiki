@@ -11,7 +11,7 @@
 | Five | 20201014 | ○ | ○ |[ファイル](./skadnetwork/skadnetwork_id_five.xml) ※ 2020/12/15更新 | [Link](https://s3-ap-northeast-1.amazonaws.com/fivecdm-public/release-sdk/ios/skadnetwork/ad_network_ids.txt) | 
 | Maio | 1.5.5 | ○ | ☓ | | | 
 | Nend | 7.0.2 | ○ | ○ | [ファイル](./skadnetwork/skadnetwork_id_nend.xml) ※ 2020/12/15更新 | [Link](https://github.com/fan-ADN/nendSDK-iOS/wiki/iOS14以降の対応について) | 
-| Pangle | 3.3.0.5 | ○ | ○ | [ファイル](./skadnetwork/skadnetwork_id_pangle.xml) ※ 2020/12/15更新 | [Link](https://www.pangleglobal.com/union/media/union/download/detail?id=2&osType=ios&platform=ios) ※ ログインアカウント必要 | 
+| Pangle | 3.3.6.2 | ○ | ○ | [ファイル](./skadnetwork/skadnetwork_id_pangle.xml) ※ 2020/12/15更新 | [Link](https://www.pangleglobal.com/union/media/union/download/detail?id=2&osType=ios&platform=ios) ※ ログインアカウント必要 | 
 | Tapjoy | 12.7.1 | ○ | ○ | [ファイル](./skadnetwork/skadnetwork_id_tapjoy.xml) ※ 2020/12/15更新 | [Link](https://dev.tapjoy.com/jp/support/iOS-14) ※ ログインアカウント必要| 
 | UnityAds | 3.5.1 | ○ | ○ |[ファイル](./skadnetwork/skadnetwork_id_unityads.xml) ※ 2020/12/15更新 | [Link](https://unityads.unity3d.com/help/ios/skadnetwork-ids) | 
 | Vungle | 6.8.1 | ○ | ○ |[ファイル](./skadnetwork/skadnetwork_id_vungle.xml) ※ 2020/12/15更新 | [Link](https://support.vungle.com/hc/en-us/articles/360002925791#reference-sample-app-and-source-code-0-3)| 
