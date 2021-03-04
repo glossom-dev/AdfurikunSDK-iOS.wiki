@@ -14,6 +14,10 @@
     </dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
+        <string>cstr6suwn9.skadnetwork</string>
+    </dict>
+    <dict>
+        <key>SKAdNetworkIdentifier</key>
         <string>578prtvx9j.skadnetwork</string>
     </dict>
     <dict>
@@ -30,18 +34,10 @@
     </dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>5594blyghf.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
         <string>7ug5zh24hu.skadnetwork</string>
     </dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
         <string>hs6bdukanm.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>cstr6suwn9.skadnetwork</string>
     </dict>
 </array>
