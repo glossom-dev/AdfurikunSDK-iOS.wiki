@@ -48,6 +48,7 @@ http://guides.cocoapods.org/using/using-cocoapods.html
 |Maio|6004|
 |Tapjoy|6005|
 |Vungle|6006|
+|Five|6008|
 |NendAd|6009|
 |FAN|6016|
 |Pangle|6017|
@@ -61,8 +62,8 @@ pod 'AdfurikunSDK-iOS/AppLovin'
 pod 'AdfurikunSDK-iOS/NendAd'
 ```
 
-AfiOとFiveを使う場合、現アドフリくんでサポートするAdnetworkの中で、CocoaPodsを対応してないため、CocoaPodsを使う方式ではAfiO, Five広告が使えなくなります。
-ですので、AfiO, Fiveを使う場合には、[[手動で追加する場合]]を参考してAfiOとFiveのみ手動インストールをしてください。
+AfiOを使う場合、現アドフリくんでサポートするAdnetworkの中で、CocoaPodsを対応してないため、CocoaPodsを使う方式ではAfiO広告が使えなくなります。
+ですので、AfiOを使う場合には、[[手動で追加する場合]]を参考してAfiOとFiveのみ手動インストールをしてください。
 
 
 3. ライブラリをインストール
