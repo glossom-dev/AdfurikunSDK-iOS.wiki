@@ -2,15 +2,25 @@
 
 動画Rewardに対して、アプリケーションのアクションをEventとして送信して、KPI分析のデータとして活用することができます。下記の機能についての詳細内容はお問い合わせください。
 
----
+## Method説明
 ```objc
 -(void)showAdPlayButton;
 ```
 
-アプリケーションが広告を再生しようとする際、広告の準備が間に合わなかった時にアドフリくんのイベントとして送信することができます。当機能は必要に応じて呼び出すことで、必要性についてはお問い合わせください。
+広告を再生するとき、ユーザの方でボタンなどをタッチにより再生開始になる場合、そのUI Componentが画面に表示された情報を送信します。
 
-イベント送信に成功した場合trueを返します。
+ボタンが画面領域で表示されたとき呼び出してください。例えば、UIButtonがUIScrollViewに配置されている場合、スクロールして実際に画面に表示されるタイミングで呼び出してください。
 
+---
+```objc
+-(void)clickAdPlayButton;
+```
+
+ユーザがボタンなどをタッチして広告再生開始になったときの情報を送信します。
+
+ユーザがボタンをタッチしてADFmyMovieReward.play()関数を呼び出す前に当関数を呼び出してください。
+
+---
 ```objc
 -(BOOL)rewardCompleted:(BOOL)result;
 ```
@@ -19,105 +29,54 @@
 :--- | :---
 `result` | Reward処理に成功したかどうか
 
-広告再生後、成果報酬としてReward処理がアプリケーションで完了した場合、この関数を呼び出すことでアドフリくんのイベントとして送信することができます。当機能は必要に応じて呼び出すことで、必要性についてはお問い合わせください。
+広告再生後、成果報酬としてReward処理がアプリケーションで完了した場合、この関数を呼び出すことでアドフリくんのイベントとして送信することができます。
 
 イベント送信に成功した場合trueを返します。
+
+ユーザへの報酬付与が完了されるタイミングで呼び出すことで、例えば、サーバへのRequestにより報酬が付与される場合には成功Responseをもらったタイミングで呼ばだしてください。
+
 
 ---
 ```objc
 -(BOOL)notReadyAlert;
 ```
 
-アプリケーションが広告を再生しようとする際、広告の準備が間に合わなかった時にアドフリくんのイベントとして送信することができます。当機能は必要に応じて呼び出すことで、必要性についてはお問い合わせください。
+アプリケーションが広告を再生しようとする際、広告の準備が間に合わなかった時にアドフリくんのイベントとして送信することができます。
 
 イベント送信に成功した場合trueを返します。
 
----
+## Sample Code
 
-```objc
--(void)dispose;
+```Swift
+    @IBAction func loadTouched(_ sender: Any) {
+        if let movieReward = movieReward {
+            movieReward.load()
+        }
+    }
+
+    @IBAction func playTouched(_ sender: Any) {
+        guard let movieReward = movieReward else {
+            return
+        }
+        
+        if movieReward.isPrepared() == false {
+            movieReward.notReadyAlert()　★
+            return
+        }
+        
+        movieReward.clickAdPlayButton()　★
+        movieReward.play(withPresenting: self)
+    }
+
+    func setAppId(appId: String) {
+        ADFmyMovieReward.initialize(withAppID: appId)
+        movieReward = ADFmyMovieReward.getInstance(appId, delegate: self)
+        movieReward?.showAdPlayButton()　★
+        self.appId = appId
+        navigationItem.title = appId
+    }
+    
+    func adsDidHide(_ appID: String!) {
+        movieReward?.rewardCompleted(true)　★
+    }
 ```
-アドフリくんSDKに保持されたADFmyMovieRewardインスタンスを破棄します。ADFmyMovieRewardインスタンスを使わなくなった場合、dispose関数を呼び出して下さい。
-
----
-
-# ADFmyMovieRewardDelegate
-
-```objc
-- (void)AdsFetchCompleted:(NSString *)appID isTestMode:(BOOL)isTestMode_inApp;
-- (void)AdsFetchCompleted:(NSString *)appID isTestMode:(BOOL)isTestMode_inApp isManualMode:(BOOL)isManualMode;
-
-```
-パラメータ | 説明
-:--- | :---
-`appId` | 広告枠ID
-`isTestMode_inApp` | (この機能は現在未実装で、常にYESを返します)
-`isManualMode` | 広告枠のロードモードが手動モードの場合YESを返します。
-
-広告のロード成功時に呼ばれます。
-
-ロードモードについては、[ロードモードの説明](リワード広告実装のベストプラクティス.md)を参考してください。
-
----
-
-```objc
-- (void)AdsDidShow:(NSString *)appID adNetworkKey:(NSString *)adNetworkKey;
-```
-パラメータ | 説明
-:--- | :---
-`appID` | 広告枠ID
-`adnetworkKey` | 再生を開始したアドネットワークのアドネットワークキー
-
-広告の再生開始時に呼ばれます。
-
----
-
-```objc
-- (void)AdsDidCompleteShow:(NSString *)appID;
-```
-パラメータ | 説明
-:--- | :---
-`appID` | 広告枠ID
-
-広告を最後まで視聴した時に呼ばれます。(アドネットワークによって呼ばれるタイミングが異なる場合がございます)
-
----
-
-```objc
-- (void)AdsDidHide:(NSString *)appID;
-```
-パラメータ | 説明
-:--- | :---
-`appID` | 広告枠ID
-
-広告を閉じた時に呼ばれます。
-
----
-
-```objc
-- (void)AdsFetchFailed:(NSString *)appID error:(NSError *)error;
-```
-
-パラメータ | 説明
-:-- | :--
-`appID` | 広告枠ID
-`error` | エラー情報
-
-error.code | 説明
-:-- | :--
-ADF_FETCH_ERROR_CODE_OUTOFSTOCK | ADNWから在庫が返却されなかった場合
-ADF_FETCH_ERROR_CODE_NOADNETWORK | 配信設定において利用可能なADNWが一つもなかった場合
-ADF_FETCH_ERROR_CODE_ALREADY_LOADING | 前回のLoadingがまだ完了してない場合
-
-広告ロード失敗時に呼ばれます。
-
----
-
-```objc
-- (void)AdsPlayFailed:(NSString *)appID;
-```
-パラメータ | 説明
-:--- | :---
-`appID` | 広告枠ID
-
-動画の再生が失敗した場合に呼ばれます。
