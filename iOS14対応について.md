@@ -1,24 +1,11 @@
-## iOS14対応について
-
-アドフリくんSDKでサポートするアドネットワークのSKAdnetwork ID情報です。
-
-| SDK | SKAdNetwork ID List | 参考 |
-| :--: | :--: | :--: |
-| AdColony | [ファイル](./skadnetwork/skadnetwork_id_adcolony.xml) ※ **2021/05/14更新** | [Link](https://github.com/AdColony/AdColony-iOS-SDK/blob/master/AdNetworks.csv) | 
-| AfiO | [ファイル](./skadnetwork/skadnetwork_id_afio.xml) ※ 2020/12/15更新 | [Link](https://github.com/amoad/amoad-ios-sdk/wiki/SDK-導入ガイド)| 
-| AppLovin | [ファイル](./skadnetwork/skadnetwork_id_applovin.xml) ※ 2020/12/15更新| [Link](https://dash.applovin.com/o/account#skadnetwork_info) ※ ログインアカウント必要 | 
-| Five | [ファイル](./skadnetwork/skadnetwork_id_five.xml) ※ **2021/05/14更新** | [Link](https://s3-ap-northeast-1.amazonaws.com/fivecdm-public/release-sdk/ios/skadnetwork/ad_network_ids.txt) | 
-| Nend | [ファイル](./skadnetwork/skadnetwork_id_nend.xml) ※ 2020/12/15更新 | [Link](https://github.com/fan-ADN/nendSDK-iOS/wiki/iOS14以降の対応について) | 
-| Pangle |[ファイル](./skadnetwork/skadnetwork_id_pangle.xml) ※ 2020/12/15更新 | [Link](https://www.pangleglobal.com/union/media/union/download/detail?id=2&osType=ios&platform=ios) ※ ログインアカウント必要 | 
-| Tapjoy |[ファイル](./skadnetwork/skadnetwork_id_tapjoy.xml) ※ 2021/04/19更新 | [Link](https://dev.tapjoy.com/jp/support/iOS-14) ※ ログインアカウント必要| 
-| UnityAds | [ファイル](./skadnetwork/skadnetwork_id_unityads.xml) ※ **2021/05/14更新** | [Link](https://unityads.unity3d.com/help/ios/skadnetwork-ids) | 
-| Vungle | [ファイル](./skadnetwork/skadnetwork_id_vungle.xml) ※ **2021/05/14更新** | [Link](https://support.vungle.com/hc/en-us/articles/360002925791#reference-sample-app-and-source-code-0-3)| 
-| AdMob | [ファイル](./skadnetwork/skadnetwork_id_admob.xml) ※ **2021/05/14更新** | [Link](https://developers.google.com/admob/ios/ios14?hl=ja#skadnetwork) | 
-| Facebook Audience Network | [ファイル](./skadnetwork/skadnetwork_id_fan.xml) ※ 2020/12/15更新| [Link](https://developers.facebook.com/docs/audience-network/guides/SKAdNetwork)| 
 
 ## SKAdNetwork情報追加
 
 SKAdNetworkを対応するアドネットワークSDKを導入する際にはアプリケーションのInfo.plistにSKAdNetwork ID Listを追加する必要があります。
+
+### SKAdNetwork ID取得
+
+[管理画面](https://adfurikun.jp/adfurikun/skadnetworkids)から、アドネットワークを選択してSKAdNetwork IDリストを取得します。各アドネットワークのSKAdNetwork IDは都度更新されますので、アドフリくんSDKを更新する時に、IDリストも再度取得してください。
 
 ### Property Listからの追加
 
