@@ -1,3 +1,40 @@
+## AppTrackingTransparency対応
+
+iOS14.5以上では広告識別子（IDFA）を取得するためにはAppTrackingTransparencyを対応する必要があります。下記の手順に合わせてアプリケーションの方で実装をしてください。
+
+### Frameworkの追加
+
+Xcode ProjectファイルにAppTrackingTransparency Frameworkを追加してください。
+
+![](./images/att_framework.png)
+
+### 許諾を得るためのポップアップ表示
+
+IDFAを取得するためにはアプリケーションを使うユーザからの許諾が必要になります。
+
+アプリケーションのコードで、次のようにポップアップ表示を行ってください。
+実装箇所はアプリケーションの動線に合わせて適切なところで実装をしてください。
+
+```swift
+        if #available(iOS 14, *) {
+            ATTrackingManager.requestTrackingAuthorization { (_) in
+                
+            }
+        } else {
+            print("This device is under iOS14")
+        }
+```
+
+
+### ポップアップに表示される文言設定
+
+上記のコードが実行されるとポップアップが表示されます。そのときにユーザへの説明文言が必要になります。
+
+プロジェクト設定のInfoの方で **Privacy - Tracking Usage Description** の方に適切な文言を設定してください。
+
+![](./images/att_description_1.png)
+
+こちらの文言が**設定されてないとアプリケーションの実行時にCrashが発生しますので、必ず設定**してください。
 
 ## SKAdNetwork情報追加
 
