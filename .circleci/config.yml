@@ -15,10 +15,10 @@ commands:
             - << parameters.fingerprint >>
       - run:
           name: publish
-          command: git push << parameters.wiki_name >>
-      - run:
-          name: remove ssh keys
-          command: rm ~/.ssh/config
+          command: git push << parameters.wiki_name >> master:$CIRCLE_BRANCH
+#      - run:
+#          name: remove ssh keys
+#          command: rm ~/.ssh/config
 
 jobs:
   public_local:
