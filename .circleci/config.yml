@@ -15,10 +15,10 @@ commands:
             - << parameters.fingerprint >>
       - run:
           name: publish
-          command: git push << parameters.wiki_name >> master:$CIRCLE_BRANCH
-#      - run:
-#          name: remove ssh keys
-#          command: rm ~/.ssh/config
+          command: git push -f << parameters.wiki_name >> $CIRCLE_BRANCH:master
+      - run:
+          name: remove ssh keys
+          command: rm ~/.ssh/config
 
 jobs:
   public_local:
@@ -46,5 +46,5 @@ workflows:
         filters:
           branches:
             only:
-              - /^feature.*/
+              - master
               - circleci-project-setup
