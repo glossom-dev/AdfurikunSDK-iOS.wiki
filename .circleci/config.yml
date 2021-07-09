@@ -34,7 +34,7 @@ jobs:
             git remote add public git@github.com:glossom-dev/AdfurikunSDK-iOS.wiki.git
       - publish_to_wiki:
             wiki_name: wiki
-            fingerprint: ""
+            fingerprint: "e4:62:7c:ec:83:89:d9:eb:55:3c:a1:7a:58:6f:99:47"
 
 
 workflows:
