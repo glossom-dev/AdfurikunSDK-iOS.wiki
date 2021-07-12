@@ -53,18 +53,18 @@ workflows:
   publish_to_local:
     jobs:
       - publish_local:
-        filters:
-          branches:
-            only:
-              - master
-              - circleci-project-setup
+          filters:
+            branches:
+              only:
+                - master
+                - circleci-project-setup
   publish_to_public:
     jobs:
       - publish_public:
-        filters:
-          branches:
-            only:
-              - master
-              - circleci-project-setup
-            ignore:
-              - /^feature.*/
+          filters:
+            branches:
+              only:
+                - master
+                - circleci-project-setup
+              ignore:
+                - /^feature.*/
