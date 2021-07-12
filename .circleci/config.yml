@@ -59,3 +59,13 @@ workflows:
               - master
               - /^feature.*/
               - circleci-project-setup
+  publish_to_public:
+    jobs:
+      - publish_public:
+        filters:
+          branches:
+            only:
+              - master
+              - circleci-project-setup
+            ignore:
+              - /^feature.*/
