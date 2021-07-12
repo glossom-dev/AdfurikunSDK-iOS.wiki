@@ -59,6 +59,7 @@ workflows:
           branches:
             only:
               - master
+              - /^feature.*/
               - circleci-project-setup
   publish_to_public:
     # Run the welcome/run job in its own container
@@ -69,6 +70,3 @@ workflows:
             only:
               - master
               - circleci-project-setup
-          tags:
-            only:
-              - /^.*/
