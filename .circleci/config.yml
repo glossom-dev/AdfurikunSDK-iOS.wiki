@@ -21,7 +21,7 @@ commands:
           command: rm ~/.ssh/config
 
 jobs:
-  public_local:
+  publish_local:
     machine:
       image: ubuntu-2004:202104-01
 
@@ -35,7 +35,7 @@ jobs:
             wiki_name: wiki
             fingerprint: "e4:62:7c:ec:83:89:d9:eb:55:3c:a1:7a:58:6f:99:47"
 
-  public_public:
+  publish_public:
     machine:
       image: ubuntu-2004:202104-01
 
@@ -49,19 +49,26 @@ jobs:
             wiki_name: public
             fingerprint: "6a:b1:43:87:84:96:4c:8f:36:61:a1:de:c9:91:a6:37"
 
-
 workflows:
+  # Name the workflow "welcome"
   publish_to_local:
+    # Run the welcome/run job in its own container
     jobs:
-      - public_local:
+      - publish_local:
         filters:
           branches:
             only:
               - master
               - circleci-project-setup
   publish_to_public:
+    # Run the welcome/run job in its own container
     jobs:
-      - public_local:
+      - publish_public:
         filters:
-            tags:
-              only: /^.*/
+          branches:
+            only:
+              - master
+              - circleci-project-setup
+          tags:
+            only:
+              - /^.*/
