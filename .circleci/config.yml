@@ -50,23 +50,22 @@ jobs:
             fingerprint: "6a:b1:43:87:84:96:4c:8f:36:61:a1:de:c9:91:a6:37"
 
 workflows:
-  # Name the workflow "welcome"
   publish_to_local:
-    # Run the welcome/run job in its own container
     jobs:
       - publish_local:
-        filters:
-          branches:
-            only:
-              - master
-              - /^feature.*/
-              - circleci-project-setup
+          filters:
+            branches:
+              only:
+                - /^feature.*/
+                - master
+                - circleci-project-setup
   publish_to_public:
-    # Run the welcome/run job in its own container
     jobs:
       - publish_public:
-        filters:
-          branches:
-            only:
-              - master
-              - circleci-project-setup
+          filters:
+            branches:
+              only:
+                - master
+                - circleci-project-setup
+              ignore:
+                - /^feature.*/
