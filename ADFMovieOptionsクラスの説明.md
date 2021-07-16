@@ -7,9 +7,17 @@
 ADFLogLevel | ログレベル
 :--- | :---
 `ADFLogLevelVerbose` | 全ログを出力
+`ADFLogLevelTrace` | Traceログを出力
+`ADFLogLevelDebug` | Debugログを出力
+`ADFLogLevelInfo` | Informationログを出力
+`ADFLogLevelWarning` | 警告ログを出力
+`ADFLogLevelError` | エラーログを出力
+`ADFLogLevelSevere` | クリティカルログを出力
 `ADFLogLevelNone` | ログ出力しない
 
 アドフリくんのログ出力設定をします。
+
+デフォルトはADFLogerLevelSevereになっています。アドフリくんの動作を確認するためにはVerboseに設定してください。
 
 ---
 
