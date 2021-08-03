@@ -1,328 +1,198 @@
 <!--  Vungle  -->
 <array>
-    <!-- Vungle -->
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>gta9lk7p23.skadnetwork</string>
-    </dict>
-    <!-- A9 Inc -->
+        <string>gta9lk7p23.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>p78axxw29g.skadnetwork</string>
-    </dict>
-    <!-- Aarki -->
+        <string>p78axxw29g.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>4fzdc2evr5.skadnetwork</string>
-    </dict>
-    <!-- AdColony -->
+        <string>4fzdc2evr5.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>4pfyvq9l8r.skadnetwork</string>
-    </dict>
-    <!-- AdForm -->
+        <string>4pfyvq9l8r.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>2fnua5tdw4.skadnetwork</string>
-    </dict>
-    <!-- Adikteev -->
+        <string>2fnua5tdw4.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>ydx93a7ass.skadnetwork</string>
-    </dict>
-    <!-- AdMob -->
+        <string>ydx93a7ass.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>cstr6suwn9.skadnetwork</string>
-    </dict>
-    <!-- AdTheorent -->
+        <string>cstr6suwn9.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>cg4yq2srnc.skadnetwork</string>
-    </dict>
-    <!-- Appier -->
+        <string>cg4yq2srnc.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>v72qych5uu.skadnetwork</string>
-    </dict>
-    <!-- AppLift -->
+        <string>v72qych5uu.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>6xzpu9s2p8.skadnetwork</string>
-    </dict>
-    <!-- Appreciate -->
+        <string>6xzpu9s2p8.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>mlmmfzh3r3.skadnetwork</string>
-    </dict>
-    <!-- Beeswax -->
+        <string>mlmmfzh3r3.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>c6k4g5qg8m.skadnetwork</string>
-    </dict>
-    <!-- Bidmachine -->
+        <string>c6k4g5qg8m.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>wg4vff78zm.skadnetwork</string>
-    </dict>
-    <!-- BidSlash -->
+        <string>wg4vff78zm.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>g28c52eehv.skadnetwork</string>
-    </dict>
-    <!-- Bidsopt -->
+        <string>g28c52eehv.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>523jb4fst2.skadnetwork</string>
-    </dict>
-    <!-- Blis Media -->
+        <string>523jb4fst2.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>ggvn48r87g.skadnetwork</string>
-    </dict>
-    <!-- Bucksense Inc -->
+        <string>ggvn48r87g.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>mls7yz5dvl.skadnetwork</string>
-    </dict>
-    <!-- Bytedance -->
+        <string>mls7yz5dvl.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>22mmun2rn5.skadnetwork</string>
-    </dict>
-    <!-- Centro Inc. -->
+        <string>22mmun2rn5.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>3sh42y64q3.skadnetwork</string>
-    </dict>
-    <!-- Chartboost Inc. -->
+        <string>3sh42y64q3.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>f38h382jlk.skadnetwork</string>
-    </dict>
-    <!-- Cheetah Medialink HK Limited -->
+        <string>f38h382jlk.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>24t9a8vw3c.skadnetwork</string>
-    </dict>
-    <!-- Clearpier Inc. -->
+        <string>24t9a8vw3c.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>x44k69ngh6.skadnetwork</string>
-    </dict>
-    <!-- Clearpier Performance Inc. -->
+        <string>x44k69ngh6.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>mp6xlyr22a.skadnetwork</string>
-    </dict>
-    <!-- Criteo SA -->
+        <string>mp6xlyr22a.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>hs6bdukanm.skadnetwork</string>
-    </dict>
-    <!-- Criteo SA -->
+        <string>hs6bdukanm.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>9rd848q2bz.skadnetwork</string>
-    </dict>
-    <!-- CrossInstall Inc. -->
+        <string>9rd848q2bz.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>prcb7njmu6.skadnetwork</string>
-    </dict>
-    <!-- Dataset -->
+        <string>prcb7njmu6.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>m8dbw4sv7c.skadnetwork</string>
-    </dict>
-    <!-- Edge 226 -->
+        <string>m8dbw4sv7c.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>9nlqeag3gk.skadnetwork</string>
-    </dict>
-    <!-- EngageBDR -->
+        <string>9nlqeag3gk.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>cj5566h2ga.skadnetwork</string>
-    </dict>
-    <!-- FrontPorch -->
+        <string>cj5566h2ga.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>9b89h5y424.skadnetwork</string>
-    </dict>
-    <!-- Geofy -->
+        <string>9b89h5y424.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>ejvt5qm6ak.skadnetwork</string>
-    </dict>
-    <!-- InMobi Pte. Ltd -->
+        <string>ejvt5qm6ak.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>wzmmz9fp6w.skadnetwork</string>
-    </dict>
-    <!-- Jampp -->
+        <string>wzmmz9fp6w.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>yclnxrl5pm.skadnetwork</string>
-    </dict>
-    <!-- Lifestreet -->
+        <string>yclnxrl5pm.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>t38b2kh725.skadnetwork</string>
-    </dict>
-    <!-- Liftoff -->
+        <string>t38b2kh725.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>7ug5zh24hu.skadnetwork</string>
-    </dict>
-    <!-- LoopMe -->
+        <string>7ug5zh24hu.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>5lm9lj6jb7.skadnetwork</string>
-    </dict>
-    <!-- Maiden Marketing Pvt Ltd. -->
+        <string>5lm9lj6jb7.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>zmvfpc5aq8.skadnetwork</string>
-    </dict>
-    <!-- Maxpoint Interactive Inc -->
+        <string>zmvfpc5aq8.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>mtkv5xtk9e.skadnetwork</string>
-    </dict>
-    <!-- Mediasmart -->
+        <string>mtkv5xtk9e.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>7rz58n8ntl.skadnetwork</string>
-    </dict>
-    <!-- Mezzomedia -->
+        <string>7rz58n8ntl.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>feyaarzu9v.skadnetwork</string>
-    </dict>
-    <!-- Moloco -->
+        <string>feyaarzu9v.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>9t245vhmpl.skadnetwork</string>
-    </dict>
-    <!-- Mopub -->
+        <string>9t245vhmpl.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>7953jerfzd.skadnetwork</string>
-    </dict>
-    <!-- MyTarget -->
+        <string>7953jerfzd.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>n9x2a789qt.skadnetwork</string>
-    </dict>
-    <!-- Personaly -->
+        <string>n9x2a789qt.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>44jx6755aq.skadnetwork</string>
-    </dict>
-    <!-- Realtime Technologies GmbH -->
+        <string>44jx6755aq.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>4468km3ulz.skadnetwork</string>
-    </dict>
-    <!-- Remerge -->
+        <string>4468km3ulz.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>2u9pt9hc89.skadnetwork</string>
-    </dict>
-    <!-- RevX -->
+        <string>2u9pt9hc89.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>5a6flpkh64.skadnetwork</string>
-    </dict>
-    <!-- RhythmOne -->
+        <string>5a6flpkh64.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>pwa73g5rt2.skadnetwork</string>
-    </dict>
-    <!-- RTB House -->
+        <string>pwa73g5rt2.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>8s468mfl3y.skadnetwork</string>
-    </dict>
-    <!-- Sabio -->
+        <string>8s468mfl3y.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>glqzh8vgby.skadnetwork</string>
-    </dict>
-    <!-- Sift Media -->
+        <string>glqzh8vgby.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>klf5c3l5u5.skadnetwork</string>
-    </dict>
-    <!-- Smadex S.L. -->
+        <string>klf5c3l5u5.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>ppxm28t8ap.skadnetwork</string>
-    </dict>
-    <!-- SMN Corporation -->
+        <string>ppxm28t8ap.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>xy9t38ct57.skadnetwork</string>
-    </dict>
-    <!-- Snap Inc. -->
+        <string>xy9t38ct57.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>424m5254lk.skadnetwork</string>
-    </dict>
-    <!-- StartApp Inc. -->
+        <string>424m5254lk.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>5l3tpt7t6e.skadnetwork</string>
-    </dict>
-    <!-- Tencent -->
+        <string>5l3tpt7t6e.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>f7s53z58qe.skadnetwork</string>
-    </dict>
-    <!-- Trade Desk Inc. -->
+        <string>f7s53z58qe.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>uw77j35x4d.skadnetwork</string>
-    </dict>
-    <!-- Tradingworks -->
+        <string>uw77j35x4d.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>54nzkqm89y.skadnetwork</string>
-    </dict>
-    <!-- Twitter -->
+        <string>54nzkqm89y.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>9yg77x724h.skadnetwork</string>
-    </dict>
-    <!-- Twitter -->
+        <string>9yg77x724h.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>n66cz3y3bx.skadnetwork</string>
-    </dict>
-    <!-- Twitter -->
+        <string>n66cz3y3bx.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>prcb7njmu6.skadnetwork</string>
-    </dict>
-    <!-- Verve Group Europe GMBH (Previously PubNative) -->
+        <string>prcb7njmu6.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>tl55sbb4fm.skadnetwork</string>
-    </dict>
-    <!-- Webeye -->
+        <string>tl55sbb4fm.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>5tjdwbrq8w.skadnetwork</string>
-    </dict>
-    <!-- Yeahmobi -->
+        <string>5tjdwbrq8w.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>32z4fx6l9h.skadnetwork</string>
-    </dict>
-    <!-- YouAppi -->
+        <string>32z4fx6l9h.skadnetwork</string></dict>
     <dict>
         <key>SKAdNetworkIdentifier</key>
-        <string>3rd42ekr43.skadnetwork</string>
-    </dict>
+        <string>3rd42ekr43.skadnetwork</string></dict>
 </array>
