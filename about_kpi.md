@@ -12,6 +12,8 @@ ADFEventSender Class
 
 ADFEventSenderクラスのClass Methodとして**sendApplicationLogWithDefinition**という関数があります。enum typeのApplicationLog Typeで定義されているアプリケーションのアクションをパラメータとして呼び出すとアドフリくんSDKはKPI分析用のEventを送信します。
 
+当APIを使う前に、必ず広告枠IDに対して、初期化処理を行ってください。
+
 ApplicationLogについては下記のテーブルをご参考ください。
 
 ### アプリケーションアクションの定義について
@@ -30,5 +32,18 @@ ApplicationLogについては下記のテーブルをご参考ください。
 ## Sample Code
 
 ```Swift
+    private let appId = "000000000"
+    
+    override func viewDidLoad() {
+        super.viewDidLoad()
+
+        ADFmyMovieReward.initialize(withAppID: appId)
+        ADFEventSender.sendApplicationLog(withDefinition: .onShowCMPage, appId: appId)
+    }
+     
+    @IBAction func clickCMPopupButtonTouched(_ sender: Any) {
+        ADFEventSender.sendApplicationLog(withDefinition: .clickCMPopup, appId: appId)
+    }
+
 
 ```
