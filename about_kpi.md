@@ -1,82 +1,49 @@
 # KPI集計について
 
-動画Rewardに対して、アプリケーションのアクションをEventとして送信して、KPI分析のデータとして活用することができます。下記の機能についての詳細内容はお問い合わせください。
+アドフリくんでは、アプリケーションのアクションをEventとして送信して、KPI分析のデータとして活用することができます。下記の機能についての詳細内容はお問い合わせください。
 
 ## Method説明
 ```objc
--(void)showAdPlayButton;
+ADFEventSender Class
+
++ (void)sendApplicationLogWithDefinition:(ApplicationLog)log;
++ (void)sendApplicationLogWithDefinition:(ApplicationLog)log appId:(NSString * _Nullable)appId;
 ```
 
-広告を再生するとき、ユーザの方でボタンなどをタッチにより再生開始になる場合、そのUI Componentが画面に表示された情報を送信します。
+ADFEventSenderクラスのClass Methodとして**sendApplicationLogWithDefinition**という関数があります。enum typeのApplicationLog Typeで定義されているアプリケーションのアクションをパラメータとして呼び出すとアドフリくんSDKはKPI分析用のEventを送信します。
 
-ボタンが画面領域で表示されたとき呼び出してください。例えば、UIButtonがUIScrollViewに配置されている場合、スクロールして実際に画面に表示されるタイミングで呼び出してください。
+当APIを使う前に、必ず広告枠IDに対して、初期化処理を行ってください。
 
----
-```objc
--(void)clickAdPlayButton;
-```
+ApplicationLogについては下記のテーブルをご参考ください。
 
-ユーザがボタンなどをタッチして広告再生開始になったときの情報を送信します。
+### アプリケーションアクションの定義について
 
-ユーザがボタンをタッチしてADFmyMovieReward.play()関数を呼び出す前に当関数を呼び出してください。
+|ApplicationLog|説明|
+| :--: | :-- |
+|ApplicationLogShowCMPopup|広告を再生するボタンが表示された時|
+|ApplicationLogClickCMPopup|ユーザが再生ボタンをタッチした時|
+|ApplicationLogNotReadyAlert|広告の準備が間に合わなくて、アプリケーションの方でユーザに広告の準備ができなかったことをポップアップで表示した時|
+|ApplicationLogRewardCompleted|広告再生完了後、アプリケーションで報酬付与を成功した時|
+|ApplicationLogRewardError|広告再生完了後、アプリケーションで報酬付与を失敗した時|
+|ApplicationLogBeforeShowCMPage |広告視聴するポップアップが表示される1つ前の画面（UIViewController）が表示された時|
+|ApplicationLogOnShowCMPage|アプリ側で広告設置しているページが表示された時|
 
----
-```objc
--(BOOL)rewardCompleted:(BOOL)result;
-```
-
-パラメータ | 説明
-:--- | :---
-`result` | Reward処理に成功したかどうか
-
-広告再生後、成果報酬としてReward処理がアプリケーションで完了した場合、この関数を呼び出すことでアドフリくんのイベントとして送信することができます。
-
-イベント送信に成功した場合trueを返します。
-
-ユーザへの報酬付与が完了されるタイミングで呼び出すことで、例えば、サーバへのRequestにより報酬が付与される場合には成功Responseをもらったタイミングで呼ばだしてください。
-
-
----
-```objc
--(BOOL)notReadyAlert;
-```
-
-アプリケーションが広告を再生しようとする際、広告の準備が間に合わなかった時にアドフリくんのイベントとして送信することができます。
-
-イベント送信に成功した場合trueを返します。
 
 ## Sample Code
 
 ```Swift
-    @IBAction func loadTouched(_ sender: Any) {
-        if let movieReward = movieReward {
-            movieReward.load()
-        }
-    }
-
-    @IBAction func playTouched(_ sender: Any) {
-        guard let movieReward = movieReward else {
-            return
-        }
-        
-        if movieReward.isPrepared() == false {
-            movieReward.notReadyAlert()　★
-            return
-        }
-        
-        movieReward.clickAdPlayButton()　★
-        movieReward.play(withPresenting: self)
-    }
-
-    func setAppId(appId: String) {
-        ADFmyMovieReward.initialize(withAppID: appId)
-        movieReward = ADFmyMovieReward.getInstance(appId, delegate: self)
-        movieReward?.showAdPlayButton()　★
-        self.appId = appId
-        navigationItem.title = appId
-    }
+    private let appId = "000000000"
     
-    func adsDidHide(_ appID: String!) {
-        movieReward?.rewardCompleted(true)　★
+    override func viewDidLoad() {
+        super.viewDidLoad()
+
+        ADFmyMovieReward.initialize(withAppID: appId)
+        ADFEventSender.sendApplicationLog(withDefinition: .onShowCMPage, appId: appId)
     }
+     
+    @IBAction func clickCMPopupButtonTouched(_ sender: Any) {
+        ADFEventSender.sendApplicationLog(withDefinition: .clickCMPopup, appId: appId)
+    }
+
+
 ```
