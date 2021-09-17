@@ -25,17 +25,22 @@
  ④ カスタムイベントの「ラベル」と「eCPM」を設定します。<br>
  ![AdMob_Custom](images/AdMobMediation/1-1-3.png)
 
- ⑤ 広告ユニットのマッピングから「Class name」と「Parameter」を設定します。<br>
- ![AdMob_Custom](images/AdMobMediation/1-1-4.png)
+⑤ 以下の「広告種類によるClass nameとParameter」を参考に、広告ユニットのマッピングから「Class name」と「Parameter」を設定します。
+ 
  ### 広告種類によるClass nameとParameter
+ 
+ * Class nameは[Android](https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/AdMobメディエーション実装方法#広告種類によるclass-nameとparameter)と異なるのでご注意下さい。
+
 
  |広告種類|Class name|Parameter|
  | :-: | :-: | :-: |
- |動画リワード|AdfurikunAdMobReward|アドフリくんの広告ID|
- |インタースティシャル|AdfurikunAdMobInterstitial|アドフリくんの広告ID|
- |ネイティブ|AdfurikunAdMobNativeAd|アドフリくんの広告ID|
- |レクタングル|AdfurikunAdMobRectangle|アドフリくんの広告ID|
- |モバイルバナー|AdfurikunAdMobBanner|アドフリくんの広告ID|
+ |動画リワード|AdfurikunAdMobReward|アドフリくんの広告枠ID|
+ |インタースティシャル|AdfurikunAdMobInterstitial|アドフリくんの広告枠ID|
+ |ネイティブ|AdfurikunAdMobNativeAd|アドフリくんの広告枠ID|
+ |レクタングル|AdfurikunAdMobRectangle|アドフリくんの広告枠ID|
+ |モバイルバナー|AdfurikunAdMobBanner|アドフリくんの広告枠ID|
+ 
+ ![AdMob_Custom](images/AdMobMediation/1-1-4.png)
 
  ## AdMobMediationAdapterフォルダをプロジェクトに追加
  ① adnetworkフォルダにある「AdMobMediationAdapter」をXcodeプロジェクトに追加します。<br>
