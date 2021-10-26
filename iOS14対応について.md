@@ -13,7 +13,7 @@ Xcode ProjectファイルにAppTrackingTransparency Frameworkを追加してく�
 IDFAを取得するためにはアプリケーションを使うユーザからの許諾が必要になります。
 
 アプリケーションのコードで、次のようにポップアップ表示を行ってください。
-実装箇所はアプリケーションの動線に合わせて適切なところで実装をしてください。
+実装箇所は[Appleのドキュメント](https://developer.apple.com/documentation/apptrackingtransparency/attrackingmanager/3547037-requesttrackingauthorization)を参考にし、アプリケーションの動線に合わせて適切なところで実装をしてください。
 
 ```swift
         if #available(iOS 14, *) {
