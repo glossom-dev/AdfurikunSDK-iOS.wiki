@@ -109,5 +109,13 @@ import ADFMovieReward
 </details>
 
 # 4. ビルドエラーが発生する時の対応
-カスタム連携で導入するアドネットワークSDKのバージョンが開発環境によってビルドエラーが発生する時Podspecで定義されているバージョンを変更する必要があります。
+- カスタム連携で導入するアドネットワークSDKのバージョンが開発環境によってビルドエラーが発生する時Podspecで定義されているバージョンを変更する必要があります。
 詳しい内容は、[変更手順](CocoaPodsを修正して利用する場合)を参考にしてください。
+
+- 以下のビルドエラーが発生した場合、CocosPodsのバージョンを更新（v1.11.2以上）してお試し下さい。
+
+```
+~~~~~~
+/AppLovinSDK.framework/AppLovinSDK' for architecture arm64
+clang: error: linker command failed with exit code 1 (use -v to see invocation)
+```
