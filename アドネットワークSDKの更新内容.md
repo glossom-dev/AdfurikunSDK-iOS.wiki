@@ -1,5 +1,55 @@
 # アドネットワークSDKの更新内容
 
+## Adfurikun 3.12.0
+
+### AppLovin
+
+#### 10.3.7
+* Fix iPad 14.7 / 14.8 crash in ALTaskProcessAdResponse.
+* Increase stability of users being granted AppLovin rewards.
+* Increase stability of test mode.
+* Other bug fixes and stability improvements.
+
+### Five
+
+#### 20211028
+* FADInterstitial に close API を追加しました。
+
+### Nend
+
+#### 7.1.0
+* インタースティシャル広告で dismiss() メソッドで広告を閉じた場合クラッシュする不具合を修正
+* NADInterstitialLoadingDelegate プロトコルと NADInterstitialClickDelegate プロトコル内の一部メソッドのオプショナルの設定を修正
+
+### Pangle
+
+#### 4.1.0.2
+* BUVideoAdView内のplayerSeekToTimeメソッドの削除
+* IV＆RV動画のローディング時間の短縮
+* 広告動画再生完了後にアプリ音声が再生されない問題の修正 
+* 動画広告と音楽の音声干渉問題の改善
+
+#### 4.0.0.5
+* 既知のクラッシュ修正
+
+#### 4.0.0.2
+* クラッシュ モニターの追加
+* 支える SKAN 3.0
+* 画面回転モジュールの再構築
+* その他のバグが修正されました
+
+### Vungle
+
+#### 6.10.5
+* Addressed a race condition occurring on iOS 15.1 that was preventing SDK from initializing.
+* Addressed instances where adMarkup can be nil for VungleSDKHBDelegate callbacks
+* SDK compiled using Xcode 12.5
+
+#### 6.10.4
+* Fixed crashes related to SDK upgrades.
+* Fixed an issue where the publisher dashboard mute setting was getting reset at the SDK level.
+* Other minor bug fixes and stability improvements.
+
 ## Adfurikun 3.11.1
 
 ### AdColony
