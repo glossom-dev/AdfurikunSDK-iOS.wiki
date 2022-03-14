@@ -1,5 +1,118 @@
 # アドネットワークSDKの更新内容
 
+## Adfurikun 3.13.0
+
+### AppLovin
+
+#### 11.1.1
+
+* Add setZipCode: API for Direct Sold targeting.
+* Add convenience API parameters.getCustomParameters() for custom SDK adapters to retrieve custom parameters set in the UI.
+* Fix nil reward being returned if test mode is on and ad display failure occurs.
+
+#### 11.1.0 
+
+* Add APIs for native ad privacy icons.
+* Add APIs for returning Ad Unit waterfall name and Ad Unit experiment name. Code snippet examples can be found in our docs here.
+* Minor memory leak fixes and optimizations.
+* Fix crash in -[ALSdk setUserIdentifier:].
+* Fix default tag value (0) causing the native ad asset views without a tag to be mapped to the root view.
+
+#### 11.0.0
+* Native ads for MAX and AppLovin Exchange, as well as various adapters. Mediation Debugger has support for testing native test ads, but not native ads from live waterfall yet.
+* VAST 4.0/4.2 support.
+* Added the OMID SDK directly into our SDK for viewability measurement.
+* Amazon Publisher Services integration support for external publishers.
+* JS Tag Ads via MAX.
+* Direct Sold ads and ""Deep Link+"".
+* TCFv2 for pubs using standard consent frameworks - SDK will retrieve IABTCF_gdprApplies and IABTCF_TCString and remove flagged mediated networks from the waterfall and flagged DSPs from bidding.
+* 1P data passing - APIs to pass in YoB, gender, maximum ad content rating, email (hashed), phone number (hashed), keywords list, interest lists.
+* Location collection - If the permission is already granted by the app, the SDK will pass up the lat/long. This is disable-able via an API
+Ad closeability improvements.
+* Support for compiling the now-open source'd adapters. (iOS only, Android is compilable already)
+* Add RevenuePrecision API to associate ad revenue with the precision.
+* Add support for pubs to pass “custom data” to be replaced in ILRD postbacks via the URL’s {CUSTOM_DATA} macro.
+* Add support for passing in “local extra parameters” from the integration to the adapters. This is a very useful API for publishers who want to add extra functionality into the now open source’d adapters. This is used for Amazon integrations as well.
+* Fix [ALUtils topViewControllerFromKeyWindow] crash.
+
+### Five
+
+#### 20220225
+* 特定の案件配信時にiOS15ユーザーで発生しておりましたバグを修正しました。
+
+#### 20220216
+* SDK内部の実装を一部改善しました。 media user attributeを非推奨化しました。
+
+### maio
+
+#### 1.6.0
+
+* SKAdNetwork View Through トラッキングに必要な対応を実施しました。
+* アプリケーションがバックグラウンドに入った際の通信量を削減する対応を実施しました。
+* 開発環境の都合により、 Xcode13 以降をサポート対象とします。
+
+### Nend
+
+#### 7.2.0
+* nendSDK内で使用しているWKWebViewのconfigurationのプロパティを共有するクラスを追加
+* 動画広告のロードで稀にクラッシュする不具合を改修
+* 開発環境を Xcode 13 以降に変更
+
+### Pangle
+
+#### 4.2.5.6
+* その他のバグが修正されました
+
+#### 4.2.5.4
+* BUBaseRequest原因のクラッシュ問題を修正
+
+#### 4.2.5.3
+* その他のバグが修正されました
+* BUZipArchiveとシステムクラスの名前の競合問題を解決
+
+#### 4.2.0.4
+* その他のバグが修正されました
+* BUZipArchiveとシステムクラスの名前の競合問題を解決
+
+### Tapjoy
+
+#### 12.9.0
+
+* Swiftのサポートを改善するための様々な改良(nil値フラグ、戻り値の型の修正を含む)。
+*  SDKからのリクエストにパラメータが追加されました。詳細は Tapjoyにどのような情報が送信されますか? を参照してください。
+*  バグ修正。
+*  EasyAppでATTプロンプトを呼ぶ処理を修正しました。
+*  Xcode 13 にてビルドしました。
+
+### UnityAds
+
+#### 4.0.1
+* Add try/catch block when callback is not found
+* Fix duplicated callbacks and invocations ids
+
+#### 4.0.0
+
+* Cleanup public API
+* Fix crash that occurs when commiting to metadata storage from multiple threads
+* Unity Ads SDK 4.0 removes deprecated APIs that no longer provide value. For a full list please see: https://docs.unity.com/ads/DeprecatedAPIClasses.htm
+
+### Vungle
+
+#### 6.10.6
+* Integrated iOS Publisher SDK v6.10.6
+* Integrated Android Publisher SDK v6.10.3
+* Integrated Windows Publisher SDK v6.10.1
+
+#### 6.10.5
+* Addressed a race condition occurring on iOS 15.1 that was preventing SDK from initializing.
+* Addressed instances where adMarkup can be nil for VungleSDKHBDelegate callbacks
+* SDK compiled using Xcode 12.5
+
+#### 6.10.4
+*  Fixed crashes related to SDK upgrades.
+*  Fixed an issue where the publisher dashboard mute setting was getting reset at the SDK level.
+*  Other minor bug fixes and stability improvements.
+
 ## Adfurikun 3.12.0
 
 ### AppLovin
