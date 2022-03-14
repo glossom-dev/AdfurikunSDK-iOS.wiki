@@ -50,7 +50,6 @@ http://guides.cocoapods.org/using/using-cocoapods.html
 |Vungle|6006|
 |Five|6008|
 |NendAd|6009|
-|FAN|6016|
 |Pangle|6017|
 |AdMob|6019|
 
