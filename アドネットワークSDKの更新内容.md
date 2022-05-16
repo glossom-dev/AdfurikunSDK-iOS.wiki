@@ -1,5 +1,114 @@
 # アドネットワークSDKの更新内容
 
+## Adfurikun 3.14.0
+
+### AdColony
+
+#### 4.8.0
+
+* Changed configure interface, deprecated old one
+* Allow banner ad request to be made without UIViewController at the time of request
+* Updated OM SDK to v1.3.30 (fix javascript crash)
+* Fixed SDK overwriting app audio session category
+* Fixed ad freeze due to untimely setting of audio session
+* Fixed app freeze if user manages to close the ad while store view is being loaded
+* Fixed NSInvalidArgumentException '[__NSPlaceholderDictionary initWithObjects:forKeys:count]: attempt to insert nil'
+
+### AppLovin
+
+#### 11.3.3
+* Minor optimizations and fixes.
+
+#### 11.3.2
+* Initial support for native ads Ad Placer API. (docs)
+* Fix AppLovin Exchange native ads +[ALNativeAd openURL:] crash.
+
+#### 11.3.1
+* Fix +[ALUtils topViewControllerFromKeyWindow] crash.
+* Redesign privacy icon redesign for ALX native ads.
+
+#### 11.3.0
+* Various native ad fixes and optimizations.
+* Mediation Debugger updates.
+
+#### 11.2.1
+* Add new API for passing in view controller to present fullscreen ads.
+* Fix Mediation Debugger error logs related to custom networks.
+* Fix AppLovin native ads rendering duplicate privacy icons.
+* Fix -[ALSdk sharedWithKey:Settings: ] crash.
+
+#### 11.2.0
+* Add native ads late view binding API - to be able to pre-load the native ad and render it later.
+* Refactor {CUSTOM_DATA} and {USER_ID} APIs from ad load to impression level.
+
+#### 11.1.2
+* If auto-refresh is stopped, do not schedule error refresh and just call the ad load failure callback since publishers were expecting an ad load failure callback from their loadAd call.
+* Fix SDK not firing ad load failure callback if auto-refresh is enabled and ad fails to load.
+* API via -[MAAd size] for returning underlying ad view size due to the variable dimensions of Google's adaptive banners. Min AdMob adapter version 8.13.0.7 & min GAM adapter version 8.13.0.6.
+* Update OMID SDK verison to 1.3.30
+* Fix discrepancy issues with AppLovin Exchange native ads impression tracking.
+* Fix WKWebview crash relating to JS Tags.
+* Ignore cleartext traffic errors to an incomplete integration/warning so we do not block publishers from testing via MD.
+
+### maio
+
+#### 1.6.1
+* 多数のゾーンを利用しているメディアにおいて、広告リソースを多重にダウンロードしてしまう場合がある問題を修正しました。
+
+### Nend
+
+#### 7.3.0
+* SKAdNetwork Version 3.0 に対応
+
+### Pangle
+
+#### 4.3.1.9
+* BUUnionEnviornmentに関わるクラッシュを修正しました。
+* timeoutの問題を修正しました。
+* 日本語場合にFeedback画面崩れバグを修正しました。
+
+#### 4.3.0.5
+* XcodeでRBSAssertionErrorDomain関連ビルドエラーを修正しました。
+* BUUSettingService関連クラッシュを修正しました。
+* その他のバグが修正されました
+
+#### 4.3.0.4
+* アプリオープン広告をサポート
+* 画像のローディング方式を改善
+* BUUserAgentHelper関連クラッシュ問題を修正しました。
+* その他のバグが修正されました
+
+### Tapjoy
+
+#### 12.10.0
+
+* setUserId メソッドは非推奨となりました。 setUserIdWithCompletion()をお使いください。
+* バグ修正。
+
+### UnityAds
+
+#### 4.2.1
+* Fix crash related to UADSTimer
+
+#### 4.2.0
+* Add check for AppDelegate supportedInterfaceOrientationsForWindow
+
+#### 4.1.0
+* Add callback for getToken public API (beta)
+* Improved token availability
+
+### Vungle
+
+#### 6.11.0
+* Added support for Native Ads format for non-HB placements (closed beta)
+* Support for custom App Store product pages
+* COPPA API support (advanced setting)
+* Support of deep-linking URLs into other apps
+* In-app bidding enhancements
+* Caching improvements for HB placements
+* Fixed an issue to prevent HB banners from auto refreshing in mediated scenarios
+* Removed the unused VungleSDKNativeAds public header
+
 ## Adfurikun 3.13.0
 
 ### AppLovin
