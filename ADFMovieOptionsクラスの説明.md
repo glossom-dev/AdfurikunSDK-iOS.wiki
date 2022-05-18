@@ -29,18 +29,6 @@ ADFLogLevel | ログレベル
 
 アドフリくんのバージョンを返します。
 
----
-```objc
-+ (void)setUserGender:(ADFMovieOptions_Gender)gender;
-+ (ADFMovieOptions_Gender)getUserGender;
-```
-gender | 性別
-:--- | :---
-`ADFMovieOptions_Gender_Other` | その他
-`ADFMovieOptions_Gender_Male` | 男性
-`ADFMovieOptions_Gender_Female` | 女性
-
-アプリユーザーの性別を設定します。
 
 ---
 
@@ -69,19 +57,6 @@ testMode | テストモード設定
 `NO` | 本番モード
 
 広告をテストモードで配信するかを設定します。アプリをリリースする時は`NO`にして下さい。
-
----
-
-```objc
-+ (void)setUserAge:(int)age;
-+ (int)getUserAge;
-```
-
-パラメータ | 説明
-:--- | :---
-`age ` | 年齢
-
-アプリユーザーの年齢を設定します。
 
 ---
 
