@@ -48,4 +48,5 @@
 * [[GDPR関連設定方法]]
 
 ### トラブルシューティング
+* [[広告取得に失敗する場合]]
 * [FAQ](https://support.adfurikun.jp/hc/ja)
