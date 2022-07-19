@@ -84,6 +84,23 @@ testMode | テストモード設定
 
 ---
 
+```objc
++ (void)setRegion:(ADFMovieOptionsRegion)region;
++ (ADFMovieOptionsRegion)getRegion;
+```
+`ADFMovieOptionsRegion ` | 地域設定情報
+:--- | :---
+`ADFMovieOptionsRegionDeviceSetting` | 端末の設定を使う、Default値
+`ADFMovieOptionsRegionJapan` | 地域を日本として設定する
+`ADFMovieOptionsRegionForeign` | 地域を海外として設定する
+
+アドフリくんSDKは端末の言語設定を見て地域情報を判断して配信情報で使っています。[FAQ](https://support.adfurikun.jp/hc/ja/articles/360023114033-アドフリくんのSDKについて-iOS-Android-)
+ただ、端末の設定によって国内のみ配信されるアプリケーションで地域を海外だと判断されて想定している配信情報が動作しないケースなどがあります。
+
+このように、アプリケーションが配信される地域が国内のみ、または海外のみの場合には端末の設定ではなくてアプリケーションで設定することで配信情報が正常に動くようになります。
+
+---
+
 # ADFEventSender
 
 ```objc
