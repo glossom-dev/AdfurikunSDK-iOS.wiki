@@ -52,6 +52,7 @@ http://guides.cocoapods.org/using/using-cocoapods.html
 |NendAd|6009|
 |Pangle|6017|
 |AdMob|6019|
+|IronSource|6110|
 
 例：
 ApplovinとNendを利用する場合

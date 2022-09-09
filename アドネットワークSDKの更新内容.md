@@ -1,5 +1,78 @@
 # アドネットワークSDKの更新内容
 
+## Adfurikun 3.15.0
+
+### AdColony
+
+#### 4.9.0
+
+* Added adColonyAdViewDidShow: api to AdView delegate
+* Fixed crash (SIGSEGV/fwrite)
+
+### AppLovin
+
+#### 11.4.3
+
+* Add support for recognizing WebView clicks based on interaction - to fix JS tags / DS ads opening click destinations within WebView.
+* Add public API +[ALUtils isSimulator] which uses the same logic as our internal SDK when automatically enabling test ads for simulators.
+* Ad Placer fixes.
+* Support sharing ad response via Creative Debugger when a mail app is not installed.
+* Fix Fatal Exception: UIApplicationInvalidInterfaceOrientation Supported orientations has no common orientation with the application, and [ALStoreKitProductViewController shouldAutorotate] is returning YES crash.
+* Fix setting of ALX native ad image data on main queue even if it is cached.
+* Fix Mediation Debugger displaying ""Not Initialized"" for AppLovin. This was a cosmetic issue.
+* Alert mediated SDK error code and message on ad display failures.
+
+#### 11.4.2
+
+* Add APIs for getting the fullscreen ad display error code and message. This will be available under [MAError mediatedNetworkErrorCode] and -[MAError mediatedNetworkErrorMessage], in the -[MAAdDelegate didFailToDisplayAd:withError:] callback.
+* Add API -[MANativeAd mainImage] to retrieve the main image (media content). Note that this should use for ancillary purposes such as decor, but you must continue to render ads through MANativeAdLoader.
+* Fix native ads impression not fired if main image (media view) is not used.
+* Fix manual impressions not firing for subsequent ads when reusing their native ad views.
+* Fix concurrency crash with -[ALSdkSettings extraParameters].
+* Fix app hangs due to networking call for some ALX VAST ads.
+
+#### 11.4.1
+
+* Remove AppLovin Exchange native ads clicking through on touch, including through the options view.
+* Add measures against AppLovin Exchange banner/MREC ads automatically expanding without user interaction.
+* Fix native ads nativeAdLoader.revenueDelegate = self not deallocating self due to retain cycle. #110
+
+#### 11.4.0
+
+* Official release of native ads Ad Placer API. Please refer to our docs here.
+* Create first-class API -[MAAd DSPName] and -[MAAd DSPIdentifier] for getting DSP name for AppLovin Exchange ads.
+* Add support for BidMachine.
+* Optimizations for integrations with different custom SDK adapters.
+* Support for more native ad AppLovin Exchange DSPs.
+* Official release for Ad Placer (see above).
+* Support for more native ad AppLovin Exchange DSPs.
+* Remove native ad asset requirement for manual native ads for AppLovin adapter. Template native ads still require title.
+* Add aspect ratio API for the adapters that support it via -[MANativeAd mediaContentAspectRatio].
+* Fix Direct Sold revenue events not firing.
+* Fix Direct Sold clicks not opening up in Safari.
+* Fix SKPaymentQueue crash.
+* Fix revenue callback not firing in test mode on iOS.
+* Fix ALDataCollector crash.
+
+### Five
+
+#### 20220630
+
+* StoreKitを開いた直後に閉じると操作不能になることがあるバグを修正しました。
+* 動画広告にロードインジケーターを追加しました。ロードインジケーターは初回ロード時、ストール時に表示されます。
+
+#### 20220607
+
+* リサイズ時に広告表示が崩れる問題を修正しました。
+* SDKの初期化を非メインスレッドでも実行可能にしました。
+* 内部ロジックを改善しました。
+
+### maio
+
+#### 1.6.2
+
+* プレイアブル広告におけるアプリ内ストア表示の振る舞いについて、一部修正しました。
+
 ## Adfurikun 3.14.0
 
 ### AdColony
