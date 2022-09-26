@@ -1,5 +1,14 @@
 # アドネットワークSDKの更新内容
 
+## Adfurikun 3.15.1
+
+### ironSource
+
+#### 7.2.5
+
+* Support Banners in external mediations
+
+
 ## Adfurikun 3.15.0
 
 ### AdColony
