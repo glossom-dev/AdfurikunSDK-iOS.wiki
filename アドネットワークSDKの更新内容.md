@@ -1,5 +1,95 @@
 # アドネットワークSDKの更新内容
 
+## Adfurikun 3.15.2
+
+### AppLovin
+
+#### 11.5.4
+* Improved native ads demand for AppLovin exchange.
+* Fix lag with some video ads.
+* Re-show options view for any AL native test ad.
+* Fix NSInvalidArgumentException crash in ALConnectionManager.
+* Fix -[NSDictionary al_stringForKey:] NSInvalidArgumentException crash.
+* Fix -[ALAdReviewManager registerCreativeIdentifierDelegate:] crash.
+* Deprecate -[MA*RewardedAdDelegate didStartRewardedVideoForAd:] and -[MARewardedAdDelegate didCompleteRewardedVideoForAd:]. These callbacks will be removed in a future SDK release.
+* Fix Mediation Debugger init status incorrectly showing ""Not Initialized"".
+
+#### 11.5.3
+
+* Fix crash related to the React Native plugin.
+
+#### 11.5.2
+
+* Update min Xcode version to 13.2.1 from 13.0.
+* Fix SDK Swift Package Manager distribution.
+* Fix several warnings from Main thread checker.
+* Deprecate -[ALSdkConfiguration consentDialogState].
+
+#### 11.5.1
+
+* Fix -[MANativeAd mediaContentAspectRatio] API returning a nan.
+* Fix view alignment for native ad medium templates when app icon is missing.
+* Fix graphic-only rewarded ads potentially not rewarding on click.
+* Display network-specific error code and message for ad load errors in Mediation Debugger.
+
+#### 11.5.0
+
+* App Open ads release.
+* Fix iOS 15.7 -[ALStoreKitProductViewController sceneDisconnected:] crashes. Note that this crash only occurs when user exits the app so UX is not affected.
+
+#### 11.4.4
+
+* Update min Xcode version to 13.0 from 12.5.
+* Fix cached SKOverlay not being cleared when an ad is dismissed quickly after the StoreKit is shown.
+* Fix Ad Review creative ID not available in the ad hidden callback.
+* Ad Placer fixes.
+* Fix double some placements having URL-unsafe characters being double-encoded.
+* Display Init Ad Unit IDs (Selective Init IDs) if available.
+* Show live network name when live network is selected.
+* Explicitly disable adaptive banners.
+* Better native ads test mode support.
+* Better Amazon TAM testing support.
+* Add support for live native ads configured for manual integration
+
+### maio
+
+#### 1.6.3
+* 排他制御の問題で、一部予期せぬクラッシュが発生する問題に対応しました。
+
+### Nend
+
+#### 7.4.0
+* iOS 16 で SKAdNetwork の広告のロードが失敗する不具合の修正
+* iOS 16 で 広告の回転制御が正常に行えない場合がある不具合の修正
+* バナー広告で意図しないレイアウトで表示される場合がある不具合の修正
+* 動画広告を閉じる際にまれにクラッシュする不具合の修正
+* 動画広告再生時に releaseVideoAd() を呼び出した場合、広告が正常に閉じられない不具合を修正
+* 動画広告と動画ネイティブ広告のオプション設定からユーザーIDとユーザー属性の設定を廃止
+* Minimum Deployment Targetを iOS 10.0 に変更
+* その他、内部処理の修正
+
+### Tapjoy
+
+#### 12.11.0
+* Podspec および EasyApp から PassKit への依存を削除しました。
+* EasyApp UI をアップデートしてノッチへ対応しました。
+* iOS 15.7 で発生する AppStore に関する sceneDisconnected クラッシュを修正しました。
+
+### UnityAds
+
+#### 4.4.1
+* Generate gmae session id and save to storage
+* Add sdkVersion and sdkVersionName to minimal device reader
+* Fix a build error when using SDK public api via swift
+
+#### 4.4.0
+* Network performance improvements
+
+#### 4.3.0
+
+* Introduce UnityAdsShowError.TIMEOUT when not able to show under specified time frame.
+* Fixed bug when show failed callback was fired when ad was closed at the start of show
+
 ## Adfurikun 3.15.1
 
 ### ironSource
