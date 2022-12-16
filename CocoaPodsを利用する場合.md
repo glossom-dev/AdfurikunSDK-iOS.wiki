@@ -53,6 +53,8 @@ http://guides.cocoapods.org/using/using-cocoapods.html
 |Pangle|6017|
 |AdMob|6019|
 |ironSource|6110|
+|Mintegral|6120|
+|Zucks|6150|
 
 例：
 ApplovinとNendを利用する場合
