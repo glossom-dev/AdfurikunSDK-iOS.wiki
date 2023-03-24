@@ -64,9 +64,6 @@ pod 'AdfurikunSDK-iOS/AppLovin'
 pod 'AdfurikunSDK-iOS/NendAd'
 ```
 
-AfiOを使う場合、現アドフリくんでサポートするAdnetworkの中で、CocoaPodsを対応してないため、CocoaPodsを使う方式ではAfiO広告が使えなくなります。
-ですので、AfiOを使う場合には、[[手動で追加する場合]]を参考してAfiOとFiveのみ手動インストールをしてください。
-
 
 3. ライブラリをインストール
 
