@@ -50,6 +50,7 @@ http://guides.cocoapods.org/using/using-cocoapods.html
 |Vungle|6006|
 |Five|6008|
 |NendAd|6009|
+|Afio|6010|
 |Pangle|6017|
 |AdMob|6019|
 |ironSource|6110|
@@ -64,8 +65,13 @@ pod 'AdfurikunSDK-iOS/AppLovin'
 pod 'AdfurikunSDK-iOS/NendAd'
 ```
 
+3. AdMob SDKは最新バージョンが設置されます。もし、アプリケーションで導入するバージョンが違う場合はPodfileにAdMob SDKをバージョン指定して導入することでそのバージョンが導入できます。
 
-3. ライブラリをインストール
+```
+  pod 'Google-Mobile-Ads-SDK', '9.10.0'
+```
+
+4. ライブラリをインストール
 
     - ライブラリの新規追加の場合
       ```
@@ -76,7 +82,7 @@ pod 'AdfurikunSDK-iOS/NendAd'
       $ pod update
       ```
 
-4. .xcworkspaceを開いてアプリを開発する
+5. .xcworkspaceを開いてアプリを開発する
 
     - 自動生成されたファイル **プロジェクト名.xcworkspace**を開き、アプリの開発を行います。
     - AdMobを導入した場合は、Info.plistにアプリID設定が必要になります。設定をしない場合はアプリ起動直後にクラッシュが発生します。[参考](https://developers.google.com/admob/ios/quick-start?hl=ja#update_your_infoplist)
