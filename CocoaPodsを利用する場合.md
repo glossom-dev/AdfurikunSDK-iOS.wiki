@@ -55,6 +55,7 @@ http://guides.cocoapods.org/using/using-cocoapods.html
 |AdMob|6019|
 |ironSource|6110|
 |Mintegral|6120|
+|Fyber|6140|
 |Zucks|6150|
 
 例：
