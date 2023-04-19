@@ -1,5 +1,149 @@
 # アドネットワークSDKの更新内容
 
+## Adfurikun 3.18.0
+
+### AppLovin
+
+#### 11.8.2
+* Redesign native ad templates.
+* Ensure MAAd in didPayRevenueForAd: callback is up-to-date with latest ad data.
+* Minor bug fixes and improvements.
+
+#### 11.8.1
+* Fix app hangs from -[ALVideoPlayer durationSeconds].
+* Minor bug fixes and improvements.
+
+#### 11.8.0
+* Add support for Direct Sold native ad VAST videos.
+* Creative Debugger will now include user id for ad reports, to be used for Ad Review User Journey.
+* Fix native banners not centered.
+* Add support for passing extra info from adapters to ad callbacks.
+
+#### 11.7.1
+* Add back Xcode 13.2.1 support.
+* Add support for native ad star ratings for manual integrations (docs).
+* Add support for star rating for ALX native ads.
+* Reduce disk writes.
+* Fix SDK's initialization callback not firing when there is no connectivity.
+* Fix Creative Debugger unable to close.
+
+#### 11.7.0
+* The consent flow (ALConsentFlowSettings) is officially deprecated and will be removed in the next SDK release.
+* Add support for native ad star ratings for manual integrations (docs).
+* Fix EXC_BAD_ACCESS crash.
+* Add support to Mediation Debugger to be able to share the correct SKAdNetwork Info.plist XML if currently invalid.
+* Fix various app-ads.txt Mediation Debugger issues.
+* Other performance enhancements and fixes.
+
+#### 11.6.1
+* Fix Mediation Debugger app-ads.txt error.
+* Fix edge case on first sessions only where loadAd() may not return a callback depending on network conditions.
+* Fix incorrect/larger -[MAAd requestLatency] values.
+* Memory leak fixes.
+
+### Five
+
+#### 20230215
+* 内部ロジックを改善しました。
+
+#### 20221226
+* サポートする下限iOSバージョンを11に引き上げました。
+* 非推奨APIのFADDelegateを削除しました。移行が済んでいない方はマイグレーションガイド (opens new window)を参考に移行してください。
+* 内部ロジックを改善しました。
+
+### Mintegral
+
+#### 7.3.4
+* Fixed bug
+
+#### 7.3.3
+* SDK optimization
+
+#### 7.3.1
+* SDK optimization
+
+#### 7.3.0
+* Performance improvements
+
+#### 7.2.9
+* COPPA API support
+
+#### 7.2.8
+* Performance improvements
+
+#### 7.2.7
+* Performance improvements
+
+#### 7.2.6
+* Fix the problem that admob integrated MTGMediaView will not be able to display image
+
+#### 7.2.5
+* Performance improvements
+
+### Nend
+
+#### 8.0.0
+* XCFrameworkに変更
+* SKAdNetwork 4.0 対応
+* NADView の nendSpotID プロパティをNSNumber型に変更
+* 動画広告でエンドカードのレイアウトが想定外となる場合がある不具合を修正
+* 動画ネイティブでnadNativeVideoViewDidStartPlay() が複数回呼び出される不具合を修正
+* 動画リワードでnadRewardVideoAdDidClose() が複数回呼び出される不具合を修正
+* 非推奨となっていたプロパティ, メソッドの削除
+ * 全般的にspotId(String型)を削除
+ * 全般的にisOutputLogを削除
+ * NADInterstitialDelegateプロトコルを削除
+ * delegateプロパティを削除
+ * 動画広告でのUserFeature, UserIDを削除
+* その他、内部処理の修正
+
+### Pangle
+
+#### 4.8.1.0
+* dsp 横画面表示の例外を修正
+* その他のバグが修正されました
+
+#### 4.8.0.9
+* dsp html の時折のロード失敗の問題を修正
+* その他のバグが修正されました
+
+####4.8.0.7
+* CoreLocation と MapKit の依存関係を削除する
+* アラビア語地域の横画面プレーヤーの全画面ボタンの間隔を修正
+* その他のバグが修正されました
+
+#### 4.8.0.6
+* SKStoreProductViewController のクラッシュの問題を修正
+* Pangle sdk と unity sdk を同時に統合することで発生するクラッシュの問題を修正
+* その他のバグが修正されました
+　https://www.pangleglobal.com/integration/integrate-pangle-sdk-for-ios
+* Banner広告のランディングページを閉じた後、音が消えない問題を修復
+* Native広告が横向きに表示する場合、ランディングページに閉じるボタンがない問題を修復
+* その他のバグが修正されました
+
+### UnityAds
+
+#### 4.6.1
+* Restored Xcode 13 support.
+
+#### 4.6.0
+* Updated the support library version to maintain demand performance.
+* Optimized Swift performance.
+* Improved Banner life cycle performance.
+* Fixed an issue to allow you to use a previous version of the Unity Ads SDK.
+
+#### 4.5.0
+* Reduced number of requests that take place during initialization
+* Adjust request retry logic under certain known error conditions
+
+### Vungle
+
+#### 6.12.3
+* Bug fixes
+
+#### 6.12.2
+* Performance optimizations & bug fixes
+
 ## Adfurikun 3.15.2
 
 ### AppLovin
