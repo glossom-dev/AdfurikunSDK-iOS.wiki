@@ -51,24 +51,6 @@
 * 非推奨APIのFADDelegateを削除しました。移行が済んでいない方はマイグレーションガイド (opens new window)を参考に移行してください。
 * 内部ロジックを改善しました。
 
-### IronSource
-
-#### 7.3.0
-* Test suite (beta) support
-* Support XCode 14.2 for iOS
-* Change the minimum supported iOS version to iOS 10
-* Remove core location framework from ironSourceSDK podspec
-* Add APS to the integration helper
-* Add crash protections and bug fixes
-* Adapters Compatibility Breakage
-* Find all deprecated and removed APIs here.
-* Important! This SDK version requires you to update all your network adapters to the latest version
-
-#### 7.2.7
-* Support for banner callbacks per instance which will allow multiple loads of different instances under third party mediations
-* Bug fix for banner display under third party mediations
-* Add the ability to support async token for mediated networks
-
 ### Mintegral
 
 #### 7.3.4
