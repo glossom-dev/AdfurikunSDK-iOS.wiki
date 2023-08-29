@@ -11,7 +11,7 @@ Podfileのバージョン指定を変更することでアドフリくんSDK及�
 - **`ADFMovieReward.xcframework`**
 - **`adnetworks/`** フォルダ内の各アドネットワークの**SDK**と**アダプタファイル**<sup>*1</sup>
 
-<span style="font-size:14px">*1 各アドネットワークのフォルダにある600X.h, 600X.mファイル</span>
+<span style="font-size:14px">*1 各アドネットワークのフォルダにある60XX.h, 60XX.mファイル</span>
 
 ### アップデート方法
 
@@ -25,16 +25,17 @@ Podfileのバージョン指定を変更することでアドフリくんSDK及�
 
 ```
 [アドネットワーク]
-・Maio SDKをアップデート(1.2.18)
-・アドネットワークアダプタの更新（UnityAds, Maio, Five）
+・AppLovin SDKをアップデート（11.10.1）<br>
+・Five SDKをアップデート（20230609）<br>
+・Fyber SDKをアップデート（8.2.2）<br>
 ```
 
 上記のような変更履歴の場合、以下のファイルとフォルダを更新してください。
 
 - `ADFMovieReward.xcframework`
-- `adnetworks/UnityAds`
-- `adnetworks/Maio`
+- `adnetworks/AppLovin`
 - `adnetworks/Five`
+- `adnetworks/Fyber`
 
 ## 更新した後ビルドエラーが発生する時の対応
 
