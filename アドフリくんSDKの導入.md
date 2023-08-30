@@ -18,7 +18,8 @@ http://guides.cocoapods.org/using/getting-started.html
     ```
     $ pod setup
     ```
-
+    
+CocoaPodsはv1.11.2以上の最新バージョンを使ってください。
 
 ### 2. アドフリくんSDKを導入する
 
@@ -86,59 +87,6 @@ pod 'AdfurikunSDK-iOS/NendAd'
       $ pod update
       ```
 
-### 3. ビルドエラーが発生する時の対応
-
-**TODO : FAQの方に移動**
-
-- カスタム連携で導入するアドネットワークSDKのバージョンが開発環境によってビルドエラーが発生する時Podspecで定義されているバージョンを変更する必要があります。
-詳しい内容は、[変更手順](CocoaPodsを修正して利用する場合)を参考にしてください。
-
-- 以下のビルドエラーが発生した場合、CocosPodsのバージョンを更新（v1.11.2以上）してお試し下さい。
-
-```
-~~~~~~
-/AppLovinSDK.framework/AppLovinSDK' for architecture arm64
-clang: error: linker command failed with exit code 1 (use -v to see invocation)
-```
-
-**TODO : PodspecのPathを設定する方法をFAQの方に移動**
-
-# 1. 概要
-
-カスタム連携で導入できるFAN, AdMob, MoPubの場合、開発環境によってはpodspecに書いてあるバージョンではビルドが出来ないケースがあります。その時にはアドフリくんSDKでサポートする[バージョン範囲内](アドネットワークとサポートする広告情報)ならどのバージョンを入れても動作には問題ありません。
-
-# 2. 手順
-
-### a. PodspecをD/Lする
-
-[Link](https://github.com/glossom-dev/AdfurikunSDK-iOS/blob/master/AdfurikunSDK-iOS.podspec)からPodspecファイルをD/Lします。
-
-### b. Podspecを修正する
-
-ビルドが出来ないアドネットワークSDKのバージョン情報を修正します。
-
-```
-  s.subspec 'AdMob' do |admob|
-    admob.dependency 'AdfurikunSDK-iOS/Core'
-    admob.dependency 'Google-Mobile-Ads-SDK', '7.64.0'  ★　ここ
-    admob.source_files = '**/adnetworks/AdMob/*.{h,m}'
-    admob.resource = '**/adnetworks/AdMob/*.txt'
-  end
-```
-
-インストールするバージョン情報は開発環境によって違いますので、各アドネットワークのドキュメントを参考してください。
-
-また、カスタム連携以外のアドネットワークSDKのバージョンに対しては変更することで正常動画できない可能性がありますので、変更しないでください。
-
-### c. Podfileを変更する
-
-修正したPodspecファイルをXcode Project Folderにコピーしておきます。
-
-その後、Podfileの中身を修正することで、修正したPodspecファイルをベースで各SDKをインストールすることが出来ます。
-
-```
-  pod 'AdfurikunSDK-iOS', :podspec => './AdfurikunSDK-iOS.podspec'　★ Pathは環境に合わせる
-```
 
 ## 手動で追加する場合
 
@@ -147,22 +95,20 @@ clang: error: linker command failed with exit code 1 (use -v to see invocation)
 **TODO : SDKをD/Lする手順追加**
 
 ① アドフリくんの管理画面にログインします。<br>
-② 「広告枠」タブの「広告枠」→対象とする広告枠名のリンクをクリックします。<br>
-③ 表示された下記の赤枠部分が<span style="color:red;"><u>広告枠ID(App ID)</u></span>です。これをコピーして使用します。
-
-④`ADFMovieReward.xcframework`をXcodeにドラッグ&ドロップします。<br>
+② 「ダウンロード」タブの「各種ダウンロード」メニューから必要なSDKをダウンロードします。
+③ ファイルを解凍して`ADFMovieReward.xcframework`をXcodeにドラッグ&ドロップします。<br>
 「Add to targets」で対象のプロジェクトを選択してFinishを押下します。
  
 ![Sdk Setting](images/sdkSetting/1-1-1.png)
 
-⑤同様に使用するアドネットワークフォルダをXcodeにドラッグ&ドロップします。<br>
+④ 同様に使用するアドネットワークフォルダをXcodeにドラッグ&ドロップします。<br>
 
-⑥**Build Phases > Link Binary With Libraries** を展開して+ボタンを押下します。<br>
+⑤ **Build Phases > Link Binary With Libraries** を展開して+ボタンを押下します。<br>
 [[フレームワーク情報]]を参考にフレームワーク・ライブラリを追加します。
 
 ![Sdk Setting](images/sdkSetting/1-1-2.png)
  
-⑦**Targets > Build Settings > Linking > Other Linker Flags**を展開して、下記の2つのリンカーフラグを設定してください。
+⑥ **Targets > Build Settings > Linking > Other Linker Flags**を展開して、下記の2つのリンカーフラグを設定してください。
 
 - `-ObjC`
 - `-fobjc-arc`
