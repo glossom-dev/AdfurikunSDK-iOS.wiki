@@ -92,10 +92,8 @@ pod 'AdfurikunSDK-iOS/NendAd'
 
 ### プロジェクトへの AdfurikunSDK 追加
   
-**TODO : SDKをD/Lする手順追加**
-
 ① アドフリくんの管理画面にログインします。<br>
-② 「ダウンロード」タブの「各種ダウンロード」メニューから必要なSDKをダウンロードします。
+② 「ダウンロード」タブの「各種ダウンロード」メニューから必要なSDKをダウンロードします。<br>
 ③ ファイルを解凍して`ADFMovieReward.xcframework`をXcodeにドラッグ&ドロップします。<br>
 「Add to targets」で対象のプロジェクトを選択してFinishを押下します。
  
