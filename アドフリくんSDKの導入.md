@@ -49,12 +49,12 @@ http://guides.cocoapods.org/using/using-cocoapods.html
 |AppLovin|6000|
 |UnityAds|6001|
 |AdColony|6002|
-|Maio|6004|
+|maio|6004|
 |Tapjoy|6005|
 |Vungle|6006|
 |Five|6008|
 |NendAd|6009|
-|Afio|6010|
+|AfiO|6010|
 |Pangle|6017|
 |AdMob|6019|
 |ironSource|6110|
