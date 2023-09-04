@@ -1,5 +1,8 @@
+# SDKの導入方法
 
-# 1. CocoaPodsをインストール
+## CocoaPodsを使う場合
+
+### 1. CocoaPodsをインストール
 
 ＜公式ガイド＞  
 http://guides.cocoapods.org/using/getting-started.html
@@ -15,9 +18,10 @@ http://guides.cocoapods.org/using/getting-started.html
     ```
     $ pod setup
     ```
+    
+CocoaPodsはv1.11.2以上の最新バージョンを使ってください。
 
-
-# 2. アドフリくんSDKを導入する
+### 2. アドフリくんSDKを導入する
 
 ＜公式ガイド＞  
 http://guides.cocoapods.org/using/using-cocoapods.html
@@ -45,12 +49,12 @@ http://guides.cocoapods.org/using/using-cocoapods.html
 |AppLovin|6000|
 |UnityAds|6001|
 |AdColony|6002|
-|Maio|6004|
+|maio|6004|
 |Tapjoy|6005|
 |Vungle|6006|
 |Five|6008|
 |NendAd|6009|
-|Afio|6010|
+|AfiO|6010|
 |Pangle|6017|
 |AdMob|6019|
 |ironSource|6110|
@@ -83,45 +87,32 @@ pod 'AdfurikunSDK-iOS/NendAd'
       $ pod update
       ```
 
-5. .xcworkspaceを開いてアプリを開発する
 
-    - 自動生成されたファイル **プロジェクト名.xcworkspace**を開き、アプリの開発を行います。
-    - AdMobを導入した場合は、Info.plistにアプリID設定が必要になります。設定をしない場合はアプリ起動直後にクラッシュが発生します。[参考](https://developers.google.com/admob/ios/quick-start?hl=ja#update_your_infoplist)
+## 手動で追加する場合
 
-key | AdMobの管理画面で作成したアプリID
-:--- | :---
-`GADApplicationIdentifier ` | アプリID
+### プロジェクトへの AdfurikunSDK 追加
+  
+① アドフリくんの管理画面にログインします。<br>
+② 「ダウンロード」タブの「各種ダウンロード」メニューから必要なSDKをダウンロードします。<br>
+③ ファイルを解凍して`ADFMovieReward.xcframework`をXcodeにドラッグ&ドロップします。<br>
+「Add to targets」で対象のプロジェクトを選択してFinishを押下します。
+ 
+![Sdk Setting](images/sdkSetting/1-1-1.png)
 
-# 3. ビルド
-任意の`swift`（または`Objective-C`）ファイルに以下の`import`文を記述し、一旦ビルド (`Clean Build Folder`)します。  
-エラーが発生せずにビルドが成功すれば、正常に SDK が追加できています。広告SDKの実装に進んで下さい。
+④ 同様に使用するアドネットワークフォルダをXcodeにドラッグ&ドロップします。<br>
 
-<details open>
-<summary><u><b>Swift</b></u></summary>
+⑤ **Build Phases > Link Binary With Libraries** を展開して+ボタンを押下します。<br>
+[[フレームワーク情報]]を参考にフレームワーク・ライブラリを追加します。
 
-```swift
-import ADFMovieReward
-```
+![Sdk Setting](images/sdkSetting/1-1-2.png)
+ 
+⑥ **Targets > Build Settings > Linking > Other Linker Flags**を展開して、下記の2つのリンカーフラグを設定してください。
 
-</details>
+- `-ObjC`
+- `-fobjc-arc`
 
-<details>
-<summary><u><b>Objective-C</b></u></summary>
+<span style="color:red;">※ 上記でビルドが通らない場合 、下記リンカーフラグの追加をお試し下さい。</span>
 
-```objc
-#import <ADFMovieReward/ADFmyMovieReward.h>
-```
+- `-all_load`
 
-</details>
-
-# 4. ビルドエラーが発生する時の対応
-- カスタム連携で導入するアドネットワークSDKのバージョンが開発環境によってビルドエラーが発生する時Podspecで定義されているバージョンを変更する必要があります。
-詳しい内容は、[変更手順](CocoaPodsを修正して利用する場合)を参考にしてください。
-
-- 以下のビルドエラーが発生した場合、CocosPodsのバージョンを更新（v1.11.2以上）してお試し下さい。
-
-```
-~~~~~~
-/AppLovinSDK.framework/AppLovinSDK' for architecture arm64
-clang: error: linker command failed with exit code 1 (use -v to see invocation)
-```
+![Sdk Setting](images/sdkSetting/1-1-3.png)

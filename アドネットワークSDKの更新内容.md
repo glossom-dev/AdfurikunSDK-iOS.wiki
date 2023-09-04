@@ -1,6 +1,6 @@
 # アドネットワークSDKの更新内容
 
-## Adfurikun 3.18.0
+## アドフリくんSDK 3.18.0
 
 ### AppLovin
 
@@ -144,7 +144,7 @@
 #### 6.12.2
 * Performance optimizations & bug fixes
 
-## Adfurikun 3.15.2
+## アドフリくんSDK 3.15.2
 
 ### AppLovin
 
@@ -234,7 +234,7 @@
 * Introduce UnityAdsShowError.TIMEOUT when not able to show under specified time frame.
 * Fixed bug when show failed callback was fired when ad was closed at the start of show
 
-## Adfurikun 3.15.1
+## アドフリくんSDK 3.15.1
 
 ### ironSource
 
@@ -243,7 +243,7 @@
 * Support Banners in external mediations
 
 
-## Adfurikun 3.15.0
+## アドフリくんSDK 3.15.0
 
 ### AdColony
 
@@ -316,7 +316,7 @@
 
 * プレイアブル広告におけるアプリ内ストア表示の振る舞いについて、一部修正しました。
 
-## Adfurikun 3.14.0
+## アドフリくんSDK 3.14.0
 
 ### AdColony
 
@@ -425,7 +425,7 @@
 * Fixed an issue to prevent HB banners from auto refreshing in mediated scenarios
 * Removed the unused VungleSDKNativeAds public header
 
-## Adfurikun 3.13.0
+## アドフリくんSDK 3.13.0
 
 ### AppLovin
 
@@ -538,7 +538,7 @@ Ad closeability improvements.
 *  Fixed an issue where the publisher dashboard mute setting was getting reset at the SDK level.
 *  Other minor bug fixes and stability improvements.
 
-## Adfurikun 3.12.0
+## アドフリくんSDK 3.12.0
 
 ### AppLovin
 
@@ -588,7 +588,7 @@ Ad closeability improvements.
 * Fixed an issue where the publisher dashboard mute setting was getting reset at the SDK level.
 * Other minor bug fixes and stability improvements.
 
-## Adfurikun 3.11.1
+## アドフリくんSDK 3.11.1
 
 ### AdColony
 
@@ -656,7 +656,7 @@ Ad closeability improvements.
 * SDKフルスクリーン、インセンティブシーンでのビデオスケール表示調整
 * 偶々問題が解決する
 
-## Adfurikun 3.10.1
+## アドフリくんSDK 3.10.1
 
 ### AppLovin
 
@@ -721,7 +721,7 @@ Ad closeability improvements.
 #### 3.7.5
 * Improving .xcframework and .framework packaging
 
-## Adfurikun 3.10.0.1
+## アドフリくんSDK 3.10.0.1
 
 ### Pangle
 
