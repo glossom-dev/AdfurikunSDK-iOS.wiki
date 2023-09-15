@@ -29,7 +29,6 @@
 |AppLovin|
 |UnityAds|
 |AdColony|
-|Tapjoy|
 |Vungle|
 |Pangle|
 |AdMob|
@@ -63,7 +62,6 @@
 |AppLovin|
 |UnityAds|
 |AdColony|
-|Tapjoy|
 |Pangle|
 |ironSource|
 |Fyber|

@@ -50,7 +50,6 @@ http://guides.cocoapods.org/using/using-cocoapods.html
 |UnityAds|6001|
 |AdColony|6002|
 |maio|6004|
-|Tapjoy|6005|
 |Vungle|6006|
 |Five|6008|
 |NendAd|6009|
