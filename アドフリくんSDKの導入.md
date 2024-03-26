@@ -48,25 +48,22 @@ http://guides.cocoapods.org/using/using-cocoapods.html
 |Core|Adfurikunだけを利用|
 |AppLovin|6000|
 |UnityAds|6001|
-|AdColony|6002|
 |maio|6004|
 |Vungle|6006|
 |Five|6008|
-|NendAd|6009|
 |AfiO|6010|
 |Pangle|6017|
 |AdMob|6019|
 |ironSource|6110|
 |Mintegral|6120|
 |Fyber|6140|
-|Zucks|6150|
 
 例：
-ApplovinとNendを利用する場合
+ApplovinとFyberを利用する場合
 
 ```
 pod 'AdfurikunSDK-iOS/AppLovin'
-pod 'AdfurikunSDK-iOS/NendAd'
+pod 'AdfurikunSDK-iOS/Fyber'
 ```
 
 3. AdMob SDKは最新バージョンが設置されます。もし、アプリケーションで導入するバージョンが違う場合はPodfileにAdMob SDKをバージョン指定して導入することでそのバージョンが導入できます。
