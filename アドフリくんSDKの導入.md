@@ -112,3 +112,10 @@ pod 'AdfurikunSDK-iOS/Fyber'
 - `-all_load`
 
 ![Sdk Setting](images/sdkSetting/1-1-3.png)
+
+⑦ 次のアドネットワークの場合には、Frameworkの設定変更をしないとアプリケーション起動時にCrashする恐れがあるため **Project設定画面 > Frameworks, Libraries, and Embedded Content** メニューで **Embed & Sign** にしてください。
+
+![Sdk Setting](images/sdkSetting/1-1-4.png)
+
+ - Fyber (IASDKCore.xcframework)
+ - maio (maio.xcframework)
