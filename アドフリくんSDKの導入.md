@@ -48,25 +48,22 @@ http://guides.cocoapods.org/using/using-cocoapods.html
 |Core|Adfurikunだけを利用|
 |AppLovin|6000|
 |UnityAds|6001|
-|AdColony|6002|
 |maio|6004|
 |Vungle|6006|
 |Five|6008|
-|NendAd|6009|
 |AfiO|6010|
 |Pangle|6017|
 |AdMob|6019|
 |ironSource|6110|
 |Mintegral|6120|
 |Fyber|6140|
-|Zucks|6150|
 
 例：
-ApplovinとNendを利用する場合
+ApplovinとFyberを利用する場合
 
 ```
 pod 'AdfurikunSDK-iOS/AppLovin'
-pod 'AdfurikunSDK-iOS/NendAd'
+pod 'AdfurikunSDK-iOS/Fyber'
 ```
 
 3. AdMob SDKは最新バージョンが設置されます。もし、アプリケーションで導入するバージョンが違う場合はPodfileにAdMob SDKをバージョン指定して導入することでそのバージョンが導入できます。
@@ -115,3 +112,10 @@ pod 'AdfurikunSDK-iOS/NendAd'
 - `-all_load`
 
 ![Sdk Setting](images/sdkSetting/1-1-3.png)
+
+⑦ 次のアドネットワークの場合には、Frameworkの設定変更をしないとアプリケーション起動時にCrashする恐れがあるため **Project設定画面 > Frameworks, Libraries, and Embedded Content** メニューで **Embed & Sign** にしてください。
+
+![Sdk Setting](images/sdkSetting/1-1-4.png)
+
+ - Fyber (IASDKCore.xcframework)
+ - maio (maio.xcframework)
