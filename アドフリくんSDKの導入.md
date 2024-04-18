@@ -117,5 +117,5 @@ pod 'AdfurikunSDK-iOS/Fyber'
 
 ![Sdk Setting](images/sdkSetting/1-1-4.png)
 
- - Fyber (IASDKCore.xcframework)
+ - AppLovin (AppLovinSDK.xcframework)
  - maio (maio.xcframework)
