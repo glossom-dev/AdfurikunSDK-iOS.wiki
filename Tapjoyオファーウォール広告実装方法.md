@@ -15,7 +15,11 @@ pod 'TapjoySDK'
 ```
 
 ### Swift Package Managerを利用する場合
-「File > Add Packages Dependancies」を開きます。 上部右の検索バーにレポジトリ 「https://github.com/Tapjoy/swift-packages.git」をペーストし、「Add Package」を選択します。
+「File > Add Packages Dependancies」を開きます。 上部右の検索バーに以下レポジトリ をペーストし、「Add Package」を選択します。
+
+```
+https://github.com/Tapjoy/swift-packages.git
+```
 
 ## Tapjoyオファーウォール広告表示の実装
 ### 1. Tapjoy Connectを実装
