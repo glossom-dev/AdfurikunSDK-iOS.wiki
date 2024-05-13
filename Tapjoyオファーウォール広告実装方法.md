@@ -3,7 +3,8 @@
 追加した広告枠の設定画面に入り、「オファーウォール利用申請」を選択する事でTapjoyオファーウォールの広告枠が発行されます。
 
 # Tapjoyオファーウォール広告を実装
-Tapjoy SDKの導入、オファーウォール広告表示の実装を行います。詳細は、[Tapjoyのドキュメント](https://dev.tapjoy.com/jp/ios-sdk/Quickstart)を参考にして下さい。
+Tapjoy SDKの導入、オファーウォール広告表示の実装を行います。詳細は、[Tapjoyのドキュメント](https://dev.tapjoy.com/jp/ios-sdk/Quickstart)を参考にして下さい。<br>
+※ 本ドキュメントの動作確認TapjoySDKバージョン: 13.4.1
 
 ## Tapjoy SDK導入
 
@@ -167,7 +168,7 @@ TJPlacement *p = [TJPlacement placementWithName:@"プレイスメント名" dele
 
 </details>
 
-注: コンテンツをリクエストする前に、Tpajoy connectコールが成功しているようにして下さい｡ TJC_CONNECT_SUCCESS通知を受ける前にコンテンツをリクエストしないようにして下さい。
+※ コンテンツをリクエストする前に、Tpajoy connectコールが成功しているようにして下さい｡ TJC_CONNECT_SUCCESS通知を受ける前にコンテンツをリクエストしないようにして下さい。
 
 ### 3. TJPlacementのコールバックを実装
 コンテンツリクエストのステータスのフィードバックを得るには、下記の TJPlacementDelegate のメソッドを実装します｡
