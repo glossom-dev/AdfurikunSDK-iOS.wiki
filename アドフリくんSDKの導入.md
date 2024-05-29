@@ -19,7 +19,7 @@ http://guides.cocoapods.org/using/getting-started.html
     $ pod setup
     ```
     
-CocoaPodsはv1.11.2以上の最新バージョンを使ってください。
+CocoaPodsはv1.14.2以上の最新バージョンを使ってください。
 
 ### 2. アドフリくんSDKを導入する
 
