@@ -23,7 +23,7 @@ commands:
 jobs:
   publish_local:
     machine:
-      image: ubuntu-2004:202104-01
+      image: default
 
     steps:
       - checkout
@@ -37,7 +37,7 @@ jobs:
 
   publish_public:
     machine:
-      image: ubuntu-2004:202104-01
+      image: default
 
     steps:
       - checkout
