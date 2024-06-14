@@ -39,7 +39,7 @@ ApplicationLogについては下記のテーブルをご参考ください。
   movieReward.play(withPresenting: self, customParam: customParam)
 ```
 
-Custom ParameterはDictionaryタイプでキーは別途決められたものはありませんので、実装の前にGlossomの担当者と相談してください。また、よく使われるキーは下記のようです。
+Custom ParameterはDictionaryタイプでキーは別途決められたものはありませんので、実装の前にGlossomの担当者とご相談下さい。また、よく使われるキーは下記になります。
 
 |キー|説明|
 | :--: | :-- |
