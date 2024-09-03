@@ -4,6 +4,7 @@
 
 # Tapjoyオファーウォール広告を実装
 Tapjoy SDKの導入、オファーウォール広告表示の実装を行います。詳細は、[Tapjoyのドキュメント](https://dev.tapjoy.com/jp/ios-sdk/Quickstart)を参考にして下さい。<br>
+また、サーバ間の成果通知の実装については、[こちら](https://dev.tapjoy.com/jp/support/Self-Managed-Currency)を参考にして下さい。<br>
 ※ 本ドキュメントの動作確認TapjoySDKバージョン: 13.4.1
 
 ## Tapjoy SDK導入
