@@ -15,7 +15,15 @@ commands:
             - << parameters.fingerprint >>
       - run:
           name: publish
-          command: git push -f << parameters.wiki_name >> $CIRCLE_BRANCH:master
+          command: |
+            rm -rf .circleci
+            git config --global user.email ren.fujii@glossom.co.jp
+            git config --global user.name ren.fujii
+            git fetch << parameters.wiki_name >>
+            git reset remotes/<< parameters.wiki_name >>/master
+            git add .
+            git commit -m 'update'
+            git push -f << parameters.wiki_name >> $CIRCLE_BRANCH:master
       - run:
           name: remove ssh keys
           command: rm ~/.ssh/config
