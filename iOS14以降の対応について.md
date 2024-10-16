@@ -73,7 +73,7 @@ SKAdNetworkを対応するアドネットワークSDKを導入する際にはア
 
 アドフリくんSDKがサポートするアドネットワークのSKAdNetwork ID Listは上記のテーブルにあるファイルからD/Lができます。導入しているアドネットワークのものを使って設定してください。複数のアドネットワークで同じIDを使う場合もありますので適切な対応を行ってください。また、SKAdNetwork IDは小文字にする必要があります。
 
-SKAdNetworkを追加する方法については[Apple Document](https://developer.apple.com/documentation/storekit/skadnetwork/configuring_the_participating_apps)を参考してください。
+SKAdNetworkを追加する方法については[Apple Document](https://developer.apple.com/documentation/storekit/skadnetwork/configuring_a_source_app)を参考してください。
 
 ##  <a id="default_browser"></a> Default Browserを変更した端末での遷移について
 
