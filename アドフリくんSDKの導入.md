@@ -38,11 +38,12 @@ http://guides.cocoapods.org/using/using-cocoapods.html
       pod 'AdfurikunSDK-iOS'
       ```
 　　　　
-アドフリくんがサポートする全AdnetworkのSDKとAdapterが設置されます。
+アドフリくんがサポートする全アドネットワークのSDKとアダプタファイルが設置されます。
 
-もし、アプリケーションで使うAdnetworkのみ設置するようにするためにはAdnetworkを特定してください。
+もし、アプリケーションで使うアドネットワークのみ設置するようにするためにはアドネットワークを特定してください。
 
-|<利用するADNW>|説明 / アドネットワーク番号|
+#### アドネットワーク名について
+|<利用するアドネットワーク>|説明 / アドネットワーク番号|
 |:---|:---|
 |All|全てのadnwを利用|
 |Core|Adfurikunだけを利用|
@@ -92,7 +93,7 @@ pod 'AdfurikunSDK-iOS/Fyber'
 ② 「ダウンロード」タブの「各種ダウンロード」メニューから必要なSDKをダウンロードします。<br>
 ③ ファイルを解凍して`ADFMovieReward.xcframework`をXcodeにドラッグ&ドロップします。<br>
 「Add to targets」で対象のプロジェクトを選択してFinishを押下します。
- 
+
 ![Sdk Setting](images/sdkSetting/1-1-1.png)
 
 ④ 同様に使用するアドネットワークフォルダをXcodeにドラッグ&ドロップします。<br>
@@ -101,7 +102,7 @@ pod 'AdfurikunSDK-iOS/Fyber'
 [[フレームワーク情報]]を参考にフレームワーク・ライブラリを追加します。
 
 ![Sdk Setting](images/sdkSetting/1-1-2.png)
- 
+
 ⑥ **Targets > Build Settings > Linking > Other Linker Flags**を展開して、下記の2つのリンカーフラグを設定してください。
 
 - `-ObjC`
