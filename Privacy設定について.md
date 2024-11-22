@@ -59,7 +59,6 @@
 
 |アドネットワーク|
 | :-: |
-|AppLovin|
 |UnityAds|
 |AdColony|
 |Pangle|
