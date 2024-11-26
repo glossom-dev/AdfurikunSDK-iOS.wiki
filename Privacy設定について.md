@@ -27,14 +27,14 @@
 |アドネットワーク|
 | :-: |
 |AppLovin|
-|UnityAds|
-|AdColony|
-|Vungle|
-|Pangle|
 |AdMob|
-|ironSource|
 |Fyber|
+|ironSource|
+|InMobi|
 |Mintegral|
+|Pangle|
+|UnityAds|
+|Vungle|
 
 ## COPPA関連設定方法
 
@@ -59,9 +59,9 @@
 
 |アドネットワーク|
 | :-: |
-|UnityAds|
-|AdColony|
-|Pangle|
-|ironSource|
 |Fyber|
+|ironSource|
+|InMobi|
 |Mintegral|
+|Pangle|
+|UnityAds|
