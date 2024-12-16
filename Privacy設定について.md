@@ -59,9 +59,12 @@
 
 |アドネットワーク|
 | :-: |
+|AppLovin|
+|AdMob|
 |Fyber|
 |ironSource|
 |InMobi|
 |Mintegral|
 |Pangle|
 |UnityAds|
+|Vungle|
