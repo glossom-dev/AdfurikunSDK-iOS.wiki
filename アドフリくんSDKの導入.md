@@ -58,6 +58,7 @@ http://guides.cocoapods.org/using/using-cocoapods.html
 |ironSource|6110|
 |Mintegral|6120|
 |Fyber|6140|
+|InMobi|6190|
 
 例：
 ApplovinとFyberを利用する場合

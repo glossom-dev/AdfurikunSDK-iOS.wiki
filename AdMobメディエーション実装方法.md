@@ -6,8 +6,10 @@
 
  ## AdMobメディエーション作成<a id="admob-01"></a>
  ① メニューからメディエーションを選択して「メディエーショングループを作成」を行います。<br>
- ② 広告フォーマットとプラットフォームを選択します。
  ![AdMob_Custom](images/AdMobMediation/1-1-1.png)
+ 
+ ② 広告フォーマットとプラットフォームを選択します。
+ ![AdMob_Custom](images/AdMobMediation/1-1-2.png)
  ### 広告種類によるAdMobの広告フォーマット
 
  |広告種類|AdMobの広告フォーマット|
@@ -20,10 +22,10 @@
 
 
  ③ 広告のソースから「カスタムイベントを追加」を行います。<br>
- ![AdMob_Custom](images/AdMobMediation/1-1-2.png)
+ ![AdMob_Custom](images/AdMobMediation/1-1-3.png)
 
  ④ カスタムイベントの「ラベル」と「eCPM」を設定します。<br>
- ![AdMob_Custom](images/AdMobMediation/1-1-3.png)
+ ![AdMob_Custom](images/AdMobMediation/1-1-4.png)
 
 ⑤ 以下の「広告種類によるClass nameとParameter」を参考に、広告ユニットのマッピングから「Class name」と「Parameter」を設定します。
  
@@ -40,7 +42,7 @@
  |レクタングル|AdfurikunAdMobRectangle|アドフリくんの広告枠ID|
  |モバイルバナー|AdfurikunAdMobBanner|アドフリくんの広告枠ID|
  
- ![AdMob_Custom](images/AdMobMediation/1-1-4.png)
+ ![AdMob_Custom](images/AdMobMediation/1-1-5.png)
 
  ## AdMobMediationAdapterフォルダをプロジェクトに追加
  ① adnetworkフォルダにある「AdMobMediationAdapter」をXcodeプロジェクトに追加します。<br>
