@@ -59,7 +59,6 @@
 
 |アドネットワーク|
 | :-: |
-|AppLovin|
 |AdMob|
 |Fyber|
 |ironSource|
