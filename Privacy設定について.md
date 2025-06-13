@@ -8,7 +8,7 @@
 
 ### APIの呼び出し
 
-**ADFMovieOptions**　Classには下記の関数があり、ユーザからの同意有無を引数として設定することができます。
+**AdfurikunSdk**　Classには下記の関数があり、ユーザからの同意有無を引数として設定することができます。
 
 ```objc
 + (void)setHasUserConsent:(BOOL)hasUserConsent;
@@ -44,7 +44,7 @@
 
 ### APIの呼び出し
 
-**ADFMovieOptions**　Classには下記の関数があり、ユーザが13歳未満かを設定することができます。
+**AdfurikunSdk**　Classには下記の関数があり、ユーザが13歳未満かを設定することができます。
 
 ```objc
 + (void)isChildDirected:(BOOL)childDirected;
