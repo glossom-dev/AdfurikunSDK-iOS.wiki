@@ -63,3 +63,19 @@ Custom ParameterはDictionaryタイプでキーは別途決められたものは
 |キー|説明|
 | :--: | :-- |
 |user_hash|アプリケーションに登録されているユーザID、またはそれに相当するHash値|
+
+## DAUの計測
+
+アプリケーション起動時に`AdfurikunSdk.logApplicationLaunched`関数を呼び出す事で、より正確なDAUを計測できます。
+
+
+```Swift
+    let appIdList = ["000000000", "111111111", "222222222"]
+    let userId = "sample_user_id"
+    AdfurikunSdk.logApplicationLaunched(appIdList, userId: userId)
+```
+
+|パラメータ|説明|
+| :--: | :-- |
+|appIdList|DAUを計測する全ての広告枠IDを含む配列|
+|userId|アプリケーション側で発行する、ユーザーを一意に識別するID。`nil`を指定した場合は、アドフリくんSDK側で自動的に発行されるIDが使用されます|
