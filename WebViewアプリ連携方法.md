@@ -29,7 +29,7 @@ Web側では、`webkit.messageHandlers`を使用してiOSアプリにメッセ�
 
 上記サンプルでは、`OnLoadClick()`関数で`loadHandler`チャネルに、`OnPlayClick()`関数で`playHandler`チャネルにメッセージを送信しています。
 
-## iOSアプリ側の実装
+## iOS側の実装
 
 iOS側では、`WKUserContentController`の`add`関数を使用して、Web側からのメッセージを受信します。
 
@@ -63,7 +63,7 @@ WKScriptMessage) {
 
 iOS側からWeb側にメッセージを送信する（アドフリくんSDKからのコールバック通知など）には、`WKWebView`の`evaluateJavaScript`関数を使用します。
 
-## iOSアプリ側の実装
+## iOS側の実装
 
 下記サンプルコードでは、アドフリくんSDKからのコールバックイベントに応じてWebページのタイトルを変更しています。
 
@@ -134,7 +134,7 @@ Web側では、JavaScript関数を定義してiOSアプリからのメッセー�
 </html>
 ```
 
-## iOSアプリ側の実装
+## iOS側の実装
 
 ```swift
 import UIKit
