@@ -12,7 +12,7 @@ WebView内のWebページからiOSアプリの機能（アドフリくんSDKの�
 
 ## Web側の実装
 
-Webページでは、`webkit.messageHandlers`を使用してiOSアプリにメッセージを送信します。
+Web側では、`webkit.messageHandlers`を使用してiOSアプリにメッセージを送信します。
 
 ```html
     <script>
@@ -31,7 +31,7 @@ Webページでは、`webkit.messageHandlers`を使用してiOSアプリにメ�
 
 ## iOSアプリ側の実装
 
-iOSアプリ側では、`WKUserContentController`の`add`関数を使用して、Webページからのメッセージを受信します。
+iOS側では、`WKUserContentController`の`add`関数を使用して、Web側からのメッセージを受信します。
 
 ```swift
 let webCfg: WKWebViewConfiguration = WKWebViewConfiguration()
@@ -61,7 +61,7 @@ WKScriptMessage) {
 
 # iOS→Web連携方法
 
-iOSアプリからWebView内のWebページにメッセージを送信する（アドフリくんSDKからのコールバック通知など）には、`WKWebView`の`evaluateJavaScript`関数を使用します。
+iOS側からWeb側にメッセージを送信する（アドフリくんSDKからのコールバック通知など）には、`WKWebView`の`evaluateJavaScript`関数を使用します。
 
 ## iOSアプリ側の実装
 
@@ -84,7 +84,7 @@ extension ViewController: ADFmyMovieRewardDelegate {
 
 ## Web側の実装
 
-Webページでは、JavaScript関数を定義してiOSアプリからのメッセージを受け取ります。
+Web側では、JavaScript関数を定義してiOSアプリからのメッセージを受け取ります。
 
 ```html
     <script>
@@ -101,7 +101,7 @@ Webページでは、JavaScript関数を定義してiOSアプリからのメッ�
 
 # 全体のサンプルコード
 
-上記で説明したWeb側とiOSアプリ側の実装を組み合わせたものが、以下の全体サンプルコードになります。
+上記で説明したWeb側とiOS側の実装を組み合わせたものが、以下の全体サンプルコードになります。
 
 ## Web側の実装
 
