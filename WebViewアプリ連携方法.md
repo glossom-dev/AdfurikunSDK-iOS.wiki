@@ -8,11 +8,11 @@
 
 # Web→iOS連携方法
 
-WebView内のWebページからiOSアプリの機能（アドフリくんSDKの関数呼び出しなど）を連携するには、JavaScript Channelを使用します。
+Web側からiOS側の機能（アドフリくんSDKの関数呼び出しなど）を連携するには、JavaScript Channelを使用します。
 
 ## Web側の実装
 
-Web側では、`webkit.messageHandlers`を使用してiOSアプリにメッセージを送信します。
+Web側では、`webkit.messageHandlers`を使用してiOS側にメッセージを送信します。
 
 ```html
     <script>
@@ -84,7 +84,7 @@ extension ViewController: ADFmyMovieRewardDelegate {
 
 ## Web側の実装
 
-Web側では、JavaScript関数を定義してiOSアプリからのメッセージを受け取ります。
+Web側では、JavaScript関数を定義してiOS側からのメッセージを受け取ります。
 
 ```html
     <script>
@@ -97,7 +97,7 @@ Web側では、JavaScript関数を定義してiOSアプリからのメッセー�
     </script>
 ```
 
-この`setTitle`関数は、iOSアプリから渡された値でh1タグのテキストコンテンツを更新します。
+この`setTitle`関数は、iOS側から渡された値でh1タグのテキストコンテンツを更新します。
 
 # 全体のサンプルコード
 
