@@ -50,11 +50,25 @@
  
  ### CocoaPodsで導入
  
+AdfurikunSDK-iOSを導入して全てのアドネットワークが導入されてもDefaultではAdMobMediationAdapterは導入されません。ですので、次のように明示的にAdfurikunSDKのSubspecとして導入を行なってください。
  
+ ```
+pod 'AdfurikunSDK-iOS/AdMobMediationAdapter'
+ ```
  
  ### 手動導入
  
+ もし、アドフリくんSDKを手動で導入する場合にはAdMobMediationAdapterも手動で導入をしてください。
+ 
  ① adnetworkフォルダにある「AdMobMediationAdapter」をXcodeプロジェクトに追加します。<br>
+ 
+ ② SwiftのProjectの場合にはBridging HeaderでAdfurikunAdnetworkExtraファイルのPathを追加する必要があります。
+ 
+ ```
+ #import "../../MovieRewardSample/adnetworks/AdMobMediationAdapter/AdfurikunAdnetworkExtra.h"
+ ```
+
+Path情報は一例なので各自のProjectに合わせて指定をしてください。
 
  ## AdMobの実装
  
@@ -68,9 +82,9 @@ AdMobメディエーションでアドフリくんSDKがサポートする機能
 1. AdfurikunAdnetworkExtra Objectを生成して必要なPropertyを設定します。
 
 ```swift
-        let extra = AdfurikunAdnetworkExtra()
-        extra.enagleDebugLog = true;
-        extra.loadTimeout = 3.0
+let extra = AdfurikunAdnetworkExtra()
+extra.enagleDebugLog = true;
+extra.loadTimeout = 3.0
 ```
 
 アドフリくんの機能とPropertyは次のようになっています。
@@ -172,7 +186,3 @@ AdMobがTest Modeとして動作すると、アドフリくんも同じくTest M
             }
         }
 ```
- 
-## AdMobの実装
-
-AdMobの実装方法については[AdMoのマニュアル](https://developers.google.com/admob/ios/quick-start?hl=ja)を参考してください。
