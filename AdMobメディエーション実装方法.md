@@ -89,6 +89,8 @@ extra.loadTimeout = 3.0
 
 アドフリくんの機能とPropertyは次のようになっています。
 
+---
+
 ```objc
 bool enagleDebugLog
 ```
