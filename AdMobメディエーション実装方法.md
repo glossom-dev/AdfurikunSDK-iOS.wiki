@@ -16,6 +16,7 @@
  | :-: | :-: |
  |動画リワード|リワード|
  |インタースティシャル|インタースティシャル|
+ |アプリ起動時広告|アプリ起動|
  |ネイティブ|ネイティブアドバンス|
  |レクタングル|バナー|
  |モバイルバナー|バナー|
@@ -38,6 +39,7 @@
  | :-: | :-: | :-: |
  |動画リワード|AdfurikunAdMobReward|アドフリくんの広告枠ID|
  |インタースティシャル|AdfurikunAdMobInterstitial|アドフリくんの広告枠ID|
+ |アプリ起動時広告|AdfurikunAdMobAppOpenAd|アドフリくんの広告枠ID|
  |ネイティブ|AdfurikunAdMobNativeAd|アドフリくんの広告枠ID|
  |レクタングル|AdfurikunAdMobRectangle|アドフリくんの広告枠ID|
  |モバイルバナー|AdfurikunAdMobBanner|アドフリくんの広告枠ID|
@@ -45,178 +47,132 @@
  ![AdMob_Custom](images/AdMobMediation/1-1-5.png)
 
  ## AdMobMediationAdapterフォルダをプロジェクトに追加
+ 
+ ### CocoaPodsで導入
+ 
+ 
+ 
+ ### 手動導入
+ 
  ① adnetworkフォルダにある「AdMobMediationAdapter」をXcodeプロジェクトに追加します。<br>
 
- ## 各広告の実装例
- ① 動画リワード<a id="admob-02"></a>
- ```swift
- class ViewController: UIViewController {
-   var rewardedAd: GADRewardedAd?
-   
-   override func viewDidLoad() {
-     super.viewDidLoad()
-     //動画リワードインスタンスを生成
-     rewardedAd = GADRewardedAd(adUnitID: "AdMob管理画面で設定したUnitID")
-     //広告を読み込む
-     rewardedAd?.load(GADRequest()) { error in
-       self.adRequestInProgress = false
-       if let error = error {
-         //広告読み込み失敗
-       } else {
-         //広告読み込み成功
-       }
-     }
-   }
-   //広告再生ボタン
-   @IBAction func playRewardedAd(sender: UIButton) {
-     if rewardedAd?.isReady == true {
-        rewardedAd?.present(fromRootViewController: self, delegate:self)
-     }
-   }
- }
+ ## AdMobの実装
+ 
+AdMobの実装方法通りにアプリケーションの方で実装をしてください。<br>
+[AdMobの実装マニュアル](https://developers.google.com/admob/ios/quick-start?hl=ja)<br>
+ 
+ ## アドフリくんSDKの機能設定
 
- extension ViewController: GADRewardedAdDelegate {
-   func rewardedAdDidPresent(_ rewardedAd: GADRewardedAd) {
-     //広告再生開始時に呼ばれます
-   }
+AdMobメディエーションでアドフリくんSDKがサポートする機能を使う場合には、AdfurikunAdnetworkExtra Classを使うことで実装ができます。
 
-   func rewardedAdDidDismiss(_ rewardedAd: GADRewardedAd) {
-     //広告を閉じた時に呼ばれます
-   }
+1. AdfurikunAdnetworkExtra Objectを生成して必要なPropertyを設定します。
 
-   func rewardedAd(_ rewardedAd: GADRewardedAd, didFailToPresentWithError error: Error) {
-     //広告表示失敗時に呼ばれます
-   }
- }
- ```
+```swift
+        let extra = AdfurikunAdnetworkExtra()
+        extra.enagleDebugLog = true;
+        extra.loadTimeout = 3.0
+```
 
+アドフリくんの機能とPropertyは次のようになっています。
 
- <br>
- ② インタースティシャル<a id="admob-03"></a><br>
+```objc
+bool enagleDebugLog
+```
+Debug Log出力有無を設定します。アドフリくんの動作を確認するためにはTrueに設定してください。
 
- ```swift
- class ViewController: UIViewController {
-   var interstitial: GADInterstitial!
-   
-   override func viewDidLoad() {
-     super.viewDidLoad()
-     //インタースティシャル広告インスタンスを生成
-     interstitial = GADInterstitial(adUnitID: "AdMob管理画面で設定したUnitID")
-     interstitial.delegate = self
-     //広告をロード
-     interstitial.load(GADRequest())
-   }
-   //広告再生ボタン
-   @IBAction func playInterstitial(_ sender: AnyObject) {
-     if interstitial.isReady {
-       interstitial.present(fromRootViewController: self)
-     }
-   }
- }
+---
 
- extension ViewController: GADInterstitialDelegate{
-   func interstitialDidReceiveAd(_ ad: GADInterstitial) {
-     //広告ロード成功時に呼ばれます
-   }
+```objc
+float loadTimeout
+```
+広告読み込みのタイムアウトを設定します。単位は秒になっています。
 
-   func interstitial(_ ad: GADInterstitial, didFailToReceiveAdWithError error: GADRequestError) {
-     //広告ロード失敗時に呼ばれます
-   }
+---
 
-   func interstitialWillPresentScreen(_ ad: GADInterstitial) {
-     //広告再生時に呼ばれます
-   }
+```objc
+NSNumber *hasUserConsent
+```
+GDPR関連内容を設定します。EU圏内のユーザの場合のみ設定して、その他の地域の場合には設定をしないかnilにしてください。
 
-   func interstitialDidDismissScreen(_ ad: GADInterstitial) {
-     //広告を閉じる時に呼ばれます
-   }
- }
- ```
+|設定値|説明|
+ | :-: | :-: |
+ |0|EU圏内のユーザが個人情報使用について同意してない|
+ |1|EU圏内のユーザが個人情報使用について同意している|
 
- <br>
- ③ ネイティブ<a id="admob-04"></a><br>
+---
 
- ```swift
- class ViewController: UIViewController {
-   IBOutlet weak var mediaView: GADMediaView!
-   var adLoader: GADAdLoader!
-   
-   override func viewDidLoad() {
-     super.viewDidLoad()
-     //広告のロード
-     adLoader = GADAdLoader(adUnitID: YOUR_AD_UNIT_ID, rootViewController: self,
-                            adTypes: [GADAdLoaderAdType.unifiedNative],
-                            options: [])
-     adLoader.delegate = self
-     adLoader.load(GADRequest())
-   }
- }
+```objc
+NSNumber *childDirected
+```
+COPPA関連内容を設定します。COPPA対応が必要な場合のみ設定をしてください。
 
- extension ViewController: GADUnifiedNativeAdLoaderDelegate {
-   //広告ロード成功時に呼ばれます
-   func adLoader(_ adLoader: GADAdLoader, didReceive nativeAd: GADUnifiedNativeAd) {
-     //広告を表示します
-     mediaView.mediaContent = nativeAd.mediaContent
-   }
-   
-   func adLoader(_ adLoader: GADAdLoader, didFailToReceiveAdWithError error: GADRequestError) {
-     //広告ロード失敗時に呼ばれます
-   }
- }
- ```
+|設定値|説明|
+ | :-: | :-: |
+ |0|COPPAの対象外になるため、個人情報を使っての広告再生ができる|
+ |1|COPPAに準じて個人情報を使わず広告を流すように設定|
 
- ④ レクタングル・バナー<a id="admob-05"></a><br>
+---
 
- ```swift
- class ViewController: UIViewController {
-   //BannerViewインスタンスを定義、レイアウトを設定
-   var bannerView: GADBannerView!
+```objc
+bool applicationIsForChild
+```
+アプリケーションが子供向けの場合、特定のAdnetworkが動作しないようにします。
 
-   override func viewDidLoad() {
-     super.viewDidLoad()
-     
-     //広告のサイズを設定
-     // バナー：kGADAdSizeBanner  レクタングル：kGADAdSizeMediumRectangle
-     bannerView = GADBannerView(adSize: kGADAdSizeBanner)
-     addBannerViewToView(bannerView)
-     
-     bannerView.adUnitID = "AdMob管理画面で設定したUnitID"
-     bannerView.rootViewController = self
-     bannerView.delegate = self
-     //広告を読み込む
-     bannerView.load(GADRequest())
-   }
+現在のアドフリくんSDKでは次のアドネットワークが対象になります。
 
-   func addBannerViewToView(_ bannerView: GADBannerView) {
-     bannerView.translatesAutoresizingMaskIntoConstraints = false
-     view.addSubview(bannerView)
-     view.addConstraints(
-       [NSLayoutConstraint(item: bannerView,
-                           attribute: .bottom,
-                           relatedBy: .equal,
-                           toItem: bottomLayoutGuide,
-                           attribute: .top,
-                           multiplier: 1,
-                           constant: 0),
-        NSLayoutConstraint(item: bannerView,
-                           attribute: .centerX,
-                           relatedBy: .equal,
-                           toItem: view,
-                           attribute: .centerX,
-                           multiplier: 1,
-                           constant: 0)
-      ])
-   }
- }
+停止されるアドネットワーク | 
+:--- | 
+AppLovin | 
 
- extension ViewController: GADBannerViewDelegate {
-   func adViewDidReceiveAd(_ bannerView: GADBannerView) {
-     //広告の読み込み成功時に呼ばれます
-   }
+---
 
-   func adView(_ bannerView: GADBannerView,
-       didFailToReceiveAdWithError error: GADRequestError) {
-     //広告の読み込み失敗時に呼ばれます
-   }
- }
- ```
+```objc
+NSDictionary *customParameter
+```
+再生時に送信する分析用のデータを設定します。設定が必要な場合にはアドフリくん担当者から連絡があります。
+
+---
+
+```objc
+NSNumber *soundState
+```
+広告の音を出力設定をします。デフォルト設定ではリワード、インタースティシャルは音有り、ネイティブは音無しです。
+
+|設定値|説明|
+ | :-: | :-: |
+ |0|再生時にMute状態にする|
+ |1|音が出るようにする|
+
+---
+
+AdMobがTest Modeとして動作すると、アドフリくんも同じくTest Modeとして動作します。Test Modeをオンにする方法についてはAdMobのマニュアルを参考してください。
+
+2. 生成したObjectをGADRequest Objectに設定します。
+
+前の手順で生成したAdfurikunNetworkExtra ObjectをGADRequest Objectに設定します。
+
+```swift
+        let req = GADRequest()
+        req.register(extra)
+```
+
+3. 各広告タイプの読み込みを行う際にGADRequestをパラメータとして設定します。
+
+広告の読み込みを行うときのパラメータとしてGADRequestを設定します。
+
+```swift
+        GADRewardedAd.load(withAdUnitID: rewardId,
+                           request: req) { (ad, error) in
+            if let error = error {
+                Utility.addLog("GADRewardedAd load error \(error)", into: self.textView)
+            } else {
+                self.reward = ad
+                self.reward?.fullScreenContentDelegate = self
+                Utility.addLog("\(self.reward?.responseInfo.adNetworkInfoArray.first?.adNetworkClassName ?? "") ロード成功", into: self.textView)
+            }
+        }
+```
+ 
+## AdMobの実装
+
+AdMobの実装方法については[AdMoのマニュアル](https://developers.google.com/admob/ios/quick-start?hl=ja)を参考してください。
