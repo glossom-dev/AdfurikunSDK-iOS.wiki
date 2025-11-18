@@ -5,6 +5,7 @@
 
 
  ## AdMob管理画面でメディエーションを作成<a id="admob-01"></a>
+ ※ 詳細は[Google AdMob ヘルプ](https://support.google.com/admob/answer/13407144?hl=ja)を参照してください。
  #### 1. メニューからメディエーションを選択して「メディエーショングループを作成」を行います。<br>
  ![AdMob_Custom](images/AdMobMediation/1-1-1.png)
  
