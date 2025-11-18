@@ -4,11 +4,11 @@
  追加情報については、[AdMob公式ガイド](https://developers.google.com/admob/ios/mediate)を参照してください。
 
 
- ## AdMobメディエーション作成<a id="admob-01"></a>
- ① メニューからメディエーションを選択して「メディエーショングループを作成」を行います。<br>
+ ## AdMob管理画面でメディエーションを作成<a id="admob-01"></a>
+ #### 1. メニューからメディエーションを選択して「メディエーショングループを作成」を行います。<br>
  ![AdMob_Custom](images/AdMobMediation/1-1-1.png)
  
- ② 広告フォーマットとプラットフォームを選択します。
+ #### 2. 広告フォーマットとプラットフォームを選択します。
  ![AdMob_Custom](images/AdMobMediation/1-1-2.png)
  ### 広告種類によるAdMobの広告フォーマット
 
@@ -21,14 +21,23 @@
  |レクタングル|バナー|
  |モバイルバナー|バナー|
 
+ #### 3. 必要な情報を入力し、広告ユニットを追加します。
+  ![AdMob_Custom](images/AdMobMediation/1-1-3.png)
+- 「名前」には任意の文字を入力してください。
+- 「セグメント分割」の「IDFA使用の可否」には「すべて」を選択で問題ありません。
 
- ③ 広告のソースから「カスタムイベントを追加」を行います。<br>
- ![AdMob_Custom](images/AdMobMediation/1-1-3.png)
-
- ④ カスタムイベントの「ラベル」と「eCPM」を設定します。<br>
+ #### 4. 広告のソースから「カスタムイベントを追加」を行います。<br>
  ![AdMob_Custom](images/AdMobMediation/1-1-4.png)
 
-⑤ 以下の「広告種類によるClass nameとParameter」を参考に、広告ユニットのマッピングから「Class name」と「Parameter」を設定します。
+ #### 5. カスタムイベントの「ラベル」と「eCPM」を設定します。<br>
+ ![AdMob_Custom](images/AdMobMediation/1-1-5.png)
+ - 「ラベル」には任意の文字を入力してください。
+ - 「手動 eCPM」に設定する値についてはお問い合わせください。
+ 
+ #### 6. 「マッピングを追加」を選択します。
+ ![AdMob_Custom](images/AdMobMediation/1-1-6.png)
+ 
+ #### 7. 以下の「広告種類によるClass nameとParameter」を参考に、広告ユニットのマッピングから「Class name」と「Parameter」を設定します。
  
  ### 広告種類によるClass nameとParameter
  
@@ -44,7 +53,12 @@
  |レクタングル|AdfurikunAdMobRectangle|アドフリくんの広告枠ID|
  |モバイルバナー|AdfurikunAdMobBanner|アドフリくんの広告枠ID|
  
- ![AdMob_Custom](images/AdMobMediation/1-1-5.png)
+ ![AdMob_Custom](images/AdMobMediation/1-1-7.png)
+ - 「マッピング名」には任意の文字を入力してください。
+ - 「ネットワーク eCPM」は空欄のままで問題ありません。
+ 
+ #### 8. 「Done」を選択し、マッピング情報を適応します。
+ ![AdMob_Custom](images/AdMobMediation/1-1-8.png)
 
  ## AdMobMediationAdapterフォルダをプロジェクトに追加
  
@@ -60,9 +74,9 @@ pod 'AdfurikunSDK-iOS/AdMobMediationAdapter'
  
  もし、アドフリくんSDKを手動で導入する場合にはAdMobMediationAdapterも手動で導入をしてください。
  
- ① adnetworkフォルダにある「AdMobMediationAdapter」をXcodeプロジェクトに追加します。<br>
+ 1. adnetworkフォルダにある「AdMobMediationAdapter」をXcodeプロジェクトに追加します。<br>
  
- ② SwiftのProjectの場合にはBridging HeaderでAdfurikunAdnetworkExtraファイルのPathを追加する必要があります。
+ 2. SwiftのProjectの場合にはBridging HeaderでAdfurikunAdnetworkExtraファイルのPathを追加する必要があります。
  
  ```
  #import "../../MovieRewardSample/adnetworks/AdMobMediationAdapter/AdfurikunAdnetworkExtra.h"
