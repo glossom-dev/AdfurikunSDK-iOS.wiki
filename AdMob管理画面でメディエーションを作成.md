@@ -36,6 +36,8 @@
  
  ### 7. 広告ユニットのマッピングから「Class Name」「Parameter (optional)」を設定します。
  
+  ![AdMob_Custom](images/AdMobMediation/1-1-7.png)
+ 
  ### Class Name
  
  以下の表を参考に、広告種類/OSに対応するClass Nameを入力してください。
@@ -54,7 +56,6 @@
  
   Parameter (optional)にはアドフリくんの広告枠IDを入力してください。
  
- ![AdMob_Custom](images/AdMobMediation/1-1-7.png)
  - 「マッピング名」には任意の文字を入力してください。
  - 「ネットワーク eCPM」は空欄のままで問題ありません。
  
