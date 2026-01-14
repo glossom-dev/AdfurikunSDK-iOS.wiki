@@ -3,48 +3,9 @@
  実装手順に従い、各広告を導入してください。<br>
  追加情報については、[AdMob公式ガイド](https://developers.google.com/admob/ios/mediate)を参照してください。
 
+## AdMob管理画面でメディエーションを作成<a id="admob-01"></a>
 
- ## AdMobメディエーション作成<a id="admob-01"></a>
- ① メニューからメディエーションを選択して「メディエーショングループを作成」を行います。<br>
- ![AdMob_Custom](images/AdMobMediation/1-1-1.png)
- 
- ② 広告フォーマットとプラットフォームを選択します。
- ![AdMob_Custom](images/AdMobMediation/1-1-2.png)
- ### 広告種類によるAdMobの広告フォーマット
-
- |広告種類|AdMobの広告フォーマット|
- | :-: | :-: |
- |動画リワード|リワード|
- |インタースティシャル|インタースティシャル|
- |アプリ起動時広告|アプリ起動|
- |ネイティブ|ネイティブアドバンス|
- |レクタングル|バナー|
- |モバイルバナー|バナー|
-
-
- ③ 広告のソースから「カスタムイベントを追加」を行います。<br>
- ![AdMob_Custom](images/AdMobMediation/1-1-3.png)
-
- ④ カスタムイベントの「ラベル」と「eCPM」を設定します。<br>
- ![AdMob_Custom](images/AdMobMediation/1-1-4.png)
-
-⑤ 以下の「広告種類によるClass nameとParameter」を参考に、広告ユニットのマッピングから「Class name」と「Parameter」を設定します。
- 
- ### 広告種類によるClass nameとParameter
- 
- * Class nameは[Android](https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/AdMobメディエーション実装方法#広告種類によるclass-nameとparameter)と異なるのでご注意下さい。
-
-
- |広告種類|Class name|Parameter|
- | :-: | :-: | :-: |
- |動画リワード|AdfurikunAdMobReward|アドフリくんの広告枠ID|
- |インタースティシャル|AdfurikunAdMobInterstitial|アドフリくんの広告枠ID|
- |アプリ起動時広告|AdfurikunAdMobAppOpenAd|アドフリくんの広告枠ID|
- |ネイティブ|AdfurikunAdMobNativeAd|アドフリくんの広告枠ID|
- |レクタングル|AdfurikunAdMobRectangle|アドフリくんの広告枠ID|
- |モバイルバナー|AdfurikunAdMobBanner|アドフリくんの広告枠ID|
- 
- ![AdMob_Custom](images/AdMobMediation/1-1-5.png)
+[[AdMob管理画面でメディエーションを作成]]ページを参考に作成してください。
 
  ## AdMobMediationAdapterフォルダをプロジェクトに追加
  
@@ -60,9 +21,9 @@ pod 'AdfurikunSDK-iOS/AdMobMediationAdapter'
  
  もし、アドフリくんSDKを手動で導入する場合にはAdMobMediationAdapterも手動で導入をしてください。
  
- ① adnetworkフォルダにある「AdMobMediationAdapter」をXcodeプロジェクトに追加します。<br>
+ 1. adnetworkフォルダにある「AdMobMediationAdapter」をXcodeプロジェクトに追加します。<br>
  
- ② SwiftのProjectの場合にはBridging HeaderでAdfurikunAdnetworkExtraファイルのPathを追加する必要があります。
+ 2. SwiftのProjectの場合にはBridging HeaderでAdfurikunAdnetworkExtraファイルのPathを追加する必要があります。
  
  ```
  #import "../../MovieRewardSample/adnetworks/AdMobMediationAdapter/AdfurikunAdnetworkExtra.h"
@@ -188,3 +149,7 @@ AdMobがTest Modeとして動作すると、アドフリくんも同じくTest M
             }
         }
 ```
+
+ ## アドフリくん広告の表示確認手順
+ 
+ [[AdMobメディエーション広告表示確認手順]]ページを参考に広告の表示確認を行なってください。
