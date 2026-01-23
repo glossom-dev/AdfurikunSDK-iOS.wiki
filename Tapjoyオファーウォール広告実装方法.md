@@ -42,11 +42,14 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
     NotificationCenter.default.addObserver(self, selector: #selector(AppDelegate.tjcConnectFail(notif:)), name: NSNotification.Name(rawValue: TJC_CONNECT_FAILED), object: nil)
 
     NotificationCenter.default.addObserver(self, selector: #selector(AppDelegate.tjcConnectWarning(notif:)), name: NSNotification.Name(rawValue: TJC_CONNECT_WARNING), object: nil)
-
-    // Tapjoy デバッグモードを ON に
-    Tapjoy.setDebugEnabled(true) //開発用途にのみ有効にします｡ パブリッシュする前に必ず無効にして下さい｡
     
-    Tapjoy.connect("Tapjoy SDK Key")
+    //デバッグログを出力。開発用途にのみ有効にします｡ パブリッシュする前に必ず無効にして下さい｡
+    Tapjoy.loggingLevel = .debug
+
+    //Self‑Managed 通貨を使用する場合は、connect フラグを使ってユーザー ID を設定する必要があります。
+    let connectFlags = [TJC_OPTION_USER_ID : "<USER_ID_HERE>"]
+    
+    Tapjoy.connect("SDK_KEY_GOES_HERE", options: connectFlags)
     
     return true
 }
@@ -89,10 +92,13 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
     [[NSNotificationCenter defaultCenter] addObserver:self selector:@selector(tjcConnectFail:) name:TJC_CONNECT_FAILED object:nil];
     [[NSNotificationCenter defaultCenter] addObserver:self selector:@selector(tjcConnectWarning:) name:TJC_CONNECT_WARNING object:nil];
 
-    // Tapjoy デバッグモードを ON に
-    [Tapjoy setDebugEnabled:YES]; // 開発用途にのみ有効にします｡ パブリッシュする前に必ず無効にして下さい｡
-
-    [Tapjoy connect:@"Tapjoy SDK Key"];
+    //デバッグログを出力。開発用途にのみ有効にします｡ パブリッシュする前に必ず無効にして下さい｡
+    [Tapjoy setLoggingLevel:TJLoggerLevelDebug];
+    
+    //Self‑Managed 通貨を使用する場合は、connect フラグを使ってユーザー ID を設定する必要があります。
+    NSDictionary *connectFlags = @{TJC_OPTION_USER_ID : @"<USER_ID_HERE>"};
+    
+    [Tapjoy connect:@"SDK_KEY_GOES_HERE" options:connectFlags];
 
     return YES;
 }
