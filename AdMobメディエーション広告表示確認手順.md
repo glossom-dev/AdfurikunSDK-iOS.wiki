@@ -2,6 +2,7 @@
   ※ 詳細はAdMob公式ドキュメントを参照してください。
   [iOS](https://developers.google.com/admob/ios/test-ads?hl=ja#enable_test_devices)
   [Android](https://developers.google.com/admob/android/test-ads?hl=ja#enable_test_devices)
+  [Unity](https://developers.google.com/admob/unity/test-ads?hl=ja#enable_test_devices)
  
  テストデバイスの登録方法は、以下いずれかの方法で行ってください。
 
@@ -14,7 +15,8 @@
 
 ### 方法2：プログラムでテストデバイスを追加する
 
-#### iOS の場合
+<details open>
+<summary><u><b>iOS</b></u></summary>
 
 広告を組み込むアプリを読み込み、広告リクエストを行うと、ログに以下のようなメッセージが出力されます。
 
@@ -27,7 +29,10 @@ GADMobileAds.sharedInstance.requestConfiguration.testDeviceIdentifiers =
 プログラムで`GADMobileAds.sharedInstance.requestConfiguration.testDeviceIdentifiers =
 @[ @"2077ef9a63d2b398840261c8221a0c9b" ];`を追記する事でテストデバイス登録ができます。
 
-#### Android の場合
+</details>
+
+<details open>
+<summary><u><b>Android</b></u></summary>
 
 広告を組み込むアプリを読み込み、広告リクエストを行うと、Logcatに以下のようなログが出力されます。
 
@@ -38,12 +43,35 @@ to get test ads on this device."
 
 プログラムで`RequestConfiguration.Builder.setTestDeviceIds(Arrays.asList("33BE2250B43518CCDA7DE426D04EE231"))`を追記する事でテストデバイス登録ができます。
 
+</details>
+
+<details open>
+<summary><u><b>Unity</b></u></summary>
+
+広告を組み込むアプリを読み込み、広告リクエストを行うと、コンソールや logcatにテストデバイスIDが記載されたログが出力されます。ログの内容はiOS/Androidの内容と同じです。
+プログラムで以下のように追記する事でテストデバイス登録ができます。
+
+```c#
+List<string> testDeviceIds = new List<string>();
+testDeviceIds.Add("TEST_DEVICE_ID");
+// テストデバイス ID を RequestConfiguration.TestDeviceIds リストに追加します。
+RequestConfiguration requestConfiguration = new RequestConfiguration
+{
+    TestDeviceIds = testDeviceIds
+};
+// requestConfiguration に MobileAds をグローバルに設定します。
+MobileAds.SetRequestConfiguration(requestConfiguration);
+```
+
+</details>
+
 ---
  
  ## Ad Inspector を起動する
   ※ 詳細はAdMob公式ドキュメントを参照してください。
   [iOS](https://developers.google.com/admob/ios/ad-inspector/launch-ad-inspector?hl=ja)
   [Android](https://developers.google.com/admob/android/ad-inspector/launch-ad-inspector?hl=ja)
+  [Unity](https://developers.google.com/admob/unity/ad-inspector/launch-ad-inspector?hl=ja)
 
 Ad Inspector は次のいずれかの方法で起動できます。
 
@@ -59,7 +87,8 @@ Ad Inspector は次のいずれかの方法で起動できます。
 下記 API を利用して Ad Inspector を表示できます。
   ※ Ad Inspector は テストデバイスでのみ起動可能 であり、通常の端末では表示されません。
 
-#### iOS の場合
+<details open>
+<summary><u><b>iOS</b></u></summary>
 
 ```swift
 MobileAds.shared.presentAdInspector(from: viewController) { error in
@@ -67,13 +96,30 @@ MobileAds.shared.presentAdInspector(from: viewController) { error in
 }
 ```
 
-#### Android の場合
+</details>
+
+<details open>
+<summary><u><b>Android</b></u></summary>
 
 ```kotlin
 MobileAds.openAdInspector(context) { error ->
   // Error will be non-null if ad inspector closed due to an error.
 }
 ```
+
+</details>
+
+<details open>
+<summary><u><b>Unity</b></u></summary>
+
+```c#
+MobileAds.OpenAdInspector((AdInspectorError error) =>
+{
+  // Error will be set if there was an issue and the inspector was not displayed.
+});
+```
+
+</details>
 
 ---
 
