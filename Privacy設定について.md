@@ -6,9 +6,9 @@
 
 アドフリくんSDKが提供するAPIを呼び出すことで、ユーザからの同意有無をGDPR対応をしているアドネットワークに設定することができます。
 
-### APIの呼び出し
+### API の使用方法
 
-**AdfurikunSdk**　Classには下記の関数があり、ユーザからの同意有無を引数として設定することができます。
+**AdfurikunSdk**　クラスの以下のメソッドを使用して、ユーザからの同意有無を引数として設定します。
 
 ```objc
 + (void)setHasUserConsent:(BOOL)hasUserConsent;
@@ -42,9 +42,9 @@
 
 必要に応じて下記APIを使って設定を行ってください。なお、本機能はCOPPA対応は不必要な場合には呼び出さないでください。
 
-### APIの呼び出し
+### API の使用方法
 
-**AdfurikunSdk**　Classには下記の関数があり、ユーザが13歳未満かを設定することができます。
+**AdfurikunSdk**　クラスの以下のメソッドを使用して、ユーザが13歳未満かを設定します。
 
 ```objc
 + (void)isChildDirected:(BOOL)childDirected;
@@ -67,3 +67,32 @@
 |Pangle|
 |UnityAds|
 |Vungle|
+
+## 未成年ユーザーに対する、特定アドネットワークの無効化について
+
+ユーザーが未成年（18歳未満）の場合、以下の API を使用して設定を行ってください。<br>
+利用規約により未成年の利用を禁止されているアドネットワークの動作を封鎖することができます。
+
+### API の使用方法
+
+**AdfurikunSdk** クラスの以下のメソッドを使用して、未成年ユーザーに対して特定アドネットワークの動作を無効化します。
+
+ ```objc
++ (void)setUserIsMinor;
+```
+
+### 対応するアドネットワーク
+
+|アドネットワーク|
+|:---|
+|AdMob|
+|AppLovin|
+|Fyber|
+|IronSource|
+|InMobi|
+|Mintegral|
+|Pangle|
+|UnityAds|
+|Vungle|
+
+---

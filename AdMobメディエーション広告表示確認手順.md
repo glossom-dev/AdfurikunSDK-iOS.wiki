@@ -73,7 +73,7 @@ MobileAds.SetRequestConfiguration(requestConfiguration);
   [Android](https://developers.google.com/admob/android/ad-inspector/launch-ad-inspector?hl=ja)
   [Unity](https://developers.google.com/admob/unity/ad-inspector/launch-ad-inspector?hl=ja)
 
-Ad Inspector は次のいずれかの方法で起動できます。
+Ad Inspector は次のいずれかの方法で起動できます。Ad Inspectorを起動するにはAdMobの初期化が完了している必要があります。
 
 ### 方法1：ジェスチャーで起動
 
