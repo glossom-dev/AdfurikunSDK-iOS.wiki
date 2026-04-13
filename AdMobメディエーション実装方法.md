@@ -1,155 +1,98 @@
 # AdMobメディエーションを利用した実装方法
- AdMobメディエーションを利用してアドフリくんの広告を表示することができます。<br>
- 実装手順に従い、各広告を導入してください。<br>
- 追加情報については、[AdMob公式ガイド](https://developers.google.com/admob/ios/mediate)を参照してください。
+ AdMobメディエーションを経由して、アドフリくんの広告を配信するための実装手順です。<br>
+ 以下の手順に従って各広告の導入を進めてください。<br>
+ 詳細な仕様については、[AdMob公式ガイド](https://developers.google.com/admob/ios/mediate)も併せてご参照ください。
 
-## AdMob管理画面でメディエーションを作成<a id="admob-01"></a>
+## 1. AdMob管理画面でのメディエーション作成
+[[AdMob管理画面でメディエーションを作成]]のページを参考に、配信枠の作成と設定を行ってください。
 
-[[AdMob管理画面でメディエーションを作成]]ページを参考に作成してください。
+## 2. AdMob SDKの実装
+アプリケーションへのAdMob SDKの組み込みは、公式のマニュアルに沿って実施してください。<br>
+参考: [AdMobの実装マニュアル](https://developers.google.com/admob/ios/quick-start?hl=ja)
 
- ## AdMobMediationAdapterフォルダをプロジェクトに追加
- 
- ### CocoaPodsで導入
- 
-AdfurikunSDK-iOSを導入して全てのアドネットワークが導入されてもDefaultではAdMobMediationAdapterは導入されません。ですので、次のように明示的にAdfurikunSDKのSubspecとして導入を行なってください。
- 
- ```
-pod 'AdfurikunSDK-iOS/AdMobMediationAdapter'
- ```
- 
- ### 手動導入
- 
- もし、アドフリくんSDKを手動で導入する場合にはAdMobMediationAdapterも手動で導入をしてください。
- 
- 1. adnetworkフォルダにある「AdMobMediationAdapter」をXcodeプロジェクトに追加します。<br>
- 
- 2. SwiftのProjectの場合にはBridging HeaderでAdfurikunAdnetworkExtraファイルのPathを追加する必要があります。
- 
- ```
- #import "../../MovieRewardSample/adnetworks/AdMobMediationAdapter/AdfurikunAdnetworkExtra.h"
- ```
+## 3. AdMob MCMでのアドネットワーク導入
+[[AdMobMCMでのアドネットワーク導入手順]]のページを参考に、AdMob MCMでのアドネットワークの追加と設定を行ってください。<br>
+同ページの手順を実施することで、以下の必要なSDK・アダプタの導入がすべて完了します。
+- アドフリくんSDK
+- 各アドネットワークSDK（および メディエーションアダプタ）
 
-Path情報は一例なので各自のProjectに合わせて指定をしてください。
+## 4. 広告のロード
 
- ## AdMobの実装
- 
-AdMobの実装方法通りにアプリケーションの方で実装をしてください。<br>
-[AdMobの実装マニュアル](https://developers.google.com/admob/ios/quick-start?hl=ja)<br>
- 
- ## アドフリくんSDKの機能設定
-
-AdMobメディエーションでアドフリくんSDKがサポートする機能を使う場合には、AdfurikunAdnetworkExtra Classを使うことで実装ができます。
-
-1. AdfurikunAdnetworkExtra Objectを生成して必要なPropertyを設定します。
+### ① オプションの生成とリクエストへの付与
+`AdfurikunAdnetworkExtra` のインスタンスを生成し、`GADRequest` の追加パラメーターとして設定します。
 
 ```swift
 let extra = AdfurikunAdnetworkExtra()
-extra.enagleDebugLog = true;
-extra.loadTimeout = 3.0
+// ※各プロパティの個別設定は任意です（詳細は手順②を参照）
+// extra.loadTimeout = 3.0
+let req = GADRequest()
+req.register(extra)
 ```
 
-アドフリくんの機能とPropertyは次のようになっています。
+### ② 拡張プロパティの設定（任意）
+アドフリくん独自の機能（プライバシー設定やデバッグモードなど）を利用する場合は、生成した `AdfurikunAdnetworkExtra` インスタンスに対して以下のパラメータを任意で設定してください。
 
----
+<details>
+<summary><u><b>利用可能なプロパティ一覧</b></u></summary>
 
 ```objc
 bool enagleDebugLog
 ```
-Debug Log出力有無を設定します。アドフリくんの動作を確認するためにはTrueに設定してください。
-
----
-
+Debug Logの出力有無を設定します。アドフリくんの動作を確認する際は `true` に設定してください。
 ```objc
 float loadTimeout
 ```
-広告読み込みのタイムアウトを設定します。単位は秒になっています。
-
----
-
+広告読み込みのタイムアウト時間を設定します（単位：秒）。
 ```objc
 NSNumber *hasUserConsent
 ```
-GDPR関連の設定を行います。EU圏内のユーザーの場合のみ設定が必要で、それ以外の地域では設定を行わないか、nil を指定してください。
-
+GDPR関連の設定を行います。EU圏内のユーザーにのみ設定が必要で、それ以外の場合は設定不要または `nil` を指定します。
 |設定値|説明|
  | :-: | :-: |
  |0|EU圏内のユーザが個人情報使用について同意してない|
  |1|EU圏内のユーザが個人情報使用について同意している|
-
----
-
 ```objc
 NSNumber *childDirected
 ```
-COPPA関連内容を設定します。COPPA対応が必要な場合のみ設定をしてください。
-
+COPPA関連の設定を行います。対応が必要な場合のみ設定してください。
 |設定値|説明|
  | :-: | :-: |
  |0|COPPAの対象外になるため、個人情報を使っての広告再生ができる|
  |1|COPPAに準じて個人情報を使わず広告を流すように設定|
-
----
-
 ```objc
-bool applicationIsForChild
+bool setUserIsMinor
 ```
-アプリケーションが子供向けの場合、特定のAdnetworkが動作しないようにします。
-
-現在のアドフリくんSDKでは次のアドネットワークが対象になります。
-
-停止されるアドネットワーク | 
-:--- | 
-AppLovin | 
-
----
-
+未成年（18歳未満）ユーザーに対する広告配信制限を設定します。<br>
+`true` に設定すると、利用規約で未成年の利用を禁止している以下のアドネットワークの動作を無効化します。（AdMob / AppLovin / Fyber / InMobi / IronSource / Mintegral / Pangle / UnityAds / Vungle）
 ```objc
 NSDictionary *customParameter
 ```
-再生時に送信する分析用のデータを設定します。設定が必要な場合は、アドフリくん担当者と相談のうえでご利用ください。
-
----
-
+再生時に送信する分析用データを設定します。ご利用の際はアドフリくん担当者までご相談ください。
 ```objc
 NSNumber *soundState
 ```
-広告の音を出力設定をします。デフォルト設定ではリワード、インタースティシャルは音有り、ネイティブは音無しです。
-
+広告の音声出力について設定します。<br>
+※ デフォルトではリワード・インタースティシャルは「音あり」、ネイティブは「音なし」です。
 |設定値|説明|
  | :-: | :-: |
  |0|再生時にMute状態にする|
  |1|音が出るようにする|
+</details>
 
----
-
-AdMobがTest Modeとして動作すると、アドフリくんも同じくTest Modeとして動作します。Test Modeをオンにする方法についてはAdMobのマニュアルを参考してください。
-
-2. 生成したObjectをGADRequest Objectに設定します。
-
-前の手順で生成したAdfurikunNetworkExtra ObjectをGADRequest Objectに設定します。
+### ③ パラメータを利用した広告の読み込み
+手順①でオプションが付与された`GADRequest`インスタンス（下記例では「req」変数）を利用して、広告のロード処理を行います。
 
 ```swift
-        let req = GADRequest()
-        req.register(extra)
+GADRewardedAd.load(withAdUnitID: rewardId, request: req) { (ad, error) in
+    if let error = error {
+        Utility.addLog("GADRewardedAd load error \(error)", into: self.textView)
+    } else {
+        self.reward = ad
+        self.reward?.fullScreenContentDelegate = self
+        Utility.addLog("\(self.reward?.responseInfo.adNetworkInfoArray.first?.adNetworkClassName ?? "") ロード成功", into: self.textView)
+    }
+}
 ```
 
-3. 各広告タイプの読み込みを行う際にGADRequestをパラメータとして設定します。
-
-広告の読み込みを行うときのパラメータとしてGADRequestを設定します。
-
-```swift
-        GADRewardedAd.load(withAdUnitID: rewardId,
-                           request: req) { (ad, error) in
-            if let error = error {
-                Utility.addLog("GADRewardedAd load error \(error)", into: self.textView)
-            } else {
-                self.reward = ad
-                self.reward?.fullScreenContentDelegate = self
-                Utility.addLog("\(self.reward?.responseInfo.adNetworkInfoArray.first?.adNetworkClassName ?? "") ロード成功", into: self.textView)
-            }
-        }
-```
-
- ## アドフリくん広告の表示確認手順
- 
- [[AdMobメディエーション広告表示確認手順]]ページを参考に広告の表示確認を行なってください。
+## テストモードに関する補足
+AdMob側がテストモードで動作している場合、アドフリくん側のSDKも自動的に連動してテストモードとして動作する仕様になっています。
