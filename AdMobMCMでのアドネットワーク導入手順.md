@@ -4,12 +4,11 @@
 
 アドフリくんSDKバージョンに対して導入できるAdMobおよびアドネットワークの情報です。
 
-|            | アドフリくん 4.2.0    | アドフリくん 4.3.0    |
+|            | アドフリくん 4.2.0    | アドフリくん 4.3.0 ~    |
 | :--------: | :-------------: | :-------------: |
 | AdMob      | 12.0 \~ 12.14.0 | 12.0 \~ 12.14.0 |
 | Five       | 2.9.20250512    | 2.9.20251119    |
 | InMobi     | 10.8.3          | 11.1.0          |
-| ironSource | 8.10.0          | 9.2.0.0         |
 | Pangle     | 7.1.1.1         | 7.8.0.5         |
 | UnityAds   | ✕               | 4.16.5          |
 
@@ -47,7 +46,6 @@ pod 'AdfurikunSDK-iOS/AppLovin'   # AppLovin
 pod 'AdfurikunSDK-iOS/Five'       # FiveAd
 pod 'AdfurikunSDK-iOS/Fyber'      # Fyber
 pod 'AdfurikunSDK-iOS/InMobi'     # InMobi
-pod 'AdfurikunSDK-iOS/ironSource' # ironSource
 pod 'AdfurikunSDK-iOS/Maio'       # maio
 pod 'AdfurikunSDK-iOS/Mintegral'  # Mintegral
 pod 'AdfurikunSDK-iOS/Pangle'     # Pangle
@@ -69,7 +67,6 @@ pod 'GoogleMobileAdsMediationAppLovin'    # AppLovin
 pod 'GoogleMobileAdsMediationLine'        # Five
 pod 'GoogleMobileAdsMediationFyber'       # Fyber
 pod 'GoogleMobileAdsMediationInMobi'      # InMobi
-pod 'GoogleMobileAdsMediationIronSource'  # ironSource
 pod 'GoogleMobileAdsMediationMaio'        # maio
 pod 'GoogleMobileAdsMediationMintegral'   # Mintegral
 pod 'GoogleMobileAdsMediationPangle'      # Pangle

@@ -55,7 +55,6 @@ http://guides.cocoapods.org/using/using-cocoapods.html
 |AfiO|6010|
 |Pangle|6017|
 |AdMob|6019|
-|ironSource|6110|
 |Mintegral|6120|
 |Fyber|6140|
 |InMobi|6190|
