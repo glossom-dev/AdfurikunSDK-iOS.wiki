@@ -1,130 +1,168 @@
- ## テストデバイスとして端末を登録
-  ※ 詳細はAdMob公式ドキュメントを参照してください。
-  [iOS](https://developers.google.com/admob/ios/test-ads?hl=ja#enable_test_devices)
-  [Android](https://developers.google.com/admob/android/test-ads?hl=ja#enable_test_devices)
-  [Unity](https://developers.google.com/admob/unity/test-ads?hl=ja#enable_test_devices)
- 
- テストデバイスの登録方法は、以下いずれかの方法で行ってください。
+# AdMob メディエーション広告の表示確認手順
 
-### 方法1：AdMob 管理画面でテストデバイスを追加する
+本ドキュメントでは、AdMobメディエーションが正常に動作し、各アドネットワークから広告が適切に配信されているかを検証するための手順を説明します。
 
-1. AdMob管理画面にログインする
-2. 「設定」→「テストデバイス」を開く
-3. 「テストデバイスを追加」を選択する
-4. 必要な項目を設定し保存する
+---
 
-### 方法2：プログラムでテストデバイスを追加する
+## 1. 事前準備：テストデバイスの登録（必須）
 
-<details open>
-<summary><u><b>iOS</b></u></summary>
+**Ad Inspectorの起動を含め、メディエーションのテストを行うには、対象端末が「テストデバイス」としてAdMobに登録されていることが必須条件となります。** 登録は以下のいずれかの方法で行ってください。
 
-広告を組み込むアプリを読み込み、広告リクエストを行うと、ログに以下のようなメッセージが出力されます。
+> **参考：公式ドキュメント**
+> 詳細はAdMob公式ドキュメント（[iOS](https://developers.google.com/admob/ios/test-ads?hl=ja#enable_test_devices) / [Android](https://developers.google.com/admob/android/test-ads?hl=ja#enable_test_devices) / [Unity](https://developers.google.com/admob/unity/test-ads?hl=ja#enable_test_devices)）をご参照ください。
+
+### 方法1：AdMob 管理画面で追加する（推奨）
+
+1. AdMob管理画面にログインします。
+2. サイドメニューから「設定」>「テストデバイス」を開きます。
+3. 「テストデバイスを追加」をクリックします。
+4. 端末のプラットフォーム、デバイスID（広告識別子など）を入力し、保存します。
+
+### 方法2：プログラムで追加する
+
+アプリを実行して広告リクエストを行うと、コンソールやログにテストデバイスIDが出力されます。そのIDを取得し、各プラットフォームに合わせてコード内で設定します。
+
+#### iOS の場合
+
+広告リクエスト実行後、コンソールに以下のようなメッセージが出力されます。
 
 ```text
 <Google> To get test ads on this device, set:
 GADMobileAds.sharedInstance.requestConfiguration.testDeviceIdentifiers =
 @[ @"2077ef9a63d2b398840261c8221a0c9b" ];
+
 ```
 
-プログラムで`GADMobileAds.sharedInstance.requestConfiguration.testDeviceIdentifiers =
-@[ @"2077ef9a63d2b398840261c8221a0c9b" ];`を追記する事でテストデバイス登録ができます。
+上記で出力されたコードを、プログラムのSDK初期化処理などの適切な箇所に追記します。
 
-</details>
+#### Android の場合
 
-<details open>
-<summary><u><b>Android</b></u></summary>
-
-広告を組み込むアプリを読み込み、広告リクエストを行うと、Logcatに以下のようなログが出力されます。
+広告リクエスト実行後、Logcatに以下のようなメッセージが出力されます。
 
 ```text
 I/Ads: Use RequestConfiguration.Builder.setTestDeviceIds(Arrays.asList("33BE2250B43518CCDA7DE426D04EE231"))
 to get test ads on this device."
+
 ```
 
-プログラムで`RequestConfiguration.Builder.setTestDeviceIds(Arrays.asList("33BE2250B43518CCDA7DE426D04EE231"))`を追記する事でテストデバイス登録ができます。
+上記で出力されたコードを、プログラムのSDK初期化処理などの適切な箇所に追記します。
 
-</details>
+#### Unity の場合
 
-<details open>
-<summary><u><b>Unity</b></u></summary>
-
-広告を組み込むアプリを読み込み、広告リクエストを行うと、コンソールや logcatにテストデバイスIDが記載されたログが出力されます。ログの内容はiOS/Androidの内容と同じです。
-プログラムで以下のように追記する事でテストデバイス登録ができます。
+上記のOS別のログから取得したデバイスIDを使用し、プログラムの初期化部分に以下のように追記します。
 
 ```c#
-List<string> testDeviceIds = new List<string>();
-testDeviceIds.Add("TEST_DEVICE_ID");
-// テストデバイス ID を RequestConfiguration.TestDeviceIds リストに追加します。
+List<string> testDeviceIds = new List<string> { "YOUR_TEST_DEVICE_ID" };
+
 RequestConfiguration requestConfiguration = new RequestConfiguration
 {
     TestDeviceIds = testDeviceIds
 };
-// requestConfiguration に MobileAds をグローバルに設定します。
 MobileAds.SetRequestConfiguration(requestConfiguration);
+
 ```
 
-</details>
-
 ---
- 
- ## Ad Inspector を起動する
-  ※ 詳細はAdMob公式ドキュメントを参照してください。
-  [iOS](https://developers.google.com/admob/ios/ad-inspector/launch-ad-inspector?hl=ja)
-  [Android](https://developers.google.com/admob/android/ad-inspector/launch-ad-inspector?hl=ja)
-  [Unity](https://developers.google.com/admob/unity/ad-inspector/launch-ad-inspector?hl=ja)
 
-Ad Inspector は次のいずれかの方法で起動できます。Ad Inspectorを起動するにはAdMobの初期化が完了している必要があります。
+## 2. Ad Inspector の概要と起動
 
-### 方法1：ジェスチャーで起動
+### Ad Inspector とは？
 
-1. AdMob管理画面のテストデバイスの「Ad inspector」項目でジェスチャー（例：シェイク/二回フリック 等）を設定
-2. 変更が反映されるまでしばらく待つ
-3. アプリ内で広告リクエストを行ったあと、設定したジェスチャーを実行
-4. Ad Inspector が表示される
+Ad Inspectorは、**アプリ内でリアルタイムにAdMobメディエーションの状況を確認できるツール**です。
+通常の設定では、複数のアドネットワークからオークション形式等で自動的に最適な広告が選ばれますが、Ad Inspectorを使うことで、特定のADNWを指定してテスト広告を強制配信させたり、エラーの原因を調査したりできます。
 
-### 方法2：プログラムで起動
+**【重要】**
 
-下記 API を利用して Ad Inspector を表示できます。
-  ※ Ad Inspector は テストデバイスでのみ起動可能 であり、通常の端末では表示されません。
+* **テストデバイスとして登録された端末でのみ動作します。** 通常の一般ユーザー端末では絶対に起動しません。
+* 起動を試みる前に、必ず**AdMob SDKの初期化（Initialize）が完了していること**を確認してください。
 
-<details open>
-<summary><u><b>iOS</b></u></summary>
+> **参考：公式ドキュメント**
+> [iOS](https://developers.google.com/admob/ios/ad-inspector/launch-ad-inspector?hl=ja) / [Android](https://developers.google.com/admob/android/ad-inspector/launch-ad-inspector?hl=ja) / [Unity](https://developers.google.com/admob/unity/ad-inspector/launch-ad-inspector?hl=ja)
+
+### 起動方法
+
+以下のいずれかの方法で起動できます。
+
+#### 方法1：ジェスチャーで起動する
+
+1. AdMob管理画面の「テストデバイス」設定で、対象端末の「Ad inspector」項目から任意のジェスチャー（シェイク、または2回フリック）を選択します。
+2. 設定が反映されるまで数分待ちます。
+3. アプリを起動して広告リクエストを行った後、設定したジェスチャーを端末上で実行すると画面にオーバーレイ表示されます。
+
+#### 方法2：プログラムで起動する
+
+APIを呼び出すことで、ボタンタップ時など任意のタイミングで起動できます。
+
+**iOS (Swift)**
 
 ```swift
 MobileAds.shared.presentAdInspector(from: viewController) { error in
-  // Error will be non-nil if there was an issue and the inspector was not displayed.
+    if let error = error { print("起動失敗: \(error.localizedDescription)") }
 }
+
 ```
 
-</details>
-
-<details open>
-<summary><u><b>Android</b></u></summary>
+**Android (Kotlin)**
 
 ```kotlin
 MobileAds.openAdInspector(context) { error ->
-  // Error will be non-null if ad inspector closed due to an error.
+    error?.let { Log.e("AdMob", "起動失敗: ${it.message}") }
 }
+
 ```
 
-</details>
-
-<details open>
-<summary><u><b>Unity</b></u></summary>
+**Unity (C#)**
 
 ```c#
-MobileAds.OpenAdInspector((AdInspectorError error) =>
-{
-  // Error will be set if there was an issue and the inspector was not displayed.
+MobileAds.OpenAdInspector((AdInspectorError error) => {
+    if (error != null) { Debug.LogError("起動失敗: " + error.GetMessage()); }
 });
-```
 
-</details>
+```
 
 ---
 
- ## Ad Inspector 内の操作
- 
-1. Ad Inspector画面下部の「Single ad source test」を ON に変更
-2.  表示されるポップアップから 「AdfurikunAdMobReward」（※広告タイプに応じて表示名は異なります）のみを ON にし「Start test」を押下
+## 3. メディエーションネットワークの単一テスト（Single ad source test）
 
+Ad Inspector内の「Single ad source test（単一広告ソーステスト）」機能を使用すると、メディエーション環境下にある特定のアドネットワークや、アドフリくんだけを指名して広告表示テストが行えます。
+
+### テスト手順
+
+1. Ad Inspector画面の下部にある **「Single ad source test」** のスイッチを **ON** にします。
+2. テスト可能な広告ソース（各アドネットワーク、アドフリくん）のリストがポップアップで表示されます。
+3. **テストしたい広告ソース** のチェックボックスをONにします。
+4. **「Start test」** ボタンを押下します。
+5. アプリの画面に戻り、対象の広告枠で広告リクエストを実行します。
+6. 指定した広告ソースのテスト広告が正常に表示されるか確認してください。
+
+![Ad Inspector](images/ad_inspector/ad_inspector.png)
+
+---
+
+### 補足1：主なアドネットワークの表示名
+
+「Single ad source test」のリストには、メディエーションに組み込んでいるアドネットワークが表示されます。代表的なネットワークの表示名は以下の通りです。
+
+| 広告ソースの表示名          | アドネットワーク |
+| --------------------------- | ---------------- |
+| AdMob Network / Ad Exchange | AdMob            |
+| AppLovin                    | AppLovin         |
+| InMobi                      | InMobi           |
+| Line Ads Network            | Five             |
+| Pangle                      | Pangle           |
+| Unity Ads                   | Unity Ads        |
+
+### 補足2：アドフリくんの表示名と広告タイプ
+
+「Single ad source test」のリストには、以下の名称が表示されます。テストしたい広告タイプに合わせて、適切なソースを選択してください。
+
+※ **Androidの場合**、表示名の先頭に `jp.tjkapp.adfurikunsdk.moviereward.` が付与されます。
+
+| 表示名（iOS / Android共通）  | 広告タイプ               |
+| ---------------------------- | ------------------------ |
+| `AdfurikunAdMobReward`       | 動画リワード広告         |
+| `AdfurikunAdMobInterstitial` | インタースティシャル広告 |
+| `AdfurikunAdMobAppOpenAd`    | アプリ起動時広告         |
+| `AdfurikunAdMobNativeAd`     | ネイティブ広告           |
+| `AdfurikunAdMobBanner`       | バナー広告               |
+| `AdfurikunAdMobRectangle`    | レクタングル広告         |
