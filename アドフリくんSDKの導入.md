@@ -1,5 +1,56 @@
 # SDKの導入方法
 
+## Swift Package Managerを使う場合
+※ Swift Package Managerでの配布は、アドフリくんSDK v4.4.0から対応しています。
+
+### 1. Package Dependenciesを開く
+
+1. Xcodeでプロジェクトファイル（`.xcodeproj`）を選択します。
+2. プロジェクト設定画面の **Package Dependencies** タブを開きます。
+
+### 2. アドフリくん SDKを追加する
+
+1. **Package Dependencies** タブ左下の **+** ボタンをクリックします。
+2. 検索フィールドに以下のリポジトリURLを入力します。
+
+    ```
+    https://github.com/glossom-dev/Adfurikun-SPM-Core
+    ```
+
+3. **Dependency Rule** で導入するバージョンを指定します。
+4. **Add Package** ボタンをクリックします。
+
+### 3. 必要なアドネットワークのPackageを追加する
+
+利用するアドネットワークのPackageを手順2と同様に追加します。
+
+1. **Package Dependencies** タブ左下の **+** ボタンをクリックします。
+2. 追加するアドネットワークのリポジトリURLを入力します。
+
+| アドネットワーク | リポジトリURL |
+|:---|:---|
+| AdMob | https://github.com/glossom-dev/Adfurikun-SPM-AdMob |
+| AfiO | https://github.com/glossom-dev/Adfurikun-SPM-Afio |
+| AppLovin | https://github.com/glossom-dev/Adfurikun-SPM-AppLovin |
+| Five | https://github.com/glossom-dev/Adfurikun-SPM-Five |
+| Fyber | https://github.com/glossom-dev/Adfurikun-SPM-Fyber |
+| InMobi | https://github.com/glossom-dev/Adfurikun-SPM-InMobi |
+| Maio | https://github.com/glossom-dev/Adfurikun-SPM-Maio |
+| Mintegral | https://github.com/glossom-dev/Adfurikun-SPM-Mintegral |
+| Pangle | https://github.com/glossom-dev/Adfurikun-SPM-Pangle |
+| UnityAds | https://github.com/glossom-dev/Adfurikun-SPM-UnityAds |
+| Vungle | https://github.com/glossom-dev/Adfurikun-SPM-Vungle |
+
+3. **Dependency Rule** で導入するバージョンを指定します。**[Up to Next Major Version]** を選択することをおすすめします。
+4. **Add Package** ボタンをクリックします。
+5. 利用するアドネットワークの数だけ上記を繰り返します。
+
+### 4. Other Linker Flagsに `-ObjC` を追加する
+
+1. Xcodeで対象の **Target** を選択し、**Build Settings** タブを開きます。
+2. 検索フィールドに `Other Linker Flags` と入力します。
+3. **Other Linker Flags** の値に `-ObjC` を追加します。
+
 ## CocoaPodsを使う場合
 
 ### 1. CocoaPodsをインストール
@@ -49,10 +100,10 @@ http://guides.cocoapods.org/using/using-cocoapods.html
 |Core|Adfurikunだけを利用|
 |AppLovin|6000|
 |UnityAds|6001|
-|maio|6004|
+|Maio|6004|
 |Vungle|6006|
 |Five|6008|
-|Afio|6010|
+|AfiO|6010|
 |Pangle|6017|
 |AdMob|6019|
 |Mintegral|6120|
@@ -60,7 +111,7 @@ http://guides.cocoapods.org/using/using-cocoapods.html
 |InMobi|6190|
 
 例：
-ApplovinとFyberを利用する場合
+AppLovinとFyberを利用する場合
 
 ```
 pod 'AdfurikunSDK-iOS/AppLovin'
@@ -84,60 +135,9 @@ pod 'AdfurikunSDK-iOS/Fyber'
       $ pod update
       ```
 
-## Swift Package Managerを使う場合
-※ Swift Package Managerでの配布は、アドフリくんSDK v4.4.0から対応しています。
-
-### 1. Package Dependenciesを開く
-
-1. Xcodeでプロジェクトファイル（`.xcodeproj`）を選択します。
-2. プロジェクト設定画面の **Package Dependencies** タブを開きます。
-
-### 2. アドフリくん SDKを追加する
-
-1. **Package Dependencies** タブ左下の **+** ボタンをクリックします。
-2. 検索フィールドに以下のリポジトリURLを入力します。
-
-    ```
-    https://github.com/glossom-dev/Adfurikun-SPM-Core
-    ```
-
-3. **Dependency Rule** で導入するバージョンを指定します。
-4. **Add Package** ボタンをクリックします。
-
-### 3. 必要なアドネットワークのPackageを追加する
-
-利用するアドネットワークのPackageを手順2と同様に追加します。
-
-1. **Package Dependencies** タブ左下の **+** ボタンをクリックします。
-2. 追加するアドネットワークのリポジトリURLを入力します。
-
-| アドネットワーク | リポジトリURL |
-|:---|:---|
-| AdMob | https://github.com/glossom-dev/Adfurikun-SPM-AdMob |
-| Afio | https://github.com/glossom-dev/Adfurikun-SPM-Afio |
-| AppLovin | https://github.com/glossom-dev/Adfurikun-SPM-AppLovin |
-| Five | https://github.com/glossom-dev/Adfurikun-SPM-Five |
-| Fyber | https://github.com/glossom-dev/Adfurikun-SPM-Fyber |
-| InMobi | https://github.com/glossom-dev/Adfurikun-SPM-InMobi |
-| Maio | https://github.com/glossom-dev/Adfurikun-SPM-Maio |
-| Mintegral | https://github.com/glossom-dev/Adfurikun-SPM-Mintegral |
-| Pangle | https://github.com/glossom-dev/Adfurikun-SPM-Pangle |
-| UnityAds | https://github.com/glossom-dev/Adfurikun-SPM-UnityAds |
-| Vungle | https://github.com/glossom-dev/Adfurikun-SPM-Vungle |
-
-3. **Dependency Rule** で導入するバージョンを指定します。**[Up to Next Major Version]** を選択することをおすすめします。
-4. **Add Package** ボタンをクリックします。
-5. 利用するアドネットワークの数だけ上記を繰り返します。
-
-### 4. Other Linker Flagsに `-ObjC` を追加する
-
-1. Xcodeで対象の **Target** を選択し、**Build Settings** タブを開きます。
-2. 検索フィールドに `Other Linker Flags` と入力します。
-3. **Other Linker Flags** の値に `-ObjC` を追加します。
-
 ## 手動で追加する場合
 
-### プロジェクトへの AdfurikunSDK 追加
+### プロジェクトへのアドフリくんSDKの導入
   
 ① アドフリくんの管理画面にログインします。<br>
 ② 「ダウンロード」タブの「各種ダウンロード」メニューから必要なSDKをダウンロードします。<br>
@@ -170,4 +170,4 @@ pod 'AdfurikunSDK-iOS/Fyber'
 ![Sdk Setting](images/sdkSetting/1-1-4.png)
 
  - AppLovin (AppLovinSDK.xcframework)
- - maio (maio.xcframework)
+ - Maio (maio.xcframework)

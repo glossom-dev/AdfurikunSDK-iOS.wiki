@@ -150,7 +150,7 @@ Ad Inspector内の「Single ad source test（単一広告ソーステスト）�
 | InMobi                      | InMobi           |
 | Line Ads Network            | Five             |
 | Pangle                      | Pangle           |
-| Unity Ads                   | Unity Ads        |
+| Unity Ads                  | UnityAds        |
 
 ### 補足2：アドフリくんの表示名と広告タイプ
 

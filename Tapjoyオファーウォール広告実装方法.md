@@ -4,7 +4,7 @@
 
 # Tapjoyオファーウォール広告を実装
 Tapjoy SDKの導入、オファーウォール広告表示の実装を行います。詳細は、[公式ドキュメント](https://docs.unity.com/en-us/grow/offerwall/ios)を参考にして下さい。<br>
-また、サーバ間の成果通知の実装については、[こちら](https://docs.unity.com/ja-jp/grow/offerwall/monetization/virtual-currency/self-managed-currency)を参考にして下さい。<br>
+また、サーバー間の成果通知の実装については、[こちら](https://docs.unity.com/ja-jp/grow/offerwall/monetization/virtual-currency/self-managed-currency)を参考にして下さい。<br>
 ※ 本ドキュメントの動作確認TapjoySDKバージョン: 13.4.1
 
 ## Tapjoy SDK導入

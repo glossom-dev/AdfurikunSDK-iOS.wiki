@@ -10,7 +10,7 @@ Xcode ProjectファイルにAppTrackingTransparency Frameworkを追加してく�
 
 ### 許諾を得るためのポップアップ表示
 
-IDFAを取得するためにはアプリケーションを使うユーザからの許諾が必要になります。
+IDFAを取得するためにはアプリケーションを使うユーザーからの許諾が必要になります。
 
 アプリケーションのコードで、次のようにポップアップ表示を行ってください。
 実装箇所は[Appleのドキュメント](https://developer.apple.com/documentation/apptrackingtransparency/attrackingmanager/3547037-requesttrackingauthorization)を参考にし、アプリケーションの動線に合わせて適切なところで実装をしてください。
@@ -28,7 +28,7 @@ IDFAを取得するためにはアプリケーションを使うユーザから�
 
 ### ポップアップに表示される文言設定
 
-上記のコードが実行されるとポップアップが表示されます。そのときにユーザへの説明文言が必要になります。
+上記のコードが実行されるとポップアップが表示されます。そのときにユーザーへの説明文言が必要になります。
 
 プロジェクト設定のInfoの方で **Privacy - Tracking Usage Description** の方に適切な文言を設定してください。
 
