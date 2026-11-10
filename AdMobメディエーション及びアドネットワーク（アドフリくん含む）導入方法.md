@@ -6,8 +6,8 @@ AdMobメディエーションでは、アドネットワークを以下のよう
 
 | 導入先          | 導入するアドネットワーク                    |
 | :----------- | :------------------------------ |
-| アドフリくん配下     | maio、Afio(AMoAd)のみ               |
-| AdMob配下      | maio以外の任意のアドネットワーク（例: AppLovin、Five、Fyber、InMobi、Pangle、UnityAds） |
+| アドフリくん配下     | maio、Afio(AMoAd)               |
+| AdMob配下      | AppLovin、FIVE（LINE）、Fyber、InMobi、Mintegral、Pangle、UnityAds、Vungle（Lift Off） |
 
 > [!WARNING]
 > **AdMob配下にmaioのMediation Adapter（`GoogleMobileAdsMediationMaio`）は導入しないでください。**
