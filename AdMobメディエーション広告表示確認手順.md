@@ -2,11 +2,6 @@
 
 本ドキュメントでは、AdMobメディエーションが正常に動作し、各アドネットワークから広告が適切に配信されているかを検証するための手順を説明します。
 
-> [!WARNING]
-> 本手順はiOSのみを対象としています。Androidは対象外です。
-
----
-
 ## 1. 事前準備：テストデバイスの登録（必須）
 
 **Ad Inspectorの起動を含め、メディエーションのテストを行うには、対象端末が「テストデバイス」としてAdMobに登録されていることが必須条件となります。** 登録は以下のいずれかの方法で行ってください。
@@ -117,6 +112,9 @@ Ad Inspector内の「Single ad source test（単一広告ソーステスト）�
 5. アプリの画面に戻り、対象の広告枠で広告リクエストを実行します。
 6. 指定した広告ソースのテスト広告が正常に表示されるか確認してください。
 
+> [!NOTE]
+> 広告ソースのリストにアドフリくんが表示されるのは、iOSでアドフリくんの連携を行っている場合のみです。Androidは対象外です。
+
 ![Ad Inspector](images/ad_inspector/ad_inspector.png)
 
 ---
@@ -132,7 +130,7 @@ Ad Inspector内の「Single ad source test（単一広告ソーステスト）�
 | InMobi                      | InMobi           |
 | Line Ads Network            | Five             |
 | Pangle                      | Pangle           |
-| Unity Ads                  | UnityAds        |
+| Unity Ads                   | UnityAds         |
 
 ### 補足2：アドフリくんの表示名と広告タイプ
 
