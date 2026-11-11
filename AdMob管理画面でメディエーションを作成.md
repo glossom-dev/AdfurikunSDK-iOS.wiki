@@ -31,6 +31,11 @@
  - 「ラベル」には任意の文字を入力してください。
  - 「手動 eCPM」に設定する値についてはお問い合わせください。
  
+> [!WARNING]
+> 以降の手順 (6〜8) は、メディエーションにアドフリくんを連携させるための手順です。
+> iOS で連携を行う場合のみ実施してください。
+> Android では連携非対応のため、実施不要です。
+
  ### 6. 「マッピングを追加」を選択します。
  ![AdMob_Custom](images/AdMobMediation/1-1-6.png)
  
@@ -40,17 +45,16 @@
  
  ### Class Name
  
- 以下の表を参考に、広告種類/OSに対応するClass Nameを入力してください。
- * Class NameはOS毎に異なるので注意してください。
+ 以下の表を参考に、広告種類に対応するClass Nameを入力してください。
 
- |広告種類|iOS Class Name|Android Class Name|
- | :-: | :-: | :-: |
- |動画リワード|AdfurikunAdMobReward|jp.tjkapp.adfurikunsdk.moviereward.AdfurikunAdMobReward|
- |インタースティシャル|AdfurikunAdMobInterstitial|jp.tjkapp.adfurikunsdk.moviereward.AdfurikunAdMobInterstitial|
- |アプリ起動時広告|AdfurikunAdMobAppOpenAd|jp.tjkapp.adfurikunsdk.moviereward.AdfurikunAdMobAppOpenAd|
- |ネイティブ|AdfurikunAdMobNativeAd|jp.tjkapp.adfurikunsdk.moviereward.AdfurikunAdMobNativeAd|
- |レクタングル|AdfurikunAdMobRectangle|jp.tjkapp.adfurikunsdk.moviereward.AdfurikunAdMobRectangle|
- |モバイルバナー|AdfurikunAdMobBanner|jp.tjkapp.adfurikunsdk.moviereward.AdfurikunAdMobBanner|
+ |広告種類|Class Name|
+ | :-: | :-: |
+ |動画リワード|AdfurikunAdMobReward|
+ |インタースティシャル|AdfurikunAdMobInterstitial|
+ |アプリ起動時広告|AdfurikunAdMobAppOpenAd|
+ |ネイティブ|AdfurikunAdMobNativeAd|
+ |レクタングル|AdfurikunAdMobRectangle|
+ |モバイルバナー|AdfurikunAdMobBanner|
  
  ### Parameter (optional)
  
