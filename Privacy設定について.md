@@ -1,5 +1,18 @@
 # Privacy設定について
 
+> [!NOTE]
+> Privacy 設定の API は、**広告タイプを問わず、広告枠の初期化より前**に呼び出してください。
+> 広告タイプごとの初期化処理は、次のとおりです。
+>
+> |広告タイプ|初期化処理|
+> |:--|:--|
+> |動画リワード|`ADFmyMovieReward` の `initializeWithAppID:` と `getInstance:delegate:`|
+> |インタースティシャル|`ADFmyInterstitial` の `initializeWithAppID:` と `getInstance:delegate:`|
+> |ネイティブ|`ADFmyNativeAd` の `createInstance:`|
+> |バナー|`ADFmyBanner` の `createInstance:`|
+> |レクタングル|`ADFmyRectangle` の `createInstance:`|
+> |アプリ起動時|`ADFmyAppOpenAd` の `initializeWithAppID:` と `getInstance:delegate:`|
+
 ## GDPR関連設定方法
 
 アプリケーションをEU圏内のユーザーにリリースする際には個人情報の使用についてユーザーから同意を得る必要があります。
